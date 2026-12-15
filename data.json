@@ -1,5 +1,5 @@
 {
- "saved": 1797366518293,
+ "saved": 1797366528620,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -178,7 +178,10 @@
     "eje": "LITO",
     "prio": "Media",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Salesforce"
+    ],
     "fecha": "",
     "agenda": true,
     "paso": "",
