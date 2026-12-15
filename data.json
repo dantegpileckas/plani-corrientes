@@ -1,5 +1,5 @@
 {
- "saved": 1797368422019,
+ "saved": 1797368445308,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -480,14 +480,18 @@
    "v": {
     "tema": "Separar campos de DNI y CUIT",
     "desc": "Hay parámetros que aceptan DNI o CUIT indistintamente y no se pueden validar bien.",
-    "prio": "",
+    "prio": "Baja",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Listarlos y separarlos en campos con su propia validación. Si el trámite admite los dos, preguntar primero cuál corresponde.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
