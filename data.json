@@ -1,5 +1,5 @@
 {
- "saved": 1797367254532,
+ "saved": 1797367265187,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -258,7 +258,7 @@
    "v": {
     "tema": "RRSS",
     "desc": "Comentarios que dejan los usuarios\nAnalizarlo y revisar ajustes o mejoras",
-    "prio": "",
+    "prio": "Baja",
     "estado": "En curso",
     "resp": [
      "Modernización",
