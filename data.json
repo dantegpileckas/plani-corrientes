@@ -1,5 +1,5 @@
 {
- "saved": 1797367132876,
+ "saved": 1797367139411,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -201,7 +201,7 @@
      "Salesforce"
     ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Revisar el material que se tiene de cada uno de estos trámites\nRevisar viabilidad\nRevisar experiencia",
     "fmxnjwsvid2cd": [
      "https://dantegpileckas.github.io/Tablero-tr-mites/"
