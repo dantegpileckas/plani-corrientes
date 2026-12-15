@@ -1,5 +1,5 @@
 {
- "saved": 1797366562804,
+ "saved": 1797367102445,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -215,11 +215,14 @@
    "v": {
     "tema": "Trámite RPI",
     "desc": "Integrar la consulta de trámites del Registro de la Propiedad Inmueble en el portal. La API de desarrollo ya responde.",
-    "prio": "",
-    "estado": "",
-    "resp": [],
+    "prio": "Alta",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Salesforce"
+    ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Validar ambiente productivo y corregir la documentación de la API.",
     "fmxnjwsvid2cd": [
      "https://drive.google.com/file/d/1dDO8BIat2ye1GG6lpyrXsEUZecDgnIpu/view?usp=sharing"
