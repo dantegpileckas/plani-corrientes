@@ -1,5 +1,5 @@
 {
- "saved": 1797367292259,
+ "saved": 1797368247228,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -366,14 +366,18 @@
    "v": {
     "tema": "Consulta de licencias de caza y pesca en LITO",
     "desc": "Trámite lanzado en el portal, pero en LITO webchat y WhatsApp sigue en desarrollo.",
-    "prio": "",
+    "prio": "Alta",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Desarrollo"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Terminar la integración en LITO webchat y WhatsApp y probarla en los dos canales.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
