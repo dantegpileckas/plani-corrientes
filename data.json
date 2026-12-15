@@ -1,5 +1,5 @@
 {
- "saved": 1797368257261,
+ "saved": 1797368271780,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -404,14 +404,18 @@
    "v": {
     "tema": "Versionado y aviso de cambios de la API",
     "desc": "La API cambia seguido sin aviso ni versión documentada. La documentación V1 es un PDF sin Swagger/OpenAPI, repositorio, changelog ni política de versionado, y las integraciones pueden romperse.",
-    "prio": "",
+    "prio": "Baja",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Pedir a DGR: especificación Swagger/OpenAPI, repositorio versionado (GitHub), changelog por versión, aviso automático de cambios y política de versionado con preaviso. Confirmar si el ambiente de pruebas cubre todos los endpoints de Mi Corrientes.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
