@@ -1,5 +1,5 @@
 {
- "saved": 1797368375267,
+ "saved": 1797368380084,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -444,7 +444,10 @@
     "desc": "Los formularios piden datos que ya llegan en los objetos gestor y titular.",
     "prio": "Baja",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Bakanium"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Mapear por trámite qué datos ya vienen, quitarlos o mostrarlos precargados y de solo lectura, y dejar un camino para corregirlos si hace falta.",
