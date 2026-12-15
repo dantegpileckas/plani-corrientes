@@ -1,5 +1,5 @@
 {
- "saved": 1797367102445,
+ "saved": 1797367130340,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -236,9 +236,13 @@
    "v": {
     "tema": "Portal de prensa & Agenda",
     "desc": "Mejoras en el portal (escuchar, resumen con IA, compartir, temas relacionados).",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Diseño",
+     "Bakanium"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Validar la propuesta visual y relevar necesidades.",
