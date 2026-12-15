@@ -1,5 +1,5 @@
 {
- "saved": 1797368247228,
+ "saved": 1797368257261,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -385,14 +385,18 @@
    "v": {
     "tema": "Campos condicionales en formularios",
     "desc": "El ciudadano ve campos que no le aplican porque no hay reglas para mostrarlos u ocultarlos.",
-    "prio": "",
+    "prio": "Baja",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Bakanium"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Listar por trámite los campos que dependen de otra respuesta, definir cada regla y aplicarla: un campo oculto no se valida ni se envía.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
