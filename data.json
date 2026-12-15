@@ -1,0 +1,517 @@
+{
+ "saved": 1797364392320,
+ "schema": 3,
+ "meta": {
+  "title": "Welcome Corrientes",
+  "sub": "Agenda corrientes y temas priorizados",
+  "desc": "Los temas marcados en «En agenda» están confirmados; el resto son propuestas a validar.",
+  "author": "Dante G Pileckas - Analista de Modernización"
+ },
+ "fields": [
+  {
+   "id": "tema",
+   "name": "Tema",
+   "type": "text",
+   "visible": true
+  },
+  {
+   "id": "desc",
+   "name": "Descripción",
+   "type": "longtext",
+   "visible": true
+  },
+  {
+   "id": "eje",
+   "name": "Eje",
+   "type": "select",
+   "visible": true,
+   "options": [
+    {
+     "label": "LITO",
+     "color": "rojo"
+    },
+    {
+     "label": "Portal web",
+     "color": "azul"
+    },
+    {
+     "label": "Mi Corrientes",
+     "color": "verde"
+    },
+    {
+     "label": "Trámites",
+     "color": "amarillo"
+    },
+    {
+     "label": "Integraciones",
+     "color": "violeta"
+    }
+   ]
+  },
+  {
+   "id": "prio",
+   "name": "Prioridad",
+   "type": "select",
+   "visible": true,
+   "options": [
+    {
+     "label": "Alta",
+     "color": "rojo"
+    },
+    {
+     "label": "Media",
+     "color": "amarillo"
+    },
+    {
+     "label": "Baja",
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "id": "estado",
+   "name": "Estado",
+   "type": "select",
+   "visible": true,
+   "options": [
+    {
+     "label": "Pendiente",
+     "color": "gris"
+    },
+    {
+     "label": "En curso",
+     "color": "amarillo"
+    },
+    {
+     "label": "Bloqueado",
+     "color": "rojo"
+    },
+    {
+     "label": "Hecho",
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "id": "resp",
+   "name": "Responsable",
+   "type": "multi",
+   "visible": true,
+   "options": [
+    {
+     "label": "Modernización",
+     "color": "rojo"
+    },
+    {
+     "label": "Diseño",
+     "color": "violeta"
+    },
+    {
+     "label": "Cuentas",
+     "color": "azul"
+    },
+    {
+     "label": "Planificación",
+     "color": "amarillo"
+    },
+    {
+     "label": "Cliente",
+     "color": "verde"
+    },
+    {
+     "label": "Salesforce",
+     "color": "celeste"
+    },
+    {
+     "label": "Bakanium",
+     "color": "naranja"
+    },
+    {
+     "label": "Desarrollo",
+     "color": "gris"
+    },
+    {
+     "label": "Operaciones",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "id": "fecha",
+   "name": "Estimación",
+   "type": "number",
+   "visible": true
+  },
+  {
+   "id": "agenda",
+   "name": "En agenda",
+   "type": "checkbox",
+   "visible": true
+  },
+  {
+   "id": "paso",
+   "name": "Próximo paso / Dependencias",
+   "type": "longtext",
+   "visible": true
+  },
+  {
+   "id": "fmxnjwsvid2cd",
+   "name": "Documentación",
+   "type": "url",
+   "visible": true,
+   "linkText": "Ver documento"
+  },
+  {
+   "id": "fmxp2ddtcbxse",
+   "name": "Jira",
+   "type": "url",
+   "visible": true,
+   "linkText": "Ver link"
+  }
+ ],
+ "rows": [
+  {
+   "id": "r1",
+   "v": {
+    "tema": "Trámites en etapa 2",
+    "desc": "Integrar los siguientes trámites a la web y a lito\n1.- Preinscripción a los Centros de Desarrollo Infantil (CDI)\n2.- Solicitud de Carnet Único Provincial de Emprendedores\n3.- Asesoramiento para Conformación de Cooperativas\n4.- Certificado de cooperativa en vigencia\n5.- Convocatoria de asamblea ordinaria\n6.- Documentación Post Asamblea - COOPERATIVAS\n7.- Mi credencial digital de salud",
+    "prio": "",
+    "estado": "",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Revisar el material que se tiene de cada uno de estos trámites\nRevisar viabilidad\nRevisar experiencia",
+    "fmxnjwsvid2cd": [
+     "https://dantegpileckas.github.io/Tablero-tr-mites/"
+    ],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "r2",
+   "v": {
+    "tema": "Trámite RPI",
+    "desc": "Integrar la consulta de trámites del Registro de la Propiedad Inmueble en el portal. La API de desarrollo ya responde.",
+    "prio": "",
+    "estado": "",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Validar ambiente productivo y corregir la documentación de la API.",
+    "fmxnjwsvid2cd": [
+     "https://drive.google.com/file/d/1dDO8BIat2ye1GG6lpyrXsEUZecDgnIpu/view?usp=sharing"
+    ],
+    "fmxp2ddtcbxse": [],
+    "eje": ""
+   }
+  },
+  {
+   "id": "r3",
+   "v": {
+    "tema": "Portal de prensa & Agenda",
+    "desc": "Mejoras en el portal (escuchar, resumen con IA, compartir, temas relacionados).",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Validar la propuesta visual y relevar necesidades.",
+    "fmxnjwsvid2cd": [
+     "https://claude.ai/artifact/EPzfueUmPgrC6rpr998b8m?sk=0G8rozYZuNP7ogtd7S120w"
+    ],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "r4",
+   "v": {
+    "tema": "Tutorial para el ciudadano",
+    "desc": "Documentación para el uso de Lito, Web, Datos, etc.\n\n1.- Para ciudadanos\n2.- Para formadores",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Definir formato (video / paso a paso) y primeros trámites a cubrir.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "r5",
+   "v": {
+    "tema": "RRSS",
+    "desc": "Comentarios que dejan los usuarios\nAnalizarlo y revisar ajustes o mejoras",
+    "prio": "",
+    "estado": "En curso",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "",
+    "fmxnjwsvid2cd": [
+     "https://drive.google.com/file/d/1gZD4zEnY7GOiSKYM0A7AlvQRdxlknaX5/view?usp=sharing"
+    ],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "mxoohuaz926j",
+   "v": {
+    "tema": "Ventanilla Digital: respuestas a ciudadanos",
+    "desc": "Servicio puente respuesta.mi.corrientes.gob.ar: avisa por mail al ciudadano los mensajes que los organismos le escriben desde la Ventanilla Digital del IMI y le permite responder con texto y archivos (la respuesta se carga en el trámite). Funciona en producción en modo prueba: los mails van solo a una casilla interna y solo se procesa el CUIL de prueba. Para salir a producción real falta el email de los ciudadanos.",
+    "prio": "",
+    "estado": "En curso",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Bloqueante: que Portal y Lito envíen el email del gestor al endpoint interno en cada trámite + carga inicial por CSV (o API de contactabilidad del IdP); después salir de modo prueba.\n\n No bloqueante: eventos de SES (configuration set + tópico SNS) a cargo del admin de AWS, y acordar la convivencia con la solución definitiva en Portal y Lito.",
+    "fmxnjwsvid2cd": [
+     "https://drive.google.com/file/d/1yg0EFDXA4uKqVkQnLgt__Nx1ey3vz6xa/view?usp=sharing"
+    ],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "mxooidrcy4ka",
+   "v": {
+    "tema": "Primeros Latidos - Retiro de Pañales",
+    "desc": "Que las ~3.000 embarazadas del plan Primeros Latidos puedan preguntarle a LITO cuándo retirar ese mes la tarjeta para comprar pañales.\n\nDesafío: solo ellas pueden ver esa información, así que hay que restringir el contenido por DNI. Ya tenemos el Excel con la base de embarazadas (DNIs).",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "1) Revisar con Kim, Juampi y el equipo técnico si LITO puede mostrar contenido segmentado por DNI (validación de identidad, cruce con el listado, flujo). \n2) Proponer el flujo: cómo se identifica la usuaria, qué responde LITO y qué pasa si el DNI no está en el listado. \n3) Definir cómo se cargan y actualizan cada mes las fechas de retiro y quién las provee. \n4) Pedirle a Caro (o vía Heidi) las fechas. \n\nPreguntas abiertas: ¿fechas iguales para todas o por zona?, ¿el listado cambia con altas y bajas?, ¿restricciones de privacidad para usarlo en LITO?",
+    "fmxnjwsvid2cd": [
+     "https://docs.google.com/document/d/11P1RFrYiDtJr09yuL_rkS0W9ie75odo4wXyy5_qODdQ/edit?usp=sharing"
+    ],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p2",
+   "v": {
+    "tema": "Mi credencial digital de salud",
+    "desc": "Trámite de etapa 2 (Ministerio de Salud Pública) todavía sin LITO ni link al portal. Falta documentación actualizada de la consulta y un usuario de prueba con credencial asociada.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Pedir la documentación (endpoints, autenticación, parámetros, respuestas y errores) y que asocien una credencial al usuario de prueba (CUIT 27410255133). Probar la consulta y documentar los errores.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p4",
+   "v": {
+    "tema": "Mi Corrientes como IdP en todas las apps web",
+    "desc": "Que el ciudadano use una sola cuenta en todas las aplicaciones web de la provincia.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Relevar qué aplicaciones tienen login propio, priorizar por usuarios y trámites, e integrar cada una resolviendo las cuentas existentes.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p1",
+   "v": {
+    "tema": "Consulta de licencias de caza y pesca en LITO",
+    "desc": "Trámite lanzado en el portal, pero en LITO webchat y WhatsApp sigue en desarrollo.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Terminar la integración en LITO webchat y WhatsApp y probarla en los dos canales.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p7",
+   "v": {
+    "tema": "Campos condicionales en formularios",
+    "desc": "El ciudadano ve campos que no le aplican porque no hay reglas para mostrarlos u ocultarlos.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Listar por trámite los campos que dependen de otra respuesta, definir cada regla y aplicarla: un campo oculto no se valida ni se envía.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p3",
+   "v": {
+    "tema": "Versionado y aviso de cambios de la API",
+    "desc": "La API cambia seguido sin aviso ni versión documentada. La documentación V1 es un PDF sin Swagger/OpenAPI, repositorio, changelog ni política de versionado, y las integraciones pueden romperse.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Pedir a DGR: especificación Swagger/OpenAPI, repositorio versionado (GitHub), changelog por versión, aviso automático de cambios y política de versionado con preaviso. Confirmar si el ambiente de pruebas cubre todos los endpoints de Mi Corrientes.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p6",
+   "v": {
+    "tema": "Estados del trámite de punta a punta",
+    "desc": "Los trámites no tienen pasos intermedios claros ni contemplan que el organismo pida correcciones.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Definir estados y transiciones (Iniciado, En revisión, Requiere subsanación, Aprobado / Rechazado, Comunicación final) y permitir corregir solo lo señalado sin iniciar el trámite de nuevo.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p8",
+   "v": {
+    "tema": "No volver a pedir datos de gestor y titular",
+    "desc": "Los formularios piden datos que ya llegan en los objetos gestor y titular.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Mapear por trámite qué datos ya vienen, quitarlos o mostrarlos precargados y de solo lectura, y dejar un camino para corregirlos si hace falta.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p9",
+   "v": {
+    "tema": "Consignas claras para el ciudadano",
+    "desc": "Hay parámetros ambiguos: por ejemplo, «localidad» puede ser la de residencia, la laboral o la de la huerta.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Reescribir cada parámetro ambiguo con una consigna que diga qué dato se pide y para qué, y validarla con personas que no conozcan el trámite.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p10",
+   "v": {
+    "tema": "Separar campos de DNI y CUIT",
+    "desc": "Hay parámetros que aceptan DNI o CUIT indistintamente y no se pueden validar bien.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Listarlos y separarlos en campos con su propia validación. Si el trámite admite los dos, preguntar primero cuál corresponde.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p11",
+   "v": {
+    "tema": "Campos para persona física y jurídica",
+    "desc": "Hay trámites que admiten los dos tipos de persona, con datos y validaciones distintas. La consulta fiscal de DGR rechaza los CUIT de personas jurídicas (prefijos 30, 33 y 34).",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Definir por trámite los campos de cada tipo: validar identidad para persona física; datos de la entidad y de su representante para persona jurídica.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p12",
+   "v": {
+    "tema": "Equipo de atención ciudadana",
+    "desc": "Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p13",
+   "v": {
+    "tema": "PDF roto de la credencial de pesca y caza",
+    "desc": "El PDF que se descarga desde la credencial llega roto y no abre en un visor de PDF.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Reproducir con un trámite de QA, revisar la generación (contenido truncado, codificación, cabeceras Content-Type y Content-Disposition), corregir y probar en al menos dos visores.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p14",
+   "v": {
+    "tema": "Carrito de compra para permisos de pesca y caza",
+    "desc": "Los permisos de pesca y caza, y otras credenciales tipo permiso o entrada, se obtienen sin un carrito que agrupe la compra.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Diseñar el flujo (selección, carrito, confirmación y emisión) y definir con el área el medio de pago y las reglas de cancelación, que todavía no están definidos.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "p15",
+   "v": {
+    "tema": "Turneros",
+    "desc": "Hay trámites que requieren ir a una oficina en un horario y hoy no se puede sacar turno desde LITO ni desde el portal.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Definir qué trámites y organismos requieren turno, integrar la agenda de cada organismo y enviar confirmación y recordatorio.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "mxoydlx2uw6c",
+   "v": {
+    "tema": "Verano Seguro",
+    "desc": "Página directa implementada en el portal",
+    "prio": "",
+    "estado": "",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  }
+ ]
+}
