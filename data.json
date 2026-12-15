@@ -1,5 +1,5 @@
 {
- "saved": 1797367130340,
+ "saved": 1797367132876,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -244,7 +244,7 @@
      "Bakanium"
     ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Validar la propuesta visual y relevar necesidades.",
     "fmxnjwsvid2cd": [
      "https://claude.ai/artifact/EPzfueUmPgrC6rpr998b8m?sk=0G8rozYZuNP7ogtd7S120w"
