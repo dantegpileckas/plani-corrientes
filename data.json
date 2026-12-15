@@ -1,5 +1,5 @@
 {
- "saved": 1797369518274,
+ "saved": 1797369527402,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -574,7 +574,7 @@
    "v": {
     "tema": "Turneros",
     "desc": "Hay trámites que requieren ir a una oficina en un horario y hoy no se puede sacar turno desde LITO ni desde el portal.",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
     "resp": [
      "Modernización",
