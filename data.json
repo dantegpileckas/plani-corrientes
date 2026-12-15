@@ -1,5 +1,5 @@
 {
- "saved": 1797368485541,
+ "saved": 1797368497995,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -518,7 +518,7 @@
    "v": {
     "tema": "Equipo de atención ciudadana",
     "desc": "Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
     "resp": [
      "Modernización",
@@ -530,7 +530,7 @@
     "paso": "Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
-    "eje": ""
+    "eje": "LITO"
    }
   },
   {
