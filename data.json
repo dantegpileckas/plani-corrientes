@@ -1,5 +1,5 @@
 {
- "saved": 1797370935001,
+ "saved": 1797370937449,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -156,7 +156,7 @@
   },
   {
    "id": "fmxnjwsvid2cd",
-   "name": "Documentación",
+   "name": "Docs",
    "type": "url",
    "visible": true,
    "linkText": "Ver documento"
