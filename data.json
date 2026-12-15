@@ -1,5 +1,5 @@
 {
- "saved": 1797366050340,
+ "saved": 1797366507060,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -180,7 +180,7 @@
     "estado": "Pendiente",
     "resp": [],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
