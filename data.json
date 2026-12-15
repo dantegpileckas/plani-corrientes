@@ -1,5 +1,5 @@
 {
- "saved": 1797369501724,
+ "saved": 1797369503970,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -558,7 +558,8 @@
     "resp": [
      "Modernización",
      "Cliente",
-     "Salesforce"
+     "Salesforce",
+     "Bakanium"
     ],
     "fecha": "",
     "agenda": false,
