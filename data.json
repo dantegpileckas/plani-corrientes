@@ -1,5 +1,5 @@
 {
- "saved": 1797368499612,
+ "saved": 1797368508131,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -294,6 +294,26 @@
    }
   },
   {
+   "id": "p12",
+   "v": {
+    "tema": "Equipo de atención ciudadana",
+    "desc": "Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.",
+    "prio": "Media",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Salesforce"
+    ],
+    "fecha": "",
+    "agenda": true,
+    "paso": "Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [],
+    "eje": "LITO"
+   }
+  },
+  {
    "id": "mxooidrcy4ka",
    "v": {
     "tema": "Primeros Latidos - Retiro de Pañales",
@@ -511,26 +531,6 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Trámites"
-   }
-  },
-  {
-   "id": "p12",
-   "v": {
-    "tema": "Equipo de atención ciudadana",
-    "desc": "Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.",
-    "prio": "Media",
-    "estado": "Pendiente",
-    "resp": [
-     "Modernización",
-     "Cliente",
-     "Salesforce"
-    ],
-    "fecha": "",
-    "agenda": true,
-    "paso": "Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": [],
-    "eje": "LITO"
    }
   },
   {
