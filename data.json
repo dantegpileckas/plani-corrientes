@@ -1,5 +1,5 @@
 {
- "saved": 1797369587091,
+ "saved": 1797369589146,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -496,6 +496,21 @@
    }
   },
   {
+   "id": "mxoydlx2uw6c",
+   "v": {
+    "tema": "Verano Seguro",
+    "desc": "Página directa implementada en el portal",
+    "prio": "",
+    "estado": "",
+    "resp": [],
+    "fecha": "",
+    "agenda": true,
+    "paso": "1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
    "id": "p10",
    "v": {
     "tema": "Separar campos de DNI y CUIT",
@@ -544,21 +559,6 @@
     "fecha": "",
     "agenda": false,
     "paso": "Reproducir con un trámite de QA, revisar la generación (contenido truncado, codificación, cabeceras Content-Type y Content-Disposition), corregir y probar en al menos dos visores.",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
-   }
-  },
-  {
-   "id": "mxoydlx2uw6c",
-   "v": {
-    "tema": "Verano Seguro",
-    "desc": "Página directa implementada en el portal",
-    "prio": "",
-    "estado": "",
-    "resp": [],
-    "fecha": "",
-    "agenda": true,
-    "paso": "1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
    }
