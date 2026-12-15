@@ -1,5 +1,5 @@
 {
- "saved": 1797369688011,
+ "saved": 1797369747739,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -637,10 +637,14 @@
     "eje": "Portal web",
     "prio": "",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Bakanium"
+    ],
     "fecha": "",
-    "agenda": false,
-    "paso": "",
+    "agenda": true,
+    "paso": "Modernización: Relevar el requerimiento\nBakanium: Desarrollar\nCliente: Capacitación",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
    }
