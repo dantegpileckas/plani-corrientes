@@ -1,5 +1,5 @@
 {
- "saved": 1797369533451,
+ "saved": 1797369587091,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -549,6 +549,21 @@
    }
   },
   {
+   "id": "mxoydlx2uw6c",
+   "v": {
+    "tema": "Verano Seguro",
+    "desc": "Página directa implementada en el portal",
+    "prio": "",
+    "estado": "",
+    "resp": [],
+    "fecha": "",
+    "agenda": true,
+    "paso": "1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
    "id": "p14",
    "v": {
     "tema": "Carrito de compra para permisos de pesca y caza",
@@ -588,21 +603,6 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
-   }
-  },
-  {
-   "id": "mxoydlx2uw6c",
-   "v": {
-    "tema": "Verano Seguro",
-    "desc": "Página directa implementada en el portal",
-    "prio": "",
-    "estado": "",
-    "resp": [],
-    "fecha": "",
-    "agenda": false,
-    "paso": "1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
    }
   },
   {
