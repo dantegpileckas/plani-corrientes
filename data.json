@@ -1,5 +1,5 @@
 {
- "saved": 1797367282516,
+ "saved": 1797367292259,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -294,24 +294,6 @@
    }
   },
   {
-   "id": "mxoohuaz926j",
-   "v": {
-    "tema": "Ventanilla Digital: respuestas a ciudadanos",
-    "desc": "Servicio puente respuesta.mi.corrientes.gob.ar: avisa por mail al ciudadano los mensajes que los organismos le escriben desde la Ventanilla Digital del IMI y le permite responder con texto y archivos (la respuesta se carga en el trámite). Funciona en producción en modo prueba: los mails van solo a una casilla interna y solo se procesa el CUIL de prueba. Para salir a producción real falta el email de los ciudadanos.",
-    "prio": "",
-    "estado": "En curso",
-    "resp": [],
-    "fecha": "",
-    "agenda": false,
-    "paso": "Bloqueante: que Portal y Lito envíen el email del gestor al endpoint interno en cada trámite + carga inicial por CSV (o API de contactabilidad del IdP); después salir de modo prueba.\n\n No bloqueante: eventos de SES (configuration set + tópico SNS) a cargo del admin de AWS, y acordar la convivencia con la solución definitiva en Portal y Lito.",
-    "fmxnjwsvid2cd": [
-     "https://drive.google.com/file/d/1yg0EFDXA4uKqVkQnLgt__Nx1ey3vz6xa/view?usp=sharing"
-    ],
-    "fmxp2ddtcbxse": [],
-    "eje": "Integraciones"
-   }
-  },
-  {
    "id": "mxooidrcy4ka",
    "v": {
     "tema": "Primeros Latidos - Retiro de Pañales",
@@ -327,6 +309,24 @@
     ],
     "fmxp2ddtcbxse": [],
     "eje": "Trámites"
+   }
+  },
+  {
+   "id": "mxoohuaz926j",
+   "v": {
+    "tema": "Ventanilla Digital: respuestas a ciudadanos",
+    "desc": "Servicio puente respuesta.mi.corrientes.gob.ar: avisa por mail al ciudadano los mensajes que los organismos le escriben desde la Ventanilla Digital del IMI y le permite responder con texto y archivos (la respuesta se carga en el trámite). Funciona en producción en modo prueba: los mails van solo a una casilla interna y solo se procesa el CUIL de prueba. Para salir a producción real falta el email de los ciudadanos.",
+    "prio": "",
+    "estado": "En curso",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "Bloqueante: que Portal y Lito envíen el email del gestor al endpoint interno en cada trámite + carga inicial por CSV (o API de contactabilidad del IdP); después salir de modo prueba.\n\n No bloqueante: eventos de SES (configuration set + tópico SNS) a cargo del admin de AWS, y acordar la convivencia con la solución definitiva en Portal y Lito.",
+    "fmxnjwsvid2cd": [
+     "https://drive.google.com/file/d/1yg0EFDXA4uKqVkQnLgt__Nx1ey3vz6xa/view?usp=sharing"
+    ],
+    "fmxp2ddtcbxse": [],
+    "eje": "Integraciones"
    }
   },
   {
