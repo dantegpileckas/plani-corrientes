@@ -1,5 +1,5 @@
 {
- "saved": 1797367139411,
+ "saved": 1797367164532,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -260,12 +260,16 @@
     "desc": "Documentación para el uso de Lito, Web, Datos, etc.\n\n1.- Para ciudadanos\n2.- Para formadores",
     "prio": "",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
-    "paso": "Definir formato (video / paso a paso) y primeros trámites a cubrir.",
+    "paso": "Definir formatos",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": ""
    }
   },
   {
