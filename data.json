@@ -1,5 +1,5 @@
 {
- "saved": 1797366036260,
+ "saved": 1797366050340,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -337,7 +337,8 @@
     "agenda": false,
     "paso": "Relevar qué aplicaciones tienen login propio, priorizar por usuarios y trámites, e integrar cada una resolviendo las cuentas existentes.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Integraciones"
    }
   },
   {
