@@ -1,5 +1,5 @@
 {
- "saved": 1797369503970,
+ "saved": 1797369509915,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -576,12 +576,18 @@
     "desc": "Hay trámites que requieren ir a una oficina en un horario y hoy no se puede sacar turno desde LITO ni desde el portal.",
     "prio": "",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Salesforce",
+     "Bakanium"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Definir qué trámites y organismos requieren turno, integrar la agenda de cada organismo y enviar confirmación y recordatorio.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": ""
    }
   },
   {
