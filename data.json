@@ -1,5 +1,5 @@
 {
- "saved": 1797368472243,
+ "saved": 1797368485541,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -520,12 +520,17 @@
     "desc": "Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.",
     "prio": "",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Salesforce"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": ""
    }
   },
   {
