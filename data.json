@@ -1,5 +1,5 @@
 {
- "saved": 1797365758803,
+ "saved": 1797365769651,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -519,6 +519,22 @@
     "tema": "Mensajes de Lito",
     "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
     "eje": "LITO",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "mxp567qrgkoq",
+   "v": {
+    "tema": "Municipios y Provinciales",
+    "desc": "Trámites municipales o nacionales: ser estrictos con lo que se incluye.",
+    "eje": "Trámites",
     "prio": "",
     "estado": "Pendiente",
     "resp": [],
