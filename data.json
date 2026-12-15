@@ -1,5 +1,5 @@
 {
- "saved": 1797364392320,
+ "saved": 1797365758803,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -509,6 +509,22 @@
     "fecha": "",
     "agenda": false,
     "paso": "1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "mxp55zdfmu7i",
+   "v": {
+    "tema": "Mensajes de Lito",
+    "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
+    "eje": "LITO",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
    }
