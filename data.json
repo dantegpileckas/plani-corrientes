@@ -1,5 +1,5 @@
 {
- "saved": 1797366556358,
+ "saved": 1797366562804,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -195,7 +195,7 @@
     "tema": "Trámites en etapa 2",
     "desc": "Integrar los siguientes trámites a la web y a lito\n1.- Preinscripción a los Centros de Desarrollo Infantil (CDI)\n2.- Solicitud de Carnet Único Provincial de Emprendedores\n3.- Asesoramiento para Conformación de Cooperativas\n4.- Certificado de cooperativa en vigencia\n5.- Convocatoria de asamblea ordinaria\n6.- Documentación Post Asamblea - COOPERATIVAS\n7.- Mi credencial digital de salud",
     "prio": "Alta",
-    "estado": "",
+    "estado": "Pendiente",
     "resp": [
      "Modernización",
      "Salesforce"
