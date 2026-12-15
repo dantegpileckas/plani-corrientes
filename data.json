@@ -1,5 +1,5 @@
 {
- "saved": 1797367265187,
+ "saved": 1797367267659,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -265,7 +265,7 @@
      "Planificación"
     ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Seguimiento junto a Pilar de Operaciones",
     "fmxnjwsvid2cd": [
      "https://drive.google.com/file/d/1gZD4zEnY7GOiSKYM0A7AlvQRdxlknaX5/view?usp=sharing"
