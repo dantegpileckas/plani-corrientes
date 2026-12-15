@@ -21,17 +21,16 @@ button{cursor:pointer;border-radius:8px;border:1px solid var(--line);background:
 input,select,textarea{border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:9px 11px;font-size:16px;min-height:42px;width:100%}textarea{resize:vertical}
 .chk{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:500}.chk input,td input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--grn);cursor:pointer}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--side);color:#fff;padding:10px 16px;border-radius:8px;z-index:20;font-weight:600;font-size:14px}
-@media(max-width:820px){.app{grid-template-columns:1fr}.side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px 16px;gap:12px}nav{display:flex}.who{display:none}}
-</style></head><body><div id="root"></div><script id="state" type="application/json">{"saved":0,"meta":{"title":"Agenda Corrientes · próximos 30 días","sub":"Temas pendientes del proyecto Corrientes para meter en agenda entre el 15/12/2026 y el 13/01/2027.","desc":"Los temas marcados en «En agenda» están confirmados; el resto son propuestas a validar. Fechas tentativas.","author":"Dante G Pileckas - Analista de Modernización"},"fields":[{"id":"tema","name":"Tema","type":"text","visible":true},{"id":"desc","name":"Descripción","type":"longtext","visible":true},{"id":"prio","name":"Prioridad","type":"select","visible":true,"options":[{"label":"Alta","color":"rojo"},{"label":"Media","color":"amarillo"},{"label":"Baja","color":"verde"}]},{"id":"estado","name":"Estado","type":"select","visible":true,"options":[{"label":"Pendiente","color":"gris"},{"label":"En curso","color":"amarillo"},{"label":"Bloqueado","color":"rojo"},{"label":"Hecho","color":"verde"}]},{"id":"resp","name":"Responsable","type":"text","visible":true},{"id":"fecha","name":"Fecha objetivo","type":"date","visible":true},{"id":"agenda","name":"En agenda","type":"checkbox","visible":true},{"id":"paso","name":"Próximo paso / Dependencias","type":"longtext","visible":true}],"rows":[{"id":"r1","v":{"tema":"Trámites en etapa 2","desc":"Relevar, cargar y publicar la segunda tanda de trámites en LITO y en el portal (fichas de trámite + flujos conversacionales).","prio":"Alta","estado":"Pendiente","resp":"Dante","fecha":"2027-01-08","agenda":true,"paso":"Definir el listado de trámites con el cliente y priorizar por demanda."}},{"id":"r2","v":{"tema":"Trámite RPI","desc":"Integrar la consulta de trámites del Registro de la Propiedad Inmueble en el portal. La API de desarrollo ya responde.","prio":"Alta","estado":"En curso","resp":"Dante","fecha":"2026-12-23","agenda":true,"paso":"Validar ambiente productivo y corregir la documentación de la API."}},{"id":"r3","v":{"tema":"Portal de prensa","desc":"Definir alcance y diseño del portal de prensa, sumando las mejoras propuestas para Noticias (escuchar, resumen con IA, compartir, temas relacionados).","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2027-01-13","agenda":true,"paso":"Validar la propuesta visual y relevar necesidades con Comunicación."}},{"id":"r4","v":{"tema":"Landing con tutoriales de LITO","desc":"Landing con tutoriales y guías de uso de LITO para la ciudadanía (paso a paso por trámite).","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2027-01-13","agenda":true,"paso":"Definir formato (video / paso a paso) y primeros trámites a cubrir."}},{"id":"r5","v":{"tema":"Feedback de LITO y del portal","desc":"Priorizar y resolver las observaciones enviadas por Comunicación y el IMI.","prio":"Alta","estado":"En curso","resp":"Dante","fecha":"2026-12-22","agenda":false,"paso":"Seguimiento en el tablero de feedback."}},{"id":"r6","v":{"tema":"Mails del IDP Mi Corrientes","desc":"Que el IMI cargue los registros DNS de AWS SES en mi.corrientes.gob.ar para salir del límite de 5 mails por minuto.","prio":"Alta","estado":"Bloqueado","resp":"IMI / Dante","fecha":"2026-12-18","agenda":false,"paso":"Depende del IMI."}},{"id":"r7","v":{"tema":"Servicios básicos en el portal","desc":"Sumar los listados que faltan: bomberos, departamentales y policía rural.","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2026-12-30","agenda":false,"paso":"Depende de que el cliente envíe los datos."}},{"id":"r8","v":{"tema":"Guía de acceso a Mi Corrientes","desc":"Documentación paso a paso con pantallas: inicio de sesión, registro y Mi perfil (con datos ficticios).","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2026-12-22","agenda":false,"paso":""}},{"id":"r9","v":{"tema":"Integraciones externas Mi Corrientes","desc":"Seguimiento de las APIs de IPS, DPEC, DoCoTAD y otras, e informe de estado al cliente.","prio":"Media","estado":"En curso","resp":"Dante","fecha":"2027-01-06","agenda":false,"paso":""}},{"id":"r10","v":{"tema":"Microsoft Clarity en el portal","desc":"Mapas de calor, grabaciones y scroll para medir el uso del portal.","prio":"Baja","estado":"Pendiente","resp":"Dante","fecha":"2027-01-08","agenda":false,"paso":"Luz verde para levantar el ticket a Vacanium."}}]}</script><script id="code">
+@media(max-width:1200px){.app{grid-template-columns:1fr}.side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px 16px;gap:12px}nav{display:flex}.who{display:none}}
+</style></head><body><div id="root"></div><script id="state" type="application/json">{"saved":1797361990919,"meta":{"title":"Welcome Corrientes","sub":"Agenda corrientes y temas priorizados","desc":"Los temas marcados en «En agenda» están confirmados; el resto son propuestas a validar.","author":"Dante G Pileckas - Analista de Modernización"},"fields":[{"id":"tema","name":"Tema","type":"text","visible":true},{"id":"desc","name":"Descripción","type":"longtext","visible":true},{"id":"prio","name":"Prioridad","type":"select","visible":true,"options":[{"label":"Alta","color":"rojo"},{"label":"Media","color":"amarillo"},{"label":"Baja","color":"verde"}]},{"id":"estado","name":"Estado","type":"select","visible":true,"options":[{"label":"Pendiente","color":"gris"},{"label":"En curso","color":"amarillo"},{"label":"Bloqueado","color":"rojo"},{"label":"Hecho","color":"verde"}]},{"id":"resp","name":"Responsable","type":"select","visible":true,"options":[{"label":"Modernización","color":"verde"},{"label":"Salesforce","color":"amarillo"},{"label":"Diseño","color":"azul"},{"label":"Bakanium","color":"gris"},{"label":"Operaciones","color":"rojo"}]},{"id":"fecha","name":"Estimación","type":"number","visible":true},{"id":"agenda","name":"En agenda","type":"checkbox","visible":true},{"id":"paso","name":"Próximo paso / Dependencias","type":"longtext","visible":true},{"id":"fmxnjwsvid2cd","name":"Documentación","type":"url","visible":true},{"id":"fmxp2ddtcbxse","name":"Jira","type":"text","visible":true}],"rows":[{"id":"r1","v":{"tema":"Trámites en etapa 2","desc":"Integrar los siguientes trámites a la web y a lito\n1.- Preinscripción a los Centros de Desarrollo Infantil (CDI)\n2.- Solicitud de Carnet Único Provincial de Emprendedores\n3.- Asesoramiento para Conformación de Cooperativas\n4.- Certificado de cooperativa en vigencia\n5.- Convocatoria de asamblea ordinaria\n6.- Documentación Post Asamblea - COOPERATIVAS\n7.- Mi credencial digital de salud","prio":"","estado":"","resp":"","fecha":"","agenda":false,"paso":"Revisar el material que se tiene de cada uno de estos trámites\nRevisar viabilidad\nRevisar experiencia","fmxnjwsvid2cd":"https://dantegpileckas.github.io/Tablero-tr-mites/","fmxp2ddtcbxse":""}},{"id":"r2","v":{"tema":"Trámite RPI","desc":"Integrar la consulta de trámites del Registro de la Propiedad Inmueble en el portal. La API de desarrollo ya responde.","prio":"","estado":"En curso","resp":"","fecha":"","agenda":false,"paso":"Validar ambiente productivo y corregir la documentación de la API.","fmxnjwsvid2cd":"https://drive.google.com/file/d/1dDO8BIat2ye1GG6lpyrXsEUZecDgnIpu/view?usp=sharing","fmxp2ddtcbxse":""}},{"id":"r3","v":{"tema":"Portal de prensa & Agenda","desc":"Mejoras en el portal (escuchar, resumen con IA, compartir, temas relacionados).","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Validar la propuesta visual y relevar necesidades.","fmxnjwsvid2cd":"https://claude.ai/artifact/EPzfueUmPgrC6rpr998b8m?sk=0G8rozYZuNP7ogtd7S120w","fmxp2ddtcbxse":""}},{"id":"r4","v":{"tema":"Tutorial para el ciudadano","desc":"Documentación para el uso de Lito, Web, Datos, etc.\n\n1.- Para ciudadanos\n2.- Para formadores","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Definir formato (video / paso a paso) y primeros trámites a cubrir.","fmxnjwsvid2cd":"","fmxp2ddtcbxse":""}},{"id":"r5","v":{"tema":"RRSS","desc":"Comentarios que dejan los usuarios\nAnalizarlo y revisar ajustes o mejoras","prio":"","estado":"En curso","resp":"","fecha":"","agenda":false,"paso":"","fmxnjwsvid2cd":"https://drive.google.com/file/d/1gZD4zEnY7GOiSKYM0A7AlvQRdxlknaX5/view?usp=sharing","fmxp2ddtcbxse":""}},{"id":"mxoohuaz926j","v":{"tema":"Ventanilla Digital: respuestas a ciudadanos","desc":"Servicio puente respuesta.mi.corrientes.gob.ar: avisa por mail al ciudadano los mensajes que los organismos le escriben desde la Ventanilla Digital del IMI y le permite responder con texto y archivos (la respuesta se carga en el trámite). Funciona en producción en modo prueba: los mails van solo a una casilla interna y solo se procesa el CUIL de prueba. Para salir a producción real falta el email de los ciudadanos.","prio":"","estado":"En curso","resp":"","fecha":"","agenda":false,"paso":"Bloqueante: que Portal y Lito envíen el email del gestor al endpoint interno en cada trámite + carga inicial por CSV (o API de contactabilidad del IdP); después salir de modo prueba.\n\n No bloqueante: eventos de SES (configuration set + tópico SNS) a cargo del admin de AWS, y acordar la convivencia con la solución definitiva en Portal y Lito.","fmxnjwsvid2cd":"https://drive.google.com/file/d/1yg0EFDXA4uKqVkQnLgt__Nx1ey3vz6xa/view?usp=sharing","fmxp2ddtcbxse":""}},{"id":"mxooidrcy4ka","v":{"tema":"Primeros Latidos - Retiro de Pañales","desc":"Que las ~3.000 embarazadas del plan Primeros Latidos puedan preguntarle a LITO cuándo retirar ese mes la tarjeta para comprar pañales.\n\nDesafío: solo ellas pueden ver esa información, así que hay que restringir el contenido por DNI. Ya tenemos el Excel con la base de embarazadas (DNIs).","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"1) Revisar con Kim, Juampi y el equipo técnico si LITO puede mostrar contenido segmentado por DNI (validación de identidad, cruce con el listado, flujo). \n2) Proponer el flujo: cómo se identifica la usuaria, qué responde LITO y qué pasa si el DNI no está en el listado. \n3) Definir cómo se cargan y actualizan cada mes las fechas de retiro y quién las provee. \n4) Pedirle a Caro (o vía Heidi) las fechas. \n\nPreguntas abiertas: ¿fechas iguales para todas o por zona?, ¿el listado cambia con altas y bajas?, ¿restricciones de privacidad para usarlo en LITO?","fmxnjwsvid2cd":"https://docs.google.com/document/d/11P1RFrYiDtJr09yuL_rkS0W9ie75odo4wXyy5_qODdQ/edit?usp=sharing","fmxp2ddtcbxse":""}},{"id":"p2","v":{"tema":"Mi credencial digital de salud","desc":"Trámite de etapa 2 (Ministerio de Salud Pública) todavía sin LITO ni link al portal. Falta documentación actualizada de la consulta y un usuario de prueba con credencial asociada.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Pedir la documentación (endpoints, autenticación, parámetros, respuestas y errores) y que asocien una credencial al usuario de prueba (CUIT 27410255133). Probar la consulta y documentar los errores.","fmxnjwsvid2cd":""}},{"id":"p4","v":{"tema":"Mi Corrientes como IdP en todas las apps web","desc":"Que el ciudadano use una sola cuenta en todas las aplicaciones web de la provincia.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Relevar qué aplicaciones tienen login propio, priorizar por usuarios y trámites, e integrar cada una resolviendo las cuentas existentes.","fmxnjwsvid2cd":""}},{"id":"p1","v":{"tema":"Consulta de licencias de caza y pesca en LITO","desc":"Trámite lanzado en el portal, pero en LITO webchat y WhatsApp sigue en desarrollo.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Terminar la integración en LITO webchat y WhatsApp y probarla en los dos canales.","fmxnjwsvid2cd":""}},{"id":"p7","v":{"tema":"Campos condicionales en formularios","desc":"El ciudadano ve campos que no le aplican porque no hay reglas para mostrarlos u ocultarlos.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Listar por trámite los campos que dependen de otra respuesta, definir cada regla y aplicarla: un campo oculto no se valida ni se envía.","fmxnjwsvid2cd":""}},{"id":"p3","v":{"tema":"Versionado y aviso de cambios de la API","desc":"La API cambia seguido sin aviso ni versión documentada. La documentación V1 es un PDF sin Swagger/OpenAPI, repositorio, changelog ni política de versionado, y las integraciones pueden romperse.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Pedir a DGR: especificación Swagger/OpenAPI, repositorio versionado (GitHub), changelog por versión, aviso automático de cambios y política de versionado con preaviso. Confirmar si el ambiente de pruebas cubre todos los endpoints de Mi Corrientes.","fmxnjwsvid2cd":""}},{"id":"p6","v":{"tema":"Estados del trámite de punta a punta","desc":"Los trámites no tienen pasos intermedios claros ni contemplan que el organismo pida correcciones.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Definir estados y transiciones (Iniciado, En revisión, Requiere subsanación, Aprobado / Rechazado, Comunicación final) y permitir corregir solo lo señalado sin iniciar el trámite de nuevo.","fmxnjwsvid2cd":""}},{"id":"p8","v":{"tema":"No volver a pedir datos de gestor y titular","desc":"Los formularios piden datos que ya llegan en los objetos gestor y titular.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Mapear por trámite qué datos ya vienen, quitarlos o mostrarlos precargados y de solo lectura, y dejar un camino para corregirlos si hace falta.","fmxnjwsvid2cd":""}},{"id":"p9","v":{"tema":"Consignas claras para el ciudadano","desc":"Hay parámetros ambiguos: por ejemplo, «localidad» puede ser la de residencia, la laboral o la de la huerta.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Reescribir cada parámetro ambiguo con una consigna que diga qué dato se pide y para qué, y validarla con personas que no conozcan el trámite.","fmxnjwsvid2cd":""}},{"id":"p10","v":{"tema":"Separar campos de DNI y CUIT","desc":"Hay parámetros que aceptan DNI o CUIT indistintamente y no se pueden validar bien.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Listarlos y separarlos en campos con su propia validación. Si el trámite admite los dos, preguntar primero cuál corresponde.","fmxnjwsvid2cd":""}},{"id":"p11","v":{"tema":"Campos para persona física y jurídica","desc":"Hay trámites que admiten los dos tipos de persona, con datos y validaciones distintas. La consulta fiscal de DGR rechaza los CUIT de personas jurídicas (prefijos 30, 33 y 34).","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Definir por trámite los campos de cada tipo: validar identidad para persona física; datos de la entidad y de su representante para persona jurídica.","fmxnjwsvid2cd":""}},{"id":"p12","v":{"tema":"Equipo de atención ciudadana","desc":"Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.","fmxnjwsvid2cd":""}},{"id":"p13","v":{"tema":"PDF roto de la credencial de pesca y caza","desc":"El PDF que se descarga desde la credencial llega roto y no abre en un visor de PDF.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Reproducir con un trámite de QA, revisar la generación (contenido truncado, codificación, cabeceras Content-Type y Content-Disposition), corregir y probar en al menos dos visores.","fmxnjwsvid2cd":""}},{"id":"p14","v":{"tema":"Carrito de compra para permisos de pesca y caza","desc":"Los permisos de pesca y caza, y otras credenciales tipo permiso o entrada, se obtienen sin un carrito que agrupe la compra.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Diseñar el flujo (selección, carrito, confirmación y emisión) y definir con el área el medio de pago y las reglas de cancelación, que todavía no están definidos.","fmxnjwsvid2cd":""}},{"id":"p15","v":{"tema":"Turneros","desc":"Hay trámites que requieren ir a una oficina en un horario y hoy no se puede sacar turno desde LITO ni desde el portal.","prio":"","estado":"Pendiente","resp":"","fecha":"","agenda":false,"paso":"Definir qué trámites y organismos requieren turno, integrar la agenda de cada organismo y enviar confirmación y recordatorio.","fmxnjwsvid2cd":""}},{"id":"mxoydlx2uw6c","v":{"tema":"Verano Seguro","desc":"Página directa implementada en el portal","prio":"","estado":"","resp":"","fecha":"","agenda":false,"paso":"1.- Llevar modelo a diseño y recibir feedback\n2.- Implementarla en STG\n3.- Aprobación por Operaciones","fmxnjwsvid2cd":""}}]}</script><script id="code">
 {
-const HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agenda Corrientes · Backoffice</title><meta name="claude:search" content="Backoffice para gestionar los temas pendientes de un proyecto durante los próximos 30 días. Tiene menú lateral, indicadores, barra de estado, filtros, una tabla editable y un panel para crear o editar temas. Se pueden configurar las columnas y su tipo de dato: texto, desplegable con colores, casilla, fecha o número. Es un panel de administración, tracker o agenda de proyecto en rojo, amarillo y verde."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">';
 const VIEWCSS=`
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:4px solid var(--ink);margin-bottom:22px}
 h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
 .top p{margin:8px 0 0;max-width:70ch}.top .mute{margin-top:2px;font-size:14px}
 .acts{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .st{font-size:13px;color:var(--mute);display:inline-flex;align-items:center;gap:6px;margin-right:4px}.st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--grn))}
-.banner{background:color-mix(in srgb,var(--amb) 22%,transparent);border-radius:8px;padding:10px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.banner{background:color-mix(in srgb,var(--amb) 22%,transparent);border-radius:8px;padding:10px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--pan)}
 .kpi{padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
 .kpi b{display:block;font-size:42px;line-height:1;font-weight:800;color:var(--c)}.kpi span{display:block;font-weight:700;margin-top:8px}.kpi small{color:var(--mute);font-size:13px}
@@ -39,53 +38,107 @@ h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0;font-weight:800;lett
 .stk{display:flex;height:36px;border-radius:8px;overflow:hidden;gap:2px}
 .stk span{background:var(--c);color:var(--t);font-size:13px;font-weight:700;padding:0 10px;display:flex;align-items:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:30px}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
-.tools input[type=search]{flex:1 1 240px;width:auto}.tools select{width:auto;flex:0 1 190px}.tools .pri{margin-left:auto}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{text-align:left;background:var(--pan);border-bottom:2px solid var(--ink);padding:0}
-.sort{border:0;background:none;padding:10px 12px;width:100%;text-align:left;font-weight:700;min-height:44px;border-radius:0;white-space:nowrap}
-td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tools input[type=search]{flex:1 1 240px;width:auto}.tools select{width:auto;flex:0 1 180px}.tools .pri{margin-left:auto}
+.scroll{overflow:auto;max-height:calc(100vh - 110px);border:1px solid var(--line);border-radius:10px;overscroll-behavior:contain}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
+th{text-align:left;background:var(--pan);border-bottom:2px solid var(--ink);padding:0;position:sticky;top:0;z-index:2;vertical-align:bottom}
+th:first-child{left:0;z-index:3}
+tbody td:first-child{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:1px 0 0 var(--line)}tbody tr[data-id]:hover td:first-child{background:var(--pan)}
+.sort{border:0;background:none;padding:9px 10px;width:100%;text-align:left;font-weight:700;min-height:44px;border-radius:0;white-space:normal;line-height:1.25}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:var(--pan)}
-td.t-longtext{min-width:250px;color:var(--mute)}td.t-text:first-child{min-width:170px}td.t-checkbox{text-align:center}
+td.t-longtext{min-width:210px;max-width:320px;color:var(--mute)}td.t-text:first-child{min-width:160px;max-width:220px}td.t-checkbox{text-align:center}td.t-multi{min-width:130px}td.t-url{min-width:118px}td.t-select{min-width:96px}
+tbody tr[data-id] td:first-child::before{content:'⠿';color:var(--mute);margin-right:7px;cursor:grab;font-weight:400}
+tbody tr.drag{outline:2px dashed var(--amb);outline-offset:-2px;background:var(--pan);box-shadow:0 10px 26px rgb(0 0 0/.3)}
+body.rowdrag,body.rowdrag *{cursor:grabbing!important;user-select:none!important}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap;background:color-mix(in srgb,var(--c) 18%,transparent);color:color-mix(in srgb,var(--c) 58%,var(--ink))}
 .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.pills{display:flex;flex-wrap:wrap;gap:4px}
+.links{display:grid;gap:4px}.lk{display:flex;gap:6px;margin-bottom:6px}.lk input{flex:1}.lk button{min-height:42px;padding:0 12px}
+.lnk{font-weight:700;color:light-dark(#0a5cff,#6ea0ff);text-decoration:none;white-space:nowrap}.lnk:hover{text-decoration:underline}
 .date{white-space:nowrap}.date.late{color:var(--red);font-weight:700}.date.soon{color:color-mix(in srgb,var(--amb) 65%,var(--ink));font-weight:700}
 .mute{color:var(--mute)}.empty{text-align:center;color:var(--mute);padding:28px}.foot{color:var(--mute);font-size:13px}
 h2{font-size:21px;margin:26px 0 8px}h2:first-child{margin-top:0}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 14px}
 .fl{display:grid;gap:5px;margin-bottom:12px}.fl label{font-weight:600;font-size:14px;display:flex;justify-content:space-between;gap:8px}.fl small{color:var(--mute);font-weight:500}
+.ms{display:flex;flex-wrap:wrap;gap:8px}
+.mso{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 8px;font-weight:600;font-size:14px;cursor:pointer;user-select:none}
+.mso input{width:18px;height:18px;min-height:0;margin:0;accent-color:var(--c)}
+.mso:has(input:checked){background:color-mix(in srgb,var(--c) 18%,transparent);border-color:var(--c)}
 .fc{border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:10px;padding:12px;margin-bottom:10px;background:var(--pan)}
 .fr{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.fr .fn{flex:1 1 200px;width:auto;font-weight:700}.fr select{width:auto}
 .num{font-weight:800;color:var(--mute);width:22px}.mv{display:flex;gap:6px;margin-left:auto}
 .opts{display:grid;gap:8px;margin:12px 0 0 32px}.op{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.op .pill{min-width:96px}.op input{flex:1 1 160px;width:auto}.op select{width:auto}
 .scrim{position:fixed;inset:0;background:rgb(0 0 0/.38);z-index:9}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(460px,100%);background:var(--bg);border-left:4px solid var(--red);z-index:10;overflow:auto;padding:20px 20px 0;box-shadow:-10px 0 30px rgb(0 0 0/.18)}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--bg);border-left:4px solid var(--red);z-index:10;overflow:auto;padding:20px 20px 0;box-shadow:-10px 0 30px rgb(0 0 0/.18)}
 .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h2{margin:0}
 .df{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:12px 0 20px;border-top:1px solid var(--line)}.df .danger{margin-left:auto}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
+.gh ol{padding-left:20px;margin:6px 0 14px}.gh li{margin-bottom:6px}.gh code{background:var(--pan);padding:1px 6px;border-radius:5px;font-size:14px}.gh .ok{color:var(--grn);font-weight:700}
+@media(max-width:600px){.scroll{max-height:none;border:0}th,tbody td:first-child{position:static;box-shadow:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
 const SHELL=`<style>${VIEWCSS}</style><div class="app">
 <aside class="side"><div class="brand"><span class="dots"><i style="background:var(--red)"></i><i style="background:var(--amb)"></i><i style="background:var(--grn)"></i></span>Prosumia<small>Backoffice</small></div>
 <nav><a href="#temas" data-v="temas">Temas</a><a href="#campos" data-v="campos">Campos y tipos</a></nav><div class="who" id="who"></div></aside>
 <main><header class="top"><div><h1 id="t"></h1><p id="sub"></p><p id="desc" class="mute"></p></div>
-<div class="acts"><span id="st" class="st">Listo</span><button id="undo" class="ghost">Deshacer</button><button id="csv" class="ghost">Copiar CSV</button></div></header>
+<div class="acts"><span id="st" class="st">Listo</span><button id="undo" class="ghost">Deshacer</button><button id="csv" class="ghost">Copiar CSV</button><button id="pdf" class="ghost">Descargar PDF</button><button id="gh" class="ghost">Conectar GitHub</button></div></header>
 <div id="banner" class="banner" hidden></div>
 <section id="v-temas"><div class="kpis" id="kpis"></div><div class="bar" id="bar"></div>
-<div class="tools"><input id="q" type="search" placeholder="Buscar tema, descripción, responsable…" aria-label="Buscar"><select id="fe" aria-label="Filtrar por estado"></select><select id="fp" aria-label="Filtrar por prioridad"></select><label class="chk"><input type="checkbox" id="fa"> Solo en agenda</label><button id="add" class="pri">+ Nuevo tema</button></div>
+<div class="tools"><input id="q" type="search" placeholder="Buscar tema, descripción, responsable…" aria-label="Buscar"><select id="fx" aria-label="Filtrar por eje"></select><select id="fe" aria-label="Filtrar por estado"></select><select id="fp" aria-label="Filtrar por prioridad"></select><select id="fr" aria-label="Filtrar por responsable"></select><label class="chk"><input type="checkbox" id="fa"> Solo en agenda</label><button id="add" class="pri">+ Nuevo tema</button></div>
 <div class="scroll"><table class="stack" id="tbl"></table></div><p class="foot" id="count"></p></section>
 <section id="v-campos" hidden><h2>Datos del tablero</h2><div class="meta" id="meta"></div>
-<h2>Campos de la tabla</h2><p class="mute">Cada campo es una columna: cambiá su nombre, su tipo de dato, el orden y si se muestra en la tabla. Los desplegables llevan opciones con color.</p>
+<h2>Campos de la tabla</h2><p class="mute">Cada campo es una columna: cambiá su nombre, su tipo de dato, el orden y si se muestra en la tabla. Los desplegables llevan opciones con color; el desplegable múltiple permite elegir más de una.</p>
 <div id="fields"></div><button id="addf" class="pri">+ Agregar campo</button></section></main></div>
-<div class="scrim" id="scrim" hidden></div><aside class="drawer" id="drawer" hidden aria-label="Editar tema"></aside><div class="toast" id="toast" hidden></div>`;
+<div class="scrim" id="scrim" hidden></div><aside class="drawer" id="drawer" hidden aria-label="Panel lateral"></aside><div class="toast" id="toast" hidden></div>`;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const COLORS={rojo:'#e6261f',amarillo:'#ffb400',verde:'#00a05a',gris:'#8a8f98',azul:'#0a5cff'};
-const CNAME={rojo:'Rojo',amarillo:'Amarillo',verde:'Verde',gris:'Gris',azul:'Azul'};
-const TYPES={text:'Texto',longtext:'Texto largo',select:'Desplegable',checkbox:'Casilla',date:'Fecha',number:'Número'};
-const LS='bo-corrientes-v1';
-let S=JSON.parse($('#state').textContent);
-let art=null,readOnly=false,timer=null,recovered=false;
-try{const l=JSON.parse(localStorage.getItem(LS)||'null');if(l&&l.saved>S.saved){S=l;recovered=true}}catch(e){}
+const COLORS={rojo:'#e6261f',amarillo:'#ffb400',verde:'#00a05a',gris:'#8a8f98',azul:'#0a5cff',naranja:'#ff7a1a',violeta:'#7a4fd6',celeste:'#14a3c7',rosa:'#e0528a'};
+const CNAME={rojo:'Rojo',amarillo:'Amarillo',verde:'Verde',gris:'Gris',azul:'Azul',naranja:'Naranja',violeta:'Violeta',celeste:'Celeste',rosa:'Rosa'};
+const TYPES={text:'Texto',longtext:'Texto largo',select:'Desplegable',multi:'Desplegable múltiple',checkbox:'Casilla',date:'Fecha',number:'Número',url:'Link (uno o más)'};
+const AREAS=[['Modernización','rojo'],['Diseño','violeta'],['Cuentas','azul'],['Planificación','amarillo'],['Cliente','verde'],['Salesforce','celeste'],['Bakanium','naranja'],['Desarrollo','gris']];
+const EJES=[['LITO','rojo'],['Portal web','azul'],['Mi Corrientes','verde'],['Trámites','amarillo'],['Integraciones','violeta']];
+const LS='bo-corrientes-v1',TK='bo-corrientes-gh-token',RK='bo-corrientes-gh-repo';
+const norm=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim().replace(/bacanium/g,'bakanium');
+const isMulti=f=>f&&f.type==='multi';
+const arr=v=>Array.isArray(v)?v:(v==null||v===''?[]:[String(v)]);
+const links=v=>(Array.isArray(v)?v:String(v??'').split(/\s+/)).map(x=>String(x).trim()).filter(Boolean);
+const ltext=f=>f.linkText||'Ver link';
+
+/* ---------- migración de datos (idempotente) ---------- */
+function toTokens(v,f){const out=[];
+ String(Array.isArray(v)?v.join(','):v??'').split(/\s*(?:\+|,|;|\/|&|\by\b)\s*/i).map(t=>t.trim()).filter(Boolean).forEach(t=>{
+  let o=(f.options||[]).find(o=>norm(o.label)===norm(t));
+  if(!o){o={label:t,color:'gris'};(f.options=f.options||[]).push(o)}
+  if(!out.includes(o.label))out.push(o.label)});
+ return out}
+function migrate(x){if(!x||!Array.isArray(x.fields))return x;if((x.schema||1)<2)migrate2(x);if(x.schema<3)migrate3(x);return x}
+function migrate2(x){
+ const F=id=>x.fields.find(f=>f.id===id);
+ const fe=F('fecha');if(fe&&/fecha objetivo/i.test(fe.name))fe.name='Estimación';
+ let doc=F('doc')||x.fields.find(f=>/^links?$|documentaci/i.test(String(f.name).trim()));
+ if(doc){if(/^links?$/i.test(String(doc.name).trim()))doc.name='Documentación';doc.type='url'}else{doc={id:'doc',name:'Documentación',type:'url',visible:true};x.fields.push(doc)}
+ let jira=F('jira')||x.fields.find(f=>/jira/i.test(String(f.name)));
+ if(jira){jira.type='url'}else x.fields.splice(x.fields.indexOf(doc)+1,0,{id:'jira',name:'Jira',type:'url',visible:true});
+ if(!F('eje')){const d=x.fields.findIndex(f=>f.id==='desc');x.fields.splice(d>=0?d+1:1,0,{id:'eje',name:'Eje',type:'select',visible:true,options:EJES.map(([label,color])=>({label,color}))})}
+ let rf=F('resp');
+ if(!rf){rf={id:'resp',name:'Responsable',type:'text',visible:true};x.fields.push(rf)}
+ if(rf.type!=='multi'){const known=AREAS.map(([label,color])=>({label,color}));
+  (rf.options||[]).forEach(o=>{if(!known.some(k=>norm(k.label)===norm(o.label)))known.push(o)});
+  rf.options=known;(x.rows||[]).forEach(r=>{r.v[rf.id]=toTokens(r.v[rf.id],rf)});rf.type='multi'}
+ x.schema=2;return x}
+function migrate3(x){
+ x.fields.forEach(f=>{if(f.type!=='url')return;
+  if(f.id==='doc'||/documentaci/i.test(f.name)){if(/^link documentaci[oó]n$/i.test(f.name))f.name='Documentación';if(!f.linkText)f.linkText='Ver documento'}
+  else if(f.id==='jira'||/jira/i.test(f.name)){if(/^link card jira$/i.test(f.name))f.name='Jira';if(!f.linkText)f.linkText='Ver link'}
+  else if(!f.linkText)f.linkText='Ver link';
+  (x.rows||[]).forEach(r=>{r.v[f.id]=links(r.v[f.id])})});
+ x.schema=3;return x}
+
+/* ---------- estado ---------- */
+let S=migrate(JSON.parse($('#state').textContent));
+let readOnly=false;
+try{const l=migrate(JSON.parse(localStorage.getItem(LS)||'null'));if(l&&(l.saved||0)>(S.saved||0))S=l}catch(e){}
 $('#root').innerHTML=SHELL;
-const view={q:'',fe:'',fp:'',fa:false,sort:null};
+const view={q:'',fe:'',fp:'',fx:'',fr:'',fa:false,sort:null};
 const fld=id=>S.fields.find(f=>f.id===id);
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const today=(()=>{const d=new Date();d.setHours(0,0,0,0);return d})();
@@ -93,95 +146,194 @@ const parseD=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Da
 const days=d=>Math.round((d-today)/864e5);
 const p2=n=>String(n).padStart(2,'0');
 const fmtD=s=>{const d=parseD(s);return d?p2(d.getDate())+'/'+p2(d.getMonth()+1)+'/'+d.getFullYear():''};
+const hhmm=()=>{const d=new Date();return p2(d.getHours())+':'+p2(d.getMinutes())};
 const optC=(f,l)=>{const o=(f.options||[]).find(o=>o.label===l);return COLORS[o&&o.color]||COLORS.gris};
 const pill=(f,v)=>v?`<span class="pill" style="--c:${optC(f,v)}">${esc(v)}</span>`:'<span class="mute">—</span>';
+const href=u=>{u=String(u||'').trim();return /^https?:\/\//i.test(u)?u:'https://'+u};
 const isDone=r=>r.v.estado==='Hecho';
 const dash='<span class="mute">—</span>';
 function cell(f,r,first){const v=r.v[f.id];
  switch(f.type){
  case 'select':return pill(f,v);
+ case 'multi':{const a=arr(v);return a.length?`<span class="pills">${a.map(x=>pill(f,x)).join('')}</span>`:dash}
+ case 'url':{const a=links(v);return a.length?`<span class="links">${a.map((u,i)=>`<a class="lnk" href="${esc(href(u))}" target="_blank" rel="noopener" title="${esc(u)}">${esc(ltext(f))}${a.length>1?' '+(i+1):''} ↗</a>`).join('')}</span>`:dash}
  case 'checkbox':return `<input type="checkbox" class="tg" data-r="${esc(r.id)}" data-f="${esc(f.id)}" ${v?'checked':''} ${readOnly?'disabled':''} aria-label="${esc(f.name)}">`;
  case 'date':{const d=parseD(v);if(!d)return dash;const n=days(d);let c='',x='';if(!isDone(r)){if(n<0){c='late';x=' · vencido'}else if(n===0){c='soon';x=' · hoy'}else if(n<=7){c='soon';x=` · en ${n} d`}}return `<span class="date ${c}">${fmtD(v)}${x}</span>`}
  case 'number':return v===''||v==null?dash:esc(v);
- default:return v===''||v==null?(f.type==='longtext'?'':dash):first?`<b>${esc(v)}</b>`:esc(v)}}
-function rowsView(){let rs=S.rows.slice();const q=view.q.trim().toLowerCase();
- if(q)rs=rs.filter(r=>S.fields.some(f=>String(r.v[f.id]??'').toLowerCase().includes(q)));
+ default:return v===''||v==null?(f.type==='longtext'?'':dash):first?`<b>${esc(v)}</b>`:f.type==='longtext'?`<div class="clamp" title="${esc(v)}">${esc(v)}</div>`:esc(v)}}
+function sortRows(rs){const f=view.sort&&fld(view.sort.id);if(!f)return rs;
+ const k=r=>{let v=r.v[f.id];if(f.type==='multi'){v=arr(v);const i=v.length?(f.options||[]).findIndex(o=>o.label===v[0]):-1;return i<0?999:i}
+  if(f.type==='select'){const i=(f.options||[]).findIndex(o=>o.label===v);return i<0?999:i}if(f.type==='checkbox')return v?0:1;if(f.type==='number')return v===''||v==null?Infinity:+v;return v==null||v===''?'￿':String(v).toLowerCase()};
+ return rs.slice().sort((a,b)=>{const x=k(a),y=k(b);return (x<y?-1:x>y?1:0)*view.sort.dir})}
+function rowsView(){let rs=S.rows.slice();const q=norm(view.q);
+ if(q)rs=rs.filter(r=>S.fields.some(f=>norm(arr(r.v[f.id]).join(' ')).includes(q)));
  if(view.fe)rs=rs.filter(r=>r.v.estado===view.fe);
  if(view.fp)rs=rs.filter(r=>r.v.prio===view.fp);
+ if(view.fx)rs=rs.filter(r=>r.v.eje===view.fx);
+ if(view.fr)rs=rs.filter(r=>arr(r.v.resp).includes(view.fr));
  if(view.fa)rs=rs.filter(r=>r.v.agenda===true);
- const f=view.sort&&fld(view.sort.id);
- if(f){const k=r=>{const v=r.v[f.id];if(f.type==='select'){const i=(f.options||[]).findIndex(o=>o.label===v);return i<0?999:i}if(f.type==='checkbox')return v?0:1;if(f.type==='number')return v===''||v==null?Infinity:+v;return v==null||v===''?'￿':String(v).toLowerCase()};
-  rs.sort((a,b)=>{const x=k(a),y=k(b);return (x<y?-1:x>y?1:0)*view.sort.dir})}
- return rs}
+ return sortRows(rs)}
 function renderTable(){const cols=S.fields.filter(f=>f.visible!==false);const rs=rowsView();
  const th=cols.map(f=>`<th><button class="sort" data-s="${esc(f.id)}">${esc(f.name)}${view.sort&&view.sort.id===f.id?(view.sort.dir>0?' ↑':' ↓'):''}</button></th>`).join('');
  const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}</td>`).join('')}</tr>`).join('');
  $('#tbl').innerHTML=`<thead><tr>${th}</tr></thead><tbody>${tb||`<tr><td colspan="${cols.length||1}" class="empty">No hay temas con estos filtros.</td></tr>`}</tbody>`;
- $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para editarla`}
+ $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para editarla · arrastrá desde ⠿ para cambiar el orden`}
 function renderKpis(){const R=S.rows,open=R.filter(r=>!isDone(r));
- const due=id=>open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)>=0&&days(d)<=7}).length;
+ const due=()=>open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)>=0&&days(d)<=7}).length;
  const late=open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)<0}).length;
  const K=[['Temas',R.length,'var(--ink)','en el tablero'],
- ['En agenda',fld('agenda')?R.filter(r=>r.v.agenda===true).length:'—','var(--grn)','confirmados'],
+ ['En agenda',fld('agenda')?R.filter(r=>r.v.agenda===true).length:'—','var(--grn)','priorizados'],
  ['Prioridad alta',fld('prio')?open.filter(r=>r.v.prio==='Alta').length:'—','var(--red)','sin terminar'],
  ['Bloqueados',fld('estado')?R.filter(r=>r.v.estado==='Bloqueado').length:'—','var(--red)','esperan a terceros'],
- ['Vencen en 7 días',fld('fecha')?due():'—','var(--amb)',late?`${late} vencido${late>1?'s':''}`:'ninguno vencido']];
+ ['Estimados a 7 días',fld('fecha')?due():'—','var(--amb)',late?`${late} con estimación vencida`:'ninguno vencido']];
  $('#kpis').innerHTML=K.map(([l,n,c,h])=>`<div class="kpi" style="--c:${c}"><b>${n}</b><span>${l}</span><small>${esc(h)}</small></div>`).join('');
  const fe=fld('estado');
  if(fe&&fe.type==='select'&&R.length){const parts=(fe.options||[]).map(o=>({o,n:R.filter(r=>r.v.estado===o.label).length})).filter(p=>p.n);
   const done=R.filter(isDone).length;
   $('#bar').innerHTML=`<div class="bh"><b>Estado general</b><span>${Math.round(done/R.length*100)}% terminado</span></div><div class="stk">${parts.map(p=>`<span style="--c:${COLORS[p.o.color]||COLORS.gris};--t:${p.o.color==='amarillo'?'#111':'#fff'};flex:${p.n}" title="${esc(p.o.label)}: ${p.n}">${esc(p.o.label)} · ${p.n}</span>`).join('')}</div>`;$('#bar').hidden=false}
  else $('#bar').hidden=true}
-function renderFilters(){const mk=(id,el,ph)=>{const f=fld(id);el.hidden=!(f&&f.type==='select');if(el.hidden)return;el.innerHTML=`<option value="">${ph}</option>`+(f.options||[]).map(o=>`<option ${view[el.id]===o.label?'selected':''}>${esc(o.label)}</option>`).join('')};
- mk('estado',$('#fe'),'Todos los estados');mk('prio',$('#fp'),'Todas las prioridades');$('#fa').closest('label').hidden=!fld('agenda')}
+function renderFilters(){const mk=(id,el,ph)=>{const f=fld(id);el.hidden=!(f&&(f.type==='select'||f.type==='multi'));if(el.hidden){view[el.id]='';return}if(view[el.id]&&!(f.options||[]).some(o=>o.label===view[el.id]))view[el.id]='';el.innerHTML=`<option value="">${ph}</option>`+(f.options||[]).map(o=>`<option ${view[el.id]===o.label?'selected':''}>${esc(o.label)}</option>`).join('')};
+ mk('eje',$('#fx'),'Todos los ejes');mk('estado',$('#fe'),'Todos los estados');mk('prio',$('#fp'),'Todas las prioridades');mk('resp',$('#fr'),'Todas las áreas');$('#fa').closest('label').hidden=!fld('agenda')}
 function renderFields(){const M=[['title','Título'],['sub','Subtítulo'],['desc','Descripción'],['author','Firma']];
  $('#meta').innerHTML=M.map(([k,l])=>`<div class="fl"><label for="m-${k}">${l}</label>${k==='desc'?`<textarea id="m-${k}" data-m="${k}" rows="2">${esc(S.meta[k])}</textarea>`:`<input id="m-${k}" data-m="${k}" value="${esc(S.meta[k])}">`}</div>`).join('');
  const n=S.fields.length;
  $('#fields').innerHTML=S.fields.map((f,i)=>`<div class="fc" data-f="${esc(f.id)}"><div class="fr"><span class="num">${i+1}</span>
  <input class="fn" data-k="name" value="${esc(f.name)}" aria-label="Nombre del campo">
  <select data-k="type" aria-label="Tipo de dato">${Object.entries(TYPES).map(([t,l])=>`<option value="${t}" ${t===f.type?'selected':''}>${l}</option>`).join('')}</select>
- <label class="chk"><input type="checkbox" data-k="visible" ${f.visible!==false?'checked':''}> En tabla</label>
+ ${f.type==='url'?`<input data-k="linkText" value="${esc(ltext(f))}" aria-label="Texto que se muestra en el link" title="Texto que se muestra en el link" style="width:170px">`:''}<label class="chk"><input type="checkbox" data-k="visible" ${f.visible!==false?'checked':''}> En tabla</label>
  <span class="mv"><button class="ghost" data-a="up" ${i?'':'disabled'} aria-label="Subir">↑</button><button class="ghost" data-a="down" ${i<n-1?'':'disabled'} aria-label="Bajar">↓</button><button class="danger" data-a="del">Eliminar</button></span></div>
- ${f.type==='select'?`<div class="opts">${(f.options||[]).map((o,j)=>`<div class="op" data-o="${j}"><span class="pill" style="--c:${COLORS[o.color]||COLORS.gris}">${esc(o.label)}</span><input data-ok="label" value="${esc(o.label)}" aria-label="Opción"><select data-ok="color" aria-label="Color">${Object.keys(COLORS).map(c=>`<option value="${c}" ${c===o.color?'selected':''}>${CNAME[c]}</option>`).join('')}</select><button class="ghost" data-a="delo">Quitar</button></div>`).join('')}<div><button class="ghost" data-a="addo">+ Opción</button></div></div>`:''}</div>`).join('')}
+ ${f.type==='select'||f.type==='multi'?`<div class="opts">${(f.options||[]).map((o,j)=>`<div class="op" data-o="${j}"><span class="pill" style="--c:${COLORS[o.color]||COLORS.gris}">${esc(o.label)}</span><input data-ok="label" value="${esc(o.label)}" aria-label="Opción"><select data-ok="color" aria-label="Color">${Object.keys(COLORS).map(c=>`<option value="${c}" ${c===o.color?'selected':''}>${CNAME[c]}</option>`).join('')}</select><button class="ghost" data-a="delo">Quitar</button></div>`).join('')}<div><button class="ghost" data-a="addo">+ Opción</button></div></div>`:''}</div>`).join('')}
 function renderAll(){$('#t').textContent=S.meta.title;$('#sub').textContent=S.meta.sub;$('#desc').textContent=S.meta.desc;$('#who').textContent=S.meta.author;
  $('#undo').disabled=!S.undo||readOnly;$('#add').disabled=readOnly;$('#addf').disabled=readOnly;
- renderKpis();renderFilters();renderTable();renderFields();route()}
+ renderKpis();renderFilters();renderTable();renderFields();route();ghButton()}
 function route(){const v=location.hash==='#campos'?'campos':'temas';$('#v-temas').hidden=v!=='temas';$('#v-campos').hidden=v!=='campos';document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v))}
-let tt;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2400)}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2800)}
 function status(m,c){const s=$('#st');s.textContent=m;s.style.setProperty('--c',c||'var(--grn)')}
 function commit(fn,msg){if(readOnly){toast('Solo lectura: no podés editar este tablero');return}
  S.undo=JSON.stringify({fields:S.fields,rows:S.rows,meta:S.meta});fn();S.saved=Date.now();renderAll();if(msg)toast(msg);schedule()}
 function undo(){if(!S.undo||readOnly)return;const u=JSON.parse(S.undo);S.fields=u.fields;S.rows=u.rows;S.meta=u.meta;S.undo=null;S.saved=Date.now();renderAll();toast('Cambio deshecho');schedule()}
-function schedule(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}status('Cambios sin publicar…','var(--amb)');clearTimeout(timer);timer=setTimeout(save,2500)}
-function buildDoc(){const j=JSON.stringify(S).replace(/</g,'\\u003c');
- return '<!DOCTYPE html><html lang="es"><head>'+HEAD+'<style id="css">'+$('#css').textContent+'</style></head><body><div id="root"></div><script id="state" type="application/json">'+j+'</'+'script><script id="code">'+$('#code').textContent+'</'+'script></body></html>'}
-async function save(){clearTimeout(timer);if(!art){status('Guardado solo en este navegador','var(--amb)');return}
- status('Guardando…','var(--amb)');
- try{try{sessionStorage.setItem(LS+'-h',location.hash)}catch(e){}await art.publish(buildDoc());try{localStorage.removeItem(LS)}catch(e){}status('Guardado')}
- catch(e){const c=String(e&&(e.code||e.reason||e.message)||e);
-  if(/not_granted|not_writer/.test(c)){readOnly=true;status('Solo lectura','var(--mute)');renderAll()}
-  else if(/conflict/.test(c))status('Otro cambio llegó antes; recargando…','var(--amb)');
-  else status('No se pudo guardar: tus cambios quedan en este navegador','var(--red)')}}
+function keepLocal(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
+function schedule(){keepLocal();
+ if(tok){status('Guardando en GitHub…','var(--amb)');clearTimeout(pushTimer);pushTimer=setTimeout(push,1200)}
+ else status('Cambios solo en este navegador · conectá GitHub','var(--amb)')}
+
+/* ---------- guardado compartido en GitHub (data.json del repositorio) ---------- */
+const repoDefault=(()=>{let o='dantegpileckas',r='plani-corrientes';const m=/^([\w-]+)\.github\.io$/i.exec(location.hostname);if(m){o=m[1];const p=location.pathname.split('/').filter(Boolean)[0];if(p&&!/\.html?$/i.test(p))r=p}return o+'/'+r})();
+let repo=repoDefault,tok='';
+try{repo=localStorage.getItem(RK)||repoDefault;tok=localStorage.getItem(TK)||''}catch(e){}
+const DATA='data.json';
+let sha=null,base=null,pushing=false,again=false,pushTimer=null,ghOK=false;
+const api=(p,o={})=>fetch('https://api.github.com/repos/'+repo+p,{cache:'no-store',...o,headers:{Accept:'application/vnd.github+json',...(tok?{Authorization:'Bearer '+tok}:{}),...(o.headers||{})}});
+const b64e=s=>{const b=new TextEncoder().encode(s);let x='';for(let i=0;i<b.length;i+=32768)x+=String.fromCharCode.apply(null,b.subarray(i,i+32768));return btoa(x)};
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(String(s).replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const pack=x=>JSON.stringify({saved:x.saved||0,schema:x.schema||3,meta:x.meta,fields:x.fields,rows:x.rows},null,1);
+const dirty=()=>base===null||pack(S)!==base;
+async function pull(){const r=await api('/contents/'+DATA);
+ if(r.status===404)return {data:null,sha:null};
+ if(!r.ok)throw new Error('HTTP '+r.status);
+ const j=await r.json();let txt;
+ if(j.content)txt=b64d(j.content);
+ else{const raw=await api('/contents/'+DATA,{headers:{Accept:'application/vnd.github.raw+json'}});txt=await raw.text()}
+ return {data:migrate(JSON.parse(txt)),sha:j.sha}}
+function adopt(d,s){S={...d,undo:null};sha=s;base=pack(S);keepLocal();renderAll()}
+function merge(R){if(!base){S={...S,saved:Math.max(S.saved||0,R.saved||0)+1};return}
+ const B=JSON.parse(base),L=S,js=JSON.stringify;
+ const bm=new Map(B.rows.map(r=>[r.id,js(r)])),lm=new Set(L.rows.map(r=>r.id));
+ const gone=new Set(B.rows.filter(r=>!lm.has(r.id)).map(r=>r.id));
+ let rows=R.rows.filter(r=>!gone.has(r.id));
+ L.rows.forEach(r=>{if(bm.get(r.id)===js(r))return;const i=rows.findIndex(x=>x.id===r.id);if(i>=0)rows[i]=r;else rows.push(r)});
+ const ord=a=>a.map(r=>r.id).join('|');
+ if(ord(L.rows)!==ord(B.rows)){const pos=new Map(L.rows.map((r,i)=>[r.id,i]));rows=rows.map((r,i)=>[r,pos.has(r.id)?pos.get(r.id):1e6+i]).sort((a,b)=>a[1]-b[1]).map(x=>x[0])}
+ S={...S,rows,fields:js(L.fields)!==js(B.fields)?L.fields:R.fields,meta:js(L.meta)!==js(B.meta)?L.meta:R.meta,saved:Math.max(L.saved||0,R.saved||0)+1}}
+async function push(){if(!tok)return;if(pushing){again=true;return}
+ pushing=true;clearTimeout(pushTimer);pushTimer=null;status('Guardando en GitHub…','var(--amb)');
+ try{let done=false;
+  for(let n=0;n<4&&!done;n++){
+   const snap=pack(S);const body={message:'Agenda Corrientes: cambios '+fmtD(new Date().toISOString().slice(0,10))+' '+hhmm(),content:b64e(snap)};if(sha)body.sha=sha;
+   const r=await api('/contents/'+DATA,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+   if(r.ok){const j=await r.json();sha=j.content.sha;base=snap;keepLocal();status('Guardado en GitHub · '+hhmm(),'var(--grn)');done=true;break}
+   if(r.status===409||r.status===422){const rem=await pull();if(rem.data){merge(rem.data);renderAll()}sha=rem.sha;continue}
+   if(r.status===401||r.status===403||r.status===404){status('GitHub no aceptó el guardado: revisá la conexión','var(--red)');toast('GitHub rechazó el guardado. Revisá el token en «GitHub».');done=true;break}
+   throw new Error('HTTP '+r.status)}
+  if(!done)status('No se pudo guardar en GitHub: reintentá','var(--red)')}
+ catch(e){status('Sin conexión con GitHub: los cambios quedan en este navegador','var(--red)')}
+ pushing=false;if(again){again=false;push()}}
+async function sync(first){
+ if(pushing||pushTimer)return;
+ if(!$('#drawer').hidden&&!first)return;
+ try{const {data,sha:s}=await pull();
+  if(!data){sha=null;if(tok&&(S.saved||0)>0)push();else if(first)status(tok?'GitHub conectado · sin datos todavía':'Cambios solo en este navegador · conectá GitHub','var(--amb)');return}
+  if(s===sha&&!dirty()){if(first||tok)status((tok?'Guardado en GitHub':'Viendo la versión publicada en GitHub'),'var(--grn)');return}
+  if(s!==sha&&!dirty()&&base!==null){adopt(data,s);toast('Se cargaron cambios nuevos del tablero');status(tok?'Guardado en GitHub':'Viendo la versión publicada en GitHub','var(--grn)');return}
+  if((data.saved||0)>(S.saved||0)){adopt(data,s);if(!first)toast('Se cargaron cambios nuevos del tablero');status(tok?'Guardado en GitHub':'Viendo la versión publicada en GitHub','var(--grn)');return}
+  if((data.saved||0)===(S.saved||0)){sha=s;base=pack(data);status(tok?'Guardado en GitHub':'Viendo la versión publicada en GitHub','var(--grn)');return}
+  /* lo local es más nuevo */
+  if(base===null)base=pack(data);sha=s;
+  if(tok)push();else status('Cambios solo en este navegador · conectá GitHub','var(--amb)')}
+ catch(e){if(first)status('Sin conexión con GitHub: trabajando en este navegador','var(--amb)')}}
+let tick=0;setInterval(()=>{tick++;if(!document.hidden&&(tok||tick%10===0))sync(false)},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync(false)});
+function ghButton(){const b=$('#gh');if(!b)return;b.textContent=tok?(ghOK?'GitHub ✓':'GitHub'):'Conectar GitHub'}
+function openGitHub(){const d=$('#drawer');
+ d.innerHTML=`<div class="gh"><div class="dh"><h2>Guardar en GitHub</h2><button type="button" class="ghost" data-close>Cerrar</button></div>
+ <p>Así cada cambio queda guardado en el repositorio y lo ve cualquier persona que abra el tablero, desde cualquier navegador. Los datos se guardan en <code>${DATA}</code>, al lado del <code>index.html</code>.</p>
+ <div class="fl"><label for="gh-repo">Repositorio <small>usuario/repositorio</small></label><input id="gh-repo" value="${esc(repo)}"></div>
+ <div class="fl"><label for="gh-tok">Token de acceso <small>${tok?'<span class="ok">conectado en este navegador</span>':'solo para quien edita'}</small></label><input id="gh-tok" type="password" autocomplete="off" placeholder="${tok?'•••••••• (guardado)':'github_pat_…'}"></div>
+ <p class="mute">Cómo crear el token (una sola vez):</p>
+ <ol class="mute"><li>En GitHub: <b>Settings › Developer settings › Personal access tokens › Fine-grained tokens › Generate new token</b>.</li>
+ <li>En <b>Repository access</b> elegí <b>Only select repositories</b> y marcá <code>${esc(repo.split('/')[1]||'')}</code>.</li>
+ <li>En <b>Permissions › Repository permissions › Contents</b> elegí <b>Read and write</b>.</li>
+ <li>Generalo, copialo y pegalo acá. Queda guardado solo en este navegador, nunca en el repositorio.</li></ol>
+ <p class="mute">Quien abra el tablero sin token ve siempre la última versión, pero sus cambios quedan solo en su navegador.</p>
+ <div class="df"><button class="pri" id="gh-go">Conectar y guardar</button>${tok?'<button class="ghost" id="gh-now">Guardar ahora</button><button class="danger" id="gh-out">Desconectar</button>':''}</div></div>`;
+ d.hidden=false;$('#scrim').hidden=false;d.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDrawer);
+ $('#gh-go').onclick=async()=>{const rp=$('#gh-repo').value.trim().replace(/^https?:\/\/github\.com\//i,'').replace(/\.git$|\/$/g,'');const tk=$('#gh-tok').value.trim()||tok;
+  if(!/^[\w.-]+\/[\w.-]+$/.test(rp)){toast('Escribí el repositorio como usuario/repositorio');return}
+  if(!tk){toast('Pegá el token de GitHub');return}
+  const b=$('#gh-go');b.disabled=true;b.textContent='Verificando…';
+  try{const r=await fetch('https://api.github.com/repos/'+rp,{cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+tk}});
+   if(r.status===401)throw new Error('El token no es válido o venció.');
+   if(r.status===404)throw new Error('No encuentro el repositorio o el token no tiene acceso a él.');
+   if(!r.ok)throw new Error('GitHub respondió '+r.status+'.');
+   const j=await r.json();if(j.permissions&&!j.permissions.push)throw new Error('El token puede leer pero no escribir: dale permiso Contents › Read and write.');
+   const changed=rp!==repo;repo=rp;tok=tk;try{localStorage.setItem(RK,rp);localStorage.setItem(TK,tk)}catch(e){}
+   if(changed){sha=null;base=null}
+   ghOK=true;closeDrawer();ghButton();toast('GitHub conectado');await sync(true);if(dirty()&&!pushing)push()}
+  catch(e){toast(e.message||'No se pudo conectar');b.disabled=false;b.textContent='Conectar y guardar'}};
+ const now=$('#gh-now');if(now)now.onclick=()=>{closeDrawer();push()};
+ const out=$('#gh-out');if(out)out.onclick=()=>{tok='';ghOK=false;try{localStorage.removeItem(TK)}catch(e){}closeDrawer();ghButton();status('Cambios solo en este navegador · conectá GitHub','var(--amb)');toast('Token quitado de este navegador')}}
+
+/* ---------- panel de edición ---------- */
 function closeDrawer(){$('#drawer').hidden=true;$('#scrim').hidden=true}
 function openDrawer(id){const r=id?S.rows.find(x=>x.id===id):null;const v=r?r.v:{};
  const inp=f=>{const x=v[f.id];const n=`name="${esc(f.id)}" id="i-${esc(f.id)}"`;
   switch(f.type){case 'longtext':return `<textarea ${n} rows="3">${esc(x)}</textarea>`;
   case 'select':return `<select ${n}><option value="">—</option>${(f.options||[]).map(o=>`<option ${o.label===x?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
+  case 'multi':{const a=arr(x);return `<div class="ms" id="i-${esc(f.id)}" role="group">${(f.options||[]).map(o=>`<label class="mso" style="--c:${COLORS[o.color]||COLORS.gris}"><input type="checkbox" name="${esc(f.id)}" value="${esc(o.label)}" ${a.includes(o.label)?'checked':''}>${esc(o.label)}</label>`).join('')}</div>`}
   case 'checkbox':return `<label class="chk"><input type="checkbox" ${n} ${x?'checked':''}> Sí</label>`;
   case 'date':return `<input type="date" ${n} value="${esc(x)}">`;
   case 'number':return `<input type="number" step="any" ${n} value="${esc(x)}">`;
+  case 'url':{const a=links(x);const one=u=>`<div class="lk"><input type="url" name="${esc(f.id)}" value="${esc(u)}" placeholder="https://…" aria-label="${esc(f.name)}"><button type="button" class="ghost" data-rmlink aria-label="Quitar link">✕</button></div>`;
+   return `<div class="lks" id="i-${esc(f.id)}" data-tpl="${esc(one(''))}">${(a.length?a:['']).map(one).join('')}</div><button type="button" class="ghost" data-addlink="${esc(f.id)}">+ Agregar otro link</button>`}
   default:return `<input ${n} value="${esc(x)}">`}};
  const d=$('#drawer');
- d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close>Cerrar</button></div>${S.fields.map(f=>`<div class="fl"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]}</small></label>${inp(f)}</div>`).join('')}<div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" data-close>Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
+ d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close>Cerrar</button></div>${S.fields.map(f=>`<div class="fl"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]||''}</small></label>${inp(f)}</div>`).join('')}<div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" data-close>Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
  d.hidden=false;$('#scrim').hidden=false;const first=d.querySelector('input,textarea,select');if(first)first.focus();
  d.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDrawer);
+ $('#df').addEventListener('click',e=>{const add=e.target.closest('[data-addlink]');if(add){const box=$('#i-'+CSS.escape(add.dataset.addlink));box.insertAdjacentHTML('beforeend',box.dataset.tpl);box.lastElementChild.querySelector('input').focus();return}
+  const rm=e.target.closest('[data-rmlink]');if(rm){const box=rm.closest('.lks');if(box.children.length>1)rm.parentElement.remove();else rm.parentElement.querySelector('input').value=''}});
  $('#df').onsubmit=e=>{e.preventDefault();const fm=e.target,nv={};
-  S.fields.forEach(f=>{const el=fm.elements[f.id];if(!el)return;nv[f.id]=f.type==='checkbox'?el.checked:f.type==='number'?(el.value===''?'':+el.value):el.value.trim()});
-  commit(()=>{if(r)Object.assign(r.v,nv);else S.rows.push({id:uid(),v:nv})},r?'Tema actualizado':'Tema creado');closeDrawer()};
+  S.fields.forEach(f=>{if(f.type==='url'){nv[f.id]=[...fm.querySelectorAll('input[type=url]')].filter(i=>i.name===f.id).map(i=>i.value.trim()).filter(Boolean);return}
+   if(f.type==='multi'){nv[f.id]=[...fm.querySelectorAll('input[type=checkbox]')].filter(i=>i.name===f.id&&i.checked).map(i=>i.value);return}
+   const el=fm.elements[f.id];if(!el)return;nv[f.id]=f.type==='checkbox'?el.checked:f.type==='number'?(el.value===''?'':+el.value):el.value.trim()});
+  commit(()=>{const cur=r&&S.rows.find(x=>x.id===r.id);if(cur)Object.assign(cur.v,nv);else S.rows.push({id:uid(),v:nv})},r?'Tema actualizado':'Tema creado');closeDrawer()};
  const del=$('#del');if(del)del.onclick=()=>{if(!del.classList.contains('arm')){del.classList.add('arm');del.textContent='¿Eliminar definitivamente?';return}
   commit(()=>{S.rows=S.rows.filter(x=>x.id!==r.id)},'Tema eliminado');closeDrawer()}}
-function convert(f,t){const old=f.type;f.type=t;
- S.rows.forEach(r=>{let v=r.v[f.id];
+function convert(f,t){const old=f.type;
+ if(t==='multi'){f.type='multi';f.options=f.options||[];S.rows.forEach(r=>{r.v[f.id]=toTokens(r.v[f.id],f)});return}
+ if(t==='url'){f.type='url';if(!f.linkText)f.linkText='Ver link';S.rows.forEach(r=>{r.v[f.id]=links(r.v[f.id])});return}
+ f.type=t;
+ S.rows.forEach(r=>{let v=r.v[f.id];if(Array.isArray(v))v=t==='select'?(v[0]||''):v.join(old==='url'?' ':', ');
   if(t==='checkbox')v=v===true||/^(s[ií]|true|1|x)$/i.test(String(v??'').trim());
   else if(t==='number'){const n=parseFloat(String(v??'').replace(',','.'));v=isNaN(n)?'':n}
   else if(t==='date')v=parseD(v)?v:'';
@@ -190,45 +342,125 @@ function convert(f,t){const old=f.type;f.type=t;
   r.v[f.id]=v});
  if(t==='select'){f.options=(f.options&&f.options.length)?f.options:[];S.rows.forEach(r=>{const v=r.v[f.id];if(v&&!f.options.some(o=>o.label===v)&&f.options.length<40)f.options.push({label:v,color:'gris'})});if(!f.options.length)f.options=[{label:'Opción 1',color:'gris'}]}}
 function csv(){const q=s=>{s=s==null?'':String(s);return /[",;\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
- return [S.fields.map(f=>q(f.name)).join(','),...S.rows.map(r=>S.fields.map(f=>{const v=r.v[f.id];return q(f.type==='checkbox'?(v?'Sí':'No'):f.type==='date'?fmtD(v):v)}).join(','))].join('\n')}
-/* eventos: temas */
+ return [S.fields.map(f=>q(f.name)).join(','),...S.rows.map(r=>S.fields.map(f=>{const v=r.v[f.id];return q(f.type==='checkbox'?(v?'Sí':'No'):f.type==='date'?fmtD(v):f.type==='multi'?arr(v).join(' + '):f.type==='url'?links(v).join(' '):v)}).join(','))].join('\n')}
+
+/* ---------- PDF con identidad Prosumia: solo temas en agenda ---------- */
+const loadJS=src=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>ko(new Error('sin conexión para cargar el generador de PDF'));document.head.appendChild(s)});
+async function pdfLib(){
+ if(!(window.jspdf&&window.jspdf.jsPDF))await loadJS('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');
+ if(!window.jspdf.jsPDF.API.autoTable)await loadJS('https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js');
+ return window.jspdf.jsPDF}
+const rgb=c=>{const h=(COLORS[c]||(/^#[0-9a-f]{6}$/i.test(c||'')?c:COLORS.gris)).slice(1);return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))};
+const pdfTxt=s=>String(s==null?'':s).replace(/\s*[✓✔]\s*/g,' ').replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/[^\x00-\xFF—–…·•€]/g,'');
+async function buildPDF(){
+ const ag=fld('agenda');
+ const rows=sortRows(S.rows.filter(r=>ag&&r.v[ag.id]===true));
+ if(!rows.length)throw new Error('no hay temas marcados «En agenda»');
+ const jsPDF=await pdfLib();
+ const doc=new jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
+ const W=doc.internal.pageSize.getWidth(),H=doc.internal.pageSize.getHeight(),M=12;
+ const RED=[230,38,31],AMB=[255,180,0],GRN=[0,160,90],INK=[17,20,24],MUTE=[93,99,107],LINE=[227,227,222],PAN=[246,246,243],WHITE=[255,255,255],BLUE=[10,92,255];
+ const fields=S.fields.filter(f=>f.visible!==false&&f.type!=='checkbox');
+ const stamp=fmtD(new Date().toISOString().slice(0,10))+' '+hhmm();
+ const author=S.meta.author||'Dante G Pileckas - Analista de Modernización';
+ const header=()=>{const sw=W/3;doc.setFillColor(...RED);doc.rect(0,0,sw,2.4,'F');doc.setFillColor(...AMB);doc.rect(sw,0,sw,2.4,'F');doc.setFillColor(...GRN);doc.rect(2*sw,0,sw+1,2.4,'F');
+  [RED,AMB,GRN].forEach((c,i)=>{doc.setFillColor(...c);doc.roundedRect(M+i*2.7,7,1.9,7.2,.7,.7,'F')});
+  doc.setFont('helvetica','bold');doc.setFontSize(13);doc.setTextColor(...INK);doc.text('Prosumia',M+10,12.6);const pw=doc.getTextWidth('Prosumia');
+  doc.setFont('helvetica','normal');doc.setFontSize(8.5);doc.setTextColor(...MUTE);doc.text('Backoffice',M+12+pw,12.6);doc.text('Generado el '+stamp,W-M,12.6,{align:'right'})};
+ const footer=()=>{doc.setDrawColor(...LINE);doc.setLineWidth(.3);doc.line(M,H-10,W-M,H-10);doc.setFont('helvetica','normal');doc.setFontSize(7.5);doc.setTextColor(...MUTE);
+  doc.text(pdfTxt(author),M,H-5.5);doc.text('Página '+doc.internal.getCurrentPageInfo().pageNumber+' de {total}',W-M,H-5.5,{align:'right'})};
+ let y=24;doc.setFont('helvetica','bold');doc.setFontSize(19);doc.setTextColor(...INK);doc.text(pdfTxt(S.meta.title||'Agenda'),M,y);y+=6.5;
+ doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(...MUTE);
+ [S.meta.sub,S.meta.desc].filter(Boolean).forEach(t=>{const ls=doc.splitTextToSize(pdfTxt(t),W-2*M);doc.text(ls,M,y);y+=ls.length*4.3});
+ doc.setFont('helvetica','bold');doc.setTextColor(...GRN);doc.text('Temas priorizados (en agenda): '+rows.length+' de '+S.rows.length,M,y);y+=6;
+ const chips=[{l:'En agenda',n:rows.length,c:INK}];const fe=fld('estado');
+ if(fe&&fe.type==='select')(fe.options||[]).forEach(o=>chips.push({l:o.label,n:rows.filter(r=>r.v[fe.id]===o.label).length,c:rgb(o.color)}));
+ let x=M;chips.forEach(ch=>{doc.setFont('helvetica','bold');doc.setFontSize(12);const nw=doc.getTextWidth(String(ch.n));doc.setFont('helvetica','normal');doc.setFontSize(8);const lw=doc.getTextWidth(pdfTxt(ch.l));const w=Math.max(nw,lw)+9;
+  if(x+w>W-M){x=M;y+=15}doc.setFillColor(...PAN);doc.setDrawColor(...LINE);doc.roundedRect(x,y,w,12.5,2,2,'FD');doc.setFillColor(...ch.c);doc.rect(x,y+1,1.4,10.5,'F');
+  doc.setFont('helvetica','bold');doc.setFontSize(12);doc.setTextColor(...ch.c);doc.text(String(ch.n),x+4.5,y+6);doc.setFont('helvetica','normal');doc.setFontSize(8);doc.setTextColor(...MUTE);doc.text(pdfTxt(ch.l),x+4.5,y+10.4);x+=w+3});
+ y+=18;
+ const weight={text:30,longtext:48,select:19,multi:26,date:21,number:14,url:26};
+ const ws=fields.map((f,i)=>(weight[f.type]||24)+(i===0&&f.type==='text'?8:0));const sum=ws.reduce((a,b)=>a+b,0),avail=W-2*M;
+ const columnStyles={};ws.forEach((w,i)=>columnStyles[i]={cellWidth:w*avail/sum});
+ const val=(f,r)=>{const v=r.v[f.id];if(f.type==='date')return v?fmtD(v):'—';if(f.type==='multi'){const a=arr(v);return a.length?pdfTxt(a.join(', ')):'—'}if(f.type==='url'){const a=links(v);return a.length?a.map((u,i)=>pdfTxt(ltext(f))+(a.length>1?' '+(i+1):'')).join('\n'):'—'}if(v==null||v==='')return '—';return pdfTxt(v)};
+ doc.autoTable({head:[fields.map(f=>pdfTxt(f.name))],body:rows.map(r=>fields.map(f=>val(f,r))),startY:y,rowPageBreak:'avoid',margin:{top:20,left:M,right:M,bottom:15},theme:'grid',columnStyles,
+  styles:{font:'helvetica',fontSize:7.8,cellPadding:{top:2.4,bottom:2.4,left:2.2,right:2.2},textColor:INK,lineColor:LINE,lineWidth:.2,valign:'top',overflow:'linebreak'},
+  headStyles:{fillColor:INK,textColor:WHITE,fontStyle:'bold',fontSize:8,valign:'middle',lineColor:INK},alternateRowStyles:{fillColor:PAN},
+  didParseCell:d=>{if(d.section!=='body')return;const f=fields[d.column.index],r=rows[d.row.index];
+   if(d.column.index===0)d.cell.styles.fontStyle='bold';
+   if(f.type==='select'&&d.cell.raw!=='—'){d.cell.px=d.cell.raw;d.cell.text=[''];d.cell.styles.minCellHeight=9}
+   if(f.type==='url'&&d.cell.raw!=='—'){d.cell.urls=links(r.v[f.id]).map(href);d.cell.styles.textColor=BLUE;d.cell.styles.fontStyle='bold'}
+   if(d.cell.raw==='—')d.cell.styles.textColor=MUTE},
+  didDrawCell:d=>{if(d.section!=='body')return;const f=fields[d.column.index];
+   if(d.cell.px){const o=(f.options||[]).find(o=>o.label===d.cell.px);doc.setFont('helvetica','bold');doc.setFontSize(7);const w=Math.min(doc.getTextWidth(pdfTxt(d.cell.px))+5.5,d.cell.width-3);
+    doc.setFillColor(...rgb(o?o.color:'gris'));doc.roundedRect(d.cell.x+2,d.cell.y+2.2,w,4.8,2.4,2.4,'F');doc.setTextColor(...((o&&o.color==='amarillo')?INK:WHITE));doc.text(pdfTxt(d.cell.px),d.cell.x+2+w/2,d.cell.y+5.5,{align:'center'})}
+   if(d.cell.urls){const lh=d.cell.styles.fontSize*doc.getLineHeightFactor()/doc.internal.scaleFactor,top=d.cell.y+d.cell.padding('top');d.cell.urls.forEach((u,i)=>doc.link(d.cell.x,top+i*lh,d.cell.width,lh,{url:u}))}},
+  didDrawPage:()=>{header();footer()}});
+ doc.putTotalPages('{total}');return doc}
+window.__buildPDF=buildPDF;
+$('#pdf').onclick=async()=>{const b=$('#pdf'),t=b.textContent;b.disabled=true;b.textContent='Generando…';
+ try{const doc=await buildPDF();const n=new Date();const name=String(S.meta.title||'Agenda').split('·')[0].normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\w\s-]/g,'').trim()||'Agenda';
+  doc.save(name+' - en agenda '+n.getFullYear()+'-'+p2(n.getMonth()+1)+'-'+p2(n.getDate())+'.pdf');toast('PDF descargado')}
+ catch(e){toast('No se pudo generar el PDF: '+e.message)}
+ b.disabled=false;b.textContent=t};
+
+/* ---------- mover filas arrastrando ---------- */
+let rd=null,justDragged=false;
+const tbody=()=>$('#tbl tbody');
+document.addEventListener('pointerdown',e=>{const tr=e.target.closest('#tbl tbody tr[data-id]');
+ if(!tr||e.button!==0||e.target.closest('input,select,textarea,button,a,label'))return;
+ rd={tr,x:e.clientX,y:e.clientY,on:false,before:[...tbody().querySelectorAll('tr[data-id]')].map(r=>r.dataset.id)}});
+addEventListener('pointermove',e=>{if(!rd)return;
+ if(!rd.on){if(Math.hypot(e.clientX-rd.x,e.clientY-rd.y)<6)return;if(readOnly){rd=null;return}rd.on=true;rd.tr.classList.add('drag');document.body.classList.add('rowdrag');try{getSelection().removeAllRanges()}catch(_){}}
+ e.preventDefault();const body=tbody(),others=[...body.querySelectorAll('tr[data-id]')].filter(r=>r!==rd.tr);
+ const next=others.find(r=>{const b=r.getBoundingClientRect();return e.clientY<b.top+b.height/2});
+ if(next){if(rd.tr.nextElementSibling!==next)body.insertBefore(rd.tr,next)}else if(others.length&&body.lastElementChild!==rd.tr)others[others.length-1].after(rd.tr);
+ const sc=$('#v-temas .scroll'),sr=sc.getBoundingClientRect();if(e.clientY<sr.top+60)sc.scrollTop-=16;else if(e.clientY>sr.bottom-50)sc.scrollTop+=16;
+ if(e.clientY<70)scrollBy(0,-16);else if(e.clientY>innerHeight-70)scrollBy(0,16)});
+addEventListener('pointerup',()=>{if(!rd)return;const d=rd;rd=null;if(!d.on)return;
+ justDragged=true;setTimeout(()=>{justDragged=false},60);d.tr.classList.remove('drag');document.body.classList.remove('rowdrag');
+ const ids=[...tbody().querySelectorAll('tr[data-id]')].map(r=>r.dataset.id);if(ids.join('|')===d.before.join('|'))return;
+ commit(()=>{const vis=new Set(ids),byId=new Map(S.rows.map(r=>[r.id,r]));const slots=[];S.rows.forEach((r,i)=>{if(vis.has(r.id))slots.push(i)});slots.forEach((i,k)=>{S.rows[i]=byId.get(ids[k])})},'Orden actualizado');
+ if(view.sort)toast('Orden guardado. Para verlo, quitá el orden por columna.')});
+addEventListener('pointercancel',()=>{if(rd&&rd.on){rd.tr.classList.remove('drag');document.body.classList.remove('rowdrag');renderTable()}rd=null});
+document.addEventListener('click',e=>{if(justDragged&&e.target.closest('#tbl tbody')){e.stopPropagation();e.preventDefault();justDragged=false}},true);
+
+/* ---------- eventos ---------- */
 $('#q').oninput=e=>{view.q=e.target.value;renderTable()};
-$('#fe').onchange=e=>{view.fe=e.target.value;renderTable()};
-$('#fp').onchange=e=>{view.fp=e.target.value;renderTable()};
+['fe','fp','fx','fr'].forEach(id=>{$('#'+id).onchange=e=>{view[id]=e.target.value;renderTable()}});
 $('#fa').onchange=e=>{view.fa=e.target.checked;renderTable()};
 $('#add').onclick=()=>openDrawer(null);
 $('#undo').onclick=undo;
+$('#gh').onclick=openGitHub;
 $('#csv').onclick=()=>{try{navigator.clipboard.writeText(csv()).then(()=>toast('CSV copiado: pegalo en Excel o Sheets'),()=>toast('No se pudo copiar'))}catch(e){toast('No se pudo copiar')}};
 $('#scrim').onclick=closeDrawer;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#drawer').hidden)closeDrawer()});
-$('#tbl').addEventListener('click',e=>{if(e.target.closest('.tg'))return;const s=e.target.closest('[data-s]');
+$('#tbl').addEventListener('click',e=>{if(e.target.closest('.tg')||e.target.closest('a'))return;const s=e.target.closest('[data-s]');
  if(s){const id=s.dataset.s;view.sort=view.sort&&view.sort.id===id?(view.sort.dir>0?{id,dir:-1}:null):{id,dir:1};renderTable();return}
  const tr=e.target.closest('tr[data-id]');if(tr)openDrawer(tr.dataset.id)});
 $('#tbl').addEventListener('keydown',e=>{const tr=e.target.closest('tr[data-id]');if(tr&&e.key==='Enter'&&e.target===tr)openDrawer(tr.dataset.id)});
 $('#tbl').addEventListener('change',e=>{const t=e.target.closest('.tg');if(!t)return;const r=S.rows.find(x=>x.id===t.dataset.r);if(r)commit(()=>{r.v[t.dataset.f]=t.checked})});
-/* eventos: campos */
 $('#meta').addEventListener('change',e=>{const k=e.target.dataset.m;if(k)commit(()=>{S.meta[k]=e.target.value.trim()},'Datos del tablero actualizados')});
 $('#fields').addEventListener('change',e=>{const card=e.target.closest('[data-f]');if(!card)return;const f=fld(card.dataset.f);if(!f)return;
  const k=e.target.dataset.k,ok=e.target.dataset.ok;
  if(k==='name'){const v=e.target.value.trim();if(!v){e.target.value=f.name;return}commit(()=>{f.name=v},'Campo renombrado')}
  else if(k==='type')commit(()=>convert(f,e.target.value),'Tipo de dato actualizado');
  else if(k==='visible')commit(()=>{f.visible=e.target.checked});
+ else if(k==='linkText'){const v=e.target.value.trim()||'Ver link';commit(()=>{f.linkText=v},'Texto del link actualizado')}
  else if(ok){const j=+e.target.closest('[data-o]').dataset.o;const o=f.options[j];if(!o)return;
   if(ok==='label'){const v=e.target.value.trim();if(!v||f.options.some((x,i)=>i!==j&&x.label.toLowerCase()===v.toLowerCase())){e.target.value=o.label;toast('Esa opción ya existe o está vacía');return}
-   const old=o.label;commit(()=>{o.label=v;S.rows.forEach(r=>{if(r.v[f.id]===old)r.v[f.id]=v})},'Opción renombrada')}
+   const old=o.label;commit(()=>{o.label=v;S.rows.forEach(r=>{const c=r.v[f.id];if(Array.isArray(c))r.v[f.id]=c.map(x=>x===old?v:x);else if(c===old)r.v[f.id]=v})},'Opción renombrada')}
   else commit(()=>{o.color=e.target.value})}});
 $('#fields').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const card=b.closest('[data-f]');const f=fld(card.dataset.f);if(!f)return;const i=S.fields.indexOf(f),a=b.dataset.a;
  if(a==='up'||a==='down'){const j=a==='up'?i-1:i+1;commit(()=>{S.fields.splice(i,1);S.fields.splice(j,0,f)})}
  else if(a==='del'){if(!b.classList.contains('arm')){b.classList.add('arm');b.textContent='¿Borrar campo y sus datos?';return}commit(()=>{S.fields.splice(i,1);S.rows.forEach(r=>delete r.v[f.id])},'Campo eliminado')}
- else if(a==='addo'){commit(()=>{let n=f.options.length+1;while(f.options.some(o=>o.label==='Opción '+n))n++;f.options.push({label:'Opción '+n,color:'gris'})})}
- else if(a==='delo'){const j=+b.closest('[data-o]').dataset.o;const o=f.options[j];if(!o)return;commit(()=>{f.options.splice(j,1);S.rows.forEach(r=>{if(r.v[f.id]===o.label)r.v[f.id]=''})},'Opción quitada')}});
+ else if(a==='addo'){commit(()=>{f.options=f.options||[];let n=f.options.length+1;while(f.options.some(o=>o.label==='Opción '+n))n++;f.options.push({label:'Opción '+n,color:'gris'})})}
+ else if(a==='delo'){const j=+b.closest('[data-o]').dataset.o;const o=f.options[j];if(!o)return;commit(()=>{f.options.splice(j,1);S.rows.forEach(r=>{const c=r.v[f.id];if(Array.isArray(c))r.v[f.id]=c.filter(x=>x!==o.label);else if(c===o.label)r.v[f.id]=''})},'Opción quitada')}});
 $('#addf').onclick=()=>commit(()=>{S.fields.push({id:'f'+uid(),name:'Nuevo campo',type:'text',visible:true})},'Campo agregado');
-document.addEventListener('input',()=>{if(timer){clearTimeout(timer);timer=setTimeout(save,2500)}});
 addEventListener('hashchange',route);
-try{const h=sessionStorage.getItem(LS+'-h');if(h&&!location.hash)history.replaceState(null,'',h);sessionStorage.removeItem(LS+'-h')}catch(e){}
-renderAll();
-if(recovered){const b=$('#banner');b.hidden=false;b.innerHTML='<span>Hay cambios guardados solo en este navegador.</span><button class="pri" id="pub">Publicar ahora</button>';$('#pub').onclick=()=>{b.hidden=true;save()}}
-status('Conectando…','var(--mute)');
-try{const u=window.claude&&window.claude.use;if(u)u('artifact').then(a=>{art=a;status(a?'Guardado':'Guardado solo en este navegador',a?'var(--grn)':'var(--amb)')},()=>status('Guardado solo en este navegador','var(--amb)'));else status('Vista previa: cambios solo en este navegador','var(--amb)')}catch(e){status('Guardado solo en este navegador','var(--amb)')}
+renderAll();keepLocal();
+status('Conectando con GitHub…','var(--mute)');
+if(tok)ghOK=true;
+sync(true);
 }
 </script></body></html>
