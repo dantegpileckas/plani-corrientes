@@ -1,5 +1,5 @@
 {
- "saved": 1797368271780,
+ "saved": 1797368366004,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -423,14 +423,18 @@
    "v": {
     "tema": "Estados del trámite de punta a punta",
     "desc": "Los trámites no tienen pasos intermedios claros ni contemplan que el organismo pida correcciones.",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Definir estados y transiciones (Iniciado, En revisión, Requiere subsanación, Aprobado / Rechazado, Comunicación final) y permitir corregir solo lo señalado sin iniciar el trámite de nuevo.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
