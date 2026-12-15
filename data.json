@@ -1,5 +1,5 @@
 {
- "saved": 1797370883194,
+ "saved": 1797370921306,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -94,7 +94,7 @@
   },
   {
    "id": "resp",
-   "name": "Responsable",
+   "name": "Áreas",
    "type": "multi",
    "visible": true,
    "options": [
