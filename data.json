@@ -1,5 +1,5 @@
 {
- "saved": 1797369527402,
+ "saved": 1797369533451,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -553,7 +553,7 @@
    "v": {
     "tema": "Carrito de compra para permisos de pesca y caza",
     "desc": "Los permisos de pesca y caza, y otras credenciales tipo permiso o entrada, se obtienen sin un carrito que agrupe la compra.",
-    "prio": "",
+    "prio": "Alta",
     "estado": "Pendiente",
     "resp": [
      "Modernización",
@@ -566,7 +566,7 @@
     "paso": "Diseñar el flujo (selección, carrito, confirmación y emisión) y definir con el área el medio de pago y las reglas de cancelación, que todavía no están definidos.",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
-    "eje": ""
+    "eje": "Trámites"
    }
   },
   {
