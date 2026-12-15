@@ -1,5 +1,5 @@
 {
- "saved": 1797368380084,
+ "saved": 1797368422019,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -461,14 +461,18 @@
    "v": {
     "tema": "Consignas claras para el ciudadano",
     "desc": "Hay parámetros ambiguos: por ejemplo, «localidad» puede ser la de residencia, la laboral o la de la huerta.",
-    "prio": "",
+    "prio": "Baja",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Reescribir cada parámetro ambiguo con una consigna que diga qué dato se pide y para qué, y validarla con personas que no conozcan el trámite.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
