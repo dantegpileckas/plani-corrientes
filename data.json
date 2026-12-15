@@ -1,5 +1,5 @@
 {
- "saved": 1797369767859,
+ "saved": 1797369775434,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -664,7 +664,7 @@
      "Bakanium"
     ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Confirmar prioridad con Bakanium (según Matías ya se les había pedido).",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
