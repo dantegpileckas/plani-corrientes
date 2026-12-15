@@ -1,5 +1,5 @@
 {
- "saved": 1797369752354,
+ "saved": 1797369767859,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -641,7 +641,10 @@
     "eje": "Trámites",
     "prio": "",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "",
