@@ -1,5 +1,5 @@
 {
- "saved": 1797366507060,
+ "saved": 1797366518293,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -176,7 +176,7 @@
     "tema": "Mensajes de Lito",
     "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
     "eje": "LITO",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
     "resp": [],
     "fecha": "",
