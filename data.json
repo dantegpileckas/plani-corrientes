@@ -1,5 +1,5 @@
 {
- "saved": 1797369793140,
+ "saved": 1797370873795,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -184,7 +184,7 @@
     ],
     "fecha": "",
     "agenda": true,
-    "paso": "",
+    "paso": "1.- Modernización arma un documento con la propuesta\n2.- Se valida internamente\n3.- Mediante Kim se canaliza el pedido para la implementación desde Salesforce",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
    }
