@@ -1,5 +1,5 @@
 {
- "saved": 1797368512722,
+ "saved": 1797369501724,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -555,12 +555,17 @@
     "desc": "Los permisos de pesca y caza, y otras credenciales tipo permiso o entrada, se obtienen sin un carrito que agrupe la compra.",
     "prio": "",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Salesforce"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Diseñar el flujo (selección, carrito, confirmación y emisión) y definir con el área el medio de pago y las reglas de cancelación, que todavía no están definidos.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": ""
    }
   },
   {
