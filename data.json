@@ -1,5 +1,5 @@
 {
- "saved": 1797368445308,
+ "saved": 1797368472243,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -499,14 +499,18 @@
    "v": {
     "tema": "Campos para persona física y jurídica",
     "desc": "Hay trámites que admiten los dos tipos de persona, con datos y validaciones distintas. La consulta fiscal de DGR rechaza los CUIT de personas jurídicas (prefijos 30, 33 y 34).",
-    "prio": "",
+    "prio": "Baja",
     "estado": "Pendiente",
-    "resp": [],
+    "resp": [
+     "Modernización",
+     "Cliente"
+    ],
     "fecha": "",
     "agenda": false,
     "paso": "Definir por trámite los campos de cada tipo: validar identidad para persona física; datos de la entidad y de su representante para persona jurídica.",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
    }
   },
   {
