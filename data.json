@@ -1,5 +1,5 @@
 {
- "saved": 1797370928889,
+ "saved": 1797370935001,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -150,7 +150,7 @@
   },
   {
    "id": "paso",
-   "name": "Próximo paso / Dependencias",
+   "name": "Pasos a seguir",
    "type": "longtext",
    "visible": true
   },
