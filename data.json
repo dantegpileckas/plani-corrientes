@@ -1,5 +1,5 @@
 {
- "saved": 1797365823044,
+ "saved": 1797365824876,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -349,6 +349,22 @@
    }
   },
   {
+   "id": "mxp55zdfmu7i",
+   "v": {
+    "tema": "Mensajes de Lito",
+    "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
+    "eje": "LITO",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": false,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
    "id": "p3",
    "v": {
     "tema": "Versionado y aviso de cambios de la API",
@@ -389,22 +405,6 @@
     "fecha": "",
     "agenda": false,
     "paso": "Mapear por trámite qué datos ya vienen, quitarlos o mostrarlos precargados y de solo lectura, y dejar un camino para corregirlos si hace falta.",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
-   }
-  },
-  {
-   "id": "mxp55zdfmu7i",
-   "v": {
-    "tema": "Mensajes de Lito",
-    "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
-    "eje": "LITO",
-    "prio": "",
-    "estado": "Pendiente",
-    "resp": [],
-    "fecha": "",
-    "agenda": false,
-    "paso": "",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
    }
