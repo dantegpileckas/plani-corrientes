@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agenda Corrientes · Backoffice</title><meta name="claude:search" content="Backoffice para gestionar los temas pendientes de un proyecto durante los próximos 30 días. Tiene menú lateral, indicadores, barra de estado, filtros, una tabla editable y un panel para crear o editar temas. Se pueden configurar las columnas y su tipo de dato: texto, desplegable con colores, casilla, fecha o número. Es un panel de administración, tracker o agenda de proyecto en rojo, amarillo y verde."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style id="css">
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--pan:light-dark(#f6f6f3,#151920);--ink:light-dark(#111111,#eef0f2);--mute:light-dark(#5d636b,#9aa1aa);--line:light-dark(#e3e3de,#283039);--red:#e6261f;--amb:#ffb400;--grn:#00a05a;--side:#111418}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+.scroll{overflow-x:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+.side{background:var(--side);color:#fff;padding:22px 16px;display:flex;flex-direction:column;gap:22px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px}.brand small{font-weight:500;color:#9aa1aa;font-size:13px}
+.dots{display:flex;gap:3px}.dots i{width:8px;height:24px;border-radius:2px}
+nav{display:grid;gap:4px}nav a{color:#c9ced4;text-decoration:none;padding:11px 12px;border-radius:8px;font-weight:600;border-left:4px solid transparent}
+nav a:hover{background:#1d2228;color:#fff}nav a.on{background:#1d2228;color:#fff;border-left-color:var(--amb)}
+.who{margin-top:auto;font-size:13px;color:#9aa1aa}
+main{padding:24px clamp(16px,3vw,36px) 56px;max-width:1280px;width:100%}
+button{cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 14px;min-height:42px;font-weight:600}button:disabled{opacity:.4;cursor:default}
+.pri{background:var(--red);border-color:var(--red);color:#fff}.ghost{background:transparent}
+.danger{background:transparent;border-color:color-mix(in srgb,var(--red) 55%,transparent);color:var(--red)}.danger.arm{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+input,select,textarea{border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:9px 11px;font-size:16px;min-height:42px;width:100%}textarea{resize:vertical}
+.chk{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:500}.chk input,td input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--grn);cursor:pointer}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--side);color:#fff;padding:10px 16px;border-radius:8px;z-index:20;font-weight:600;font-size:14px}
+@media(max-width:820px){.app{grid-template-columns:1fr}.side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px 16px;gap:12px}nav{display:flex}.who{display:none}}
+</style></head><body><div id="root"></div><script id="state" type="application/json">{"saved":0,"meta":{"title":"Agenda Corrientes · próximos 30 días","sub":"Temas pendientes del proyecto Corrientes para meter en agenda entre el 15/12/2026 y el 13/01/2027.","desc":"Los temas marcados en «En agenda» están confirmados; el resto son propuestas a validar. Fechas tentativas.","author":"Dante G Pileckas - Analista de Modernización"},"fields":[{"id":"tema","name":"Tema","type":"text","visible":true},{"id":"desc","name":"Descripción","type":"longtext","visible":true},{"id":"prio","name":"Prioridad","type":"select","visible":true,"options":[{"label":"Alta","color":"rojo"},{"label":"Media","color":"amarillo"},{"label":"Baja","color":"verde"}]},{"id":"estado","name":"Estado","type":"select","visible":true,"options":[{"label":"Pendiente","color":"gris"},{"label":"En curso","color":"amarillo"},{"label":"Bloqueado","color":"rojo"},{"label":"Hecho","color":"verde"}]},{"id":"resp","name":"Responsable","type":"text","visible":true},{"id":"fecha","name":"Fecha objetivo","type":"date","visible":true},{"id":"agenda","name":"En agenda","type":"checkbox","visible":true},{"id":"paso","name":"Próximo paso / Dependencias","type":"longtext","visible":true}],"rows":[{"id":"r1","v":{"tema":"Trámites en etapa 2","desc":"Relevar, cargar y publicar la segunda tanda de trámites en LITO y en el portal (fichas de trámite + flujos conversacionales).","prio":"Alta","estado":"Pendiente","resp":"Dante","fecha":"2027-01-08","agenda":true,"paso":"Definir el listado de trámites con el cliente y priorizar por demanda."}},{"id":"r2","v":{"tema":"Trámite RPI","desc":"Integrar la consulta de trámites del Registro de la Propiedad Inmueble en el portal. La API de desarrollo ya responde.","prio":"Alta","estado":"En curso","resp":"Dante","fecha":"2026-12-23","agenda":true,"paso":"Validar ambiente productivo y corregir la documentación de la API."}},{"id":"r3","v":{"tema":"Portal de prensa","desc":"Definir alcance y diseño del portal de prensa, sumando las mejoras propuestas para Noticias (escuchar, resumen con IA, compartir, temas relacionados).","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2027-01-13","agenda":true,"paso":"Validar la propuesta visual y relevar necesidades con Comunicación."}},{"id":"r4","v":{"tema":"Landing con tutoriales de LITO","desc":"Landing con tutoriales y guías de uso de LITO para la ciudadanía (paso a paso por trámite).","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2027-01-13","agenda":true,"paso":"Definir formato (video / paso a paso) y primeros trámites a cubrir."}},{"id":"r5","v":{"tema":"Feedback de LITO y del portal","desc":"Priorizar y resolver las observaciones enviadas por Comunicación y el IMI.","prio":"Alta","estado":"En curso","resp":"Dante","fecha":"2026-12-22","agenda":false,"paso":"Seguimiento en el tablero de feedback."}},{"id":"r6","v":{"tema":"Mails del IDP Mi Corrientes","desc":"Que el IMI cargue los registros DNS de AWS SES en mi.corrientes.gob.ar para salir del límite de 5 mails por minuto.","prio":"Alta","estado":"Bloqueado","resp":"IMI / Dante","fecha":"2026-12-18","agenda":false,"paso":"Depende del IMI."}},{"id":"r7","v":{"tema":"Servicios básicos en el portal","desc":"Sumar los listados que faltan: bomberos, departamentales y policía rural.","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2026-12-30","agenda":false,"paso":"Depende de que el cliente envíe los datos."}},{"id":"r8","v":{"tema":"Guía de acceso a Mi Corrientes","desc":"Documentación paso a paso con pantallas: inicio de sesión, registro y Mi perfil (con datos ficticios).","prio":"Media","estado":"Pendiente","resp":"Dante","fecha":"2026-12-22","agenda":false,"paso":""}},{"id":"r9","v":{"tema":"Integraciones externas Mi Corrientes","desc":"Seguimiento de las APIs de IPS, DPEC, DoCoTAD y otras, e informe de estado al cliente.","prio":"Media","estado":"En curso","resp":"Dante","fecha":"2027-01-06","agenda":false,"paso":""}},{"id":"r10","v":{"tema":"Microsoft Clarity en el portal","desc":"Mapas de calor, grabaciones y scroll para medir el uso del portal.","prio":"Baja","estado":"Pendiente","resp":"Dante","fecha":"2027-01-08","agenda":false,"paso":"Luz verde para levantar el ticket a Vacanium."}}]}</script><script id="code">
+{
+const HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agenda Corrientes · Backoffice</title><meta name="claude:search" content="Backoffice para gestionar los temas pendientes de un proyecto durante los próximos 30 días. Tiene menú lateral, indicadores, barra de estado, filtros, una tabla editable y un panel para crear o editar temas. Se pueden configurar las columnas y su tipo de dato: texto, desplegable con colores, casilla, fecha o número. Es un panel de administración, tracker o agenda de proyecto en rojo, amarillo y verde."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">';
+const VIEWCSS=`
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:4px solid var(--ink);margin-bottom:22px}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
+.top p{margin:8px 0 0;max-width:70ch}.top .mute{margin-top:2px;font-size:14px}
+.acts{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.st{font-size:13px;color:var(--mute);display:inline-flex;align-items:center;gap:6px;margin-right:4px}.st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--grn))}
+.banner{background:color-mix(in srgb,var(--amb) 22%,transparent);border-radius:8px;padding:10px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--pan)}
+.kpi{padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.kpi b{display:block;font-size:42px;line-height:1;font-weight:800;color:var(--c)}.kpi span{display:block;font-weight:700;margin-top:8px}.kpi small{color:var(--mute);font-size:13px}
+.bar{margin:20px 0 24px}.bh{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;font-size:14px}.bh span{color:var(--mute)}
+.stk{display:flex;height:36px;border-radius:8px;overflow:hidden;gap:2px}
+.stk span{background:var(--c);color:var(--t);font-size:13px;font-weight:700;padding:0 10px;display:flex;align-items:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:30px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.tools input[type=search]{flex:1 1 240px;width:auto}.tools select{width:auto;flex:0 1 190px}.tools .pri{margin-left:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;background:var(--pan);border-bottom:2px solid var(--ink);padding:0}
+.sort{border:0;background:none;padding:10px 12px;width:100%;text-align:left;font-weight:700;min-height:44px;border-radius:0;white-space:nowrap}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:var(--pan)}
+td.t-longtext{min-width:250px;color:var(--mute)}td.t-text:first-child{min-width:170px}td.t-checkbox{text-align:center}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap;background:color-mix(in srgb,var(--c) 18%,transparent);color:color-mix(in srgb,var(--c) 58%,var(--ink))}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.date{white-space:nowrap}.date.late{color:var(--red);font-weight:700}.date.soon{color:color-mix(in srgb,var(--amb) 65%,var(--ink));font-weight:700}
+.mute{color:var(--mute)}.empty{text-align:center;color:var(--mute);padding:28px}.foot{color:var(--mute);font-size:13px}
+h2{font-size:21px;margin:26px 0 8px}h2:first-child{margin-top:0}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 14px}
+.fl{display:grid;gap:5px;margin-bottom:12px}.fl label{font-weight:600;font-size:14px;display:flex;justify-content:space-between;gap:8px}.fl small{color:var(--mute);font-weight:500}
+.fc{border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:10px;padding:12px;margin-bottom:10px;background:var(--pan)}
+.fr{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.fr .fn{flex:1 1 200px;width:auto;font-weight:700}.fr select{width:auto}
+.num{font-weight:800;color:var(--mute);width:22px}.mv{display:flex;gap:6px;margin-left:auto}
+.opts{display:grid;gap:8px;margin:12px 0 0 32px}.op{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.op .pill{min-width:96px}.op input{flex:1 1 160px;width:auto}.op select{width:auto}
+.scrim{position:fixed;inset:0;background:rgb(0 0 0/.38);z-index:9}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(460px,100%);background:var(--bg);border-left:4px solid var(--red);z-index:10;overflow:auto;padding:20px 20px 0;box-shadow:-10px 0 30px rgb(0 0 0/.18)}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h2{margin:0}
+.df{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:12px 0 20px;border-top:1px solid var(--line)}.df .danger{margin-left:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
+const SHELL=`<style>${VIEWCSS}</style><div class="app">
+<aside class="side"><div class="brand"><span class="dots"><i style="background:var(--red)"></i><i style="background:var(--amb)"></i><i style="background:var(--grn)"></i></span>Prosumia<small>Backoffice</small></div>
+<nav><a href="#temas" data-v="temas">Temas</a><a href="#campos" data-v="campos">Campos y tipos</a></nav><div class="who" id="who"></div></aside>
+<main><header class="top"><div><h1 id="t"></h1><p id="sub"></p><p id="desc" class="mute"></p></div>
+<div class="acts"><span id="st" class="st">Listo</span><button id="undo" class="ghost">Deshacer</button><button id="csv" class="ghost">Copiar CSV</button></div></header>
+<div id="banner" class="banner" hidden></div>
+<section id="v-temas"><div class="kpis" id="kpis"></div><div class="bar" id="bar"></div>
+<div class="tools"><input id="q" type="search" placeholder="Buscar tema, descripción, responsable…" aria-label="Buscar"><select id="fe" aria-label="Filtrar por estado"></select><select id="fp" aria-label="Filtrar por prioridad"></select><label class="chk"><input type="checkbox" id="fa"> Solo en agenda</label><button id="add" class="pri">+ Nuevo tema</button></div>
+<div class="scroll"><table class="stack" id="tbl"></table></div><p class="foot" id="count"></p></section>
+<section id="v-campos" hidden><h2>Datos del tablero</h2><div class="meta" id="meta"></div>
+<h2>Campos de la tabla</h2><p class="mute">Cada campo es una columna: cambiá su nombre, su tipo de dato, el orden y si se muestra en la tabla. Los desplegables llevan opciones con color.</p>
+<div id="fields"></div><button id="addf" class="pri">+ Agregar campo</button></section></main></div>
+<div class="scrim" id="scrim" hidden></div><aside class="drawer" id="drawer" hidden aria-label="Editar tema"></aside><div class="toast" id="toast" hidden></div>`;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COLORS={rojo:'#e6261f',amarillo:'#ffb400',verde:'#00a05a',gris:'#8a8f98',azul:'#0a5cff'};
+const CNAME={rojo:'Rojo',amarillo:'Amarillo',verde:'Verde',gris:'Gris',azul:'Azul'};
+const TYPES={text:'Texto',longtext:'Texto largo',select:'Desplegable',checkbox:'Casilla',date:'Fecha',number:'Número'};
+const LS='bo-corrientes-v1';
+let S=JSON.parse($('#state').textContent);
+let art=null,readOnly=false,timer=null,recovered=false;
+try{const l=JSON.parse(localStorage.getItem(LS)||'null');if(l&&l.saved>S.saved){S=l;recovered=true}}catch(e){}
+$('#root').innerHTML=SHELL;
+const view={q:'',fe:'',fp:'',fa:false,sort:null};
+const fld=id=>S.fields.find(f=>f.id===id);
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const today=(()=>{const d=new Date();d.setHours(0,0,0,0);return d})();
+const parseD=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const days=d=>Math.round((d-today)/864e5);
+const p2=n=>String(n).padStart(2,'0');
+const fmtD=s=>{const d=parseD(s);return d?p2(d.getDate())+'/'+p2(d.getMonth()+1)+'/'+d.getFullYear():''};
+const optC=(f,l)=>{const o=(f.options||[]).find(o=>o.label===l);return COLORS[o&&o.color]||COLORS.gris};
+const pill=(f,v)=>v?`<span class="pill" style="--c:${optC(f,v)}">${esc(v)}</span>`:'<span class="mute">—</span>';
+const isDone=r=>r.v.estado==='Hecho';
+const dash='<span class="mute">—</span>';
+function cell(f,r,first){const v=r.v[f.id];
+ switch(f.type){
+ case 'select':return pill(f,v);
+ case 'checkbox':return `<input type="checkbox" class="tg" data-r="${esc(r.id)}" data-f="${esc(f.id)}" ${v?'checked':''} ${readOnly?'disabled':''} aria-label="${esc(f.name)}">`;
+ case 'date':{const d=parseD(v);if(!d)return dash;const n=days(d);let c='',x='';if(!isDone(r)){if(n<0){c='late';x=' · vencido'}else if(n===0){c='soon';x=' · hoy'}else if(n<=7){c='soon';x=` · en ${n} d`}}return `<span class="date ${c}">${fmtD(v)}${x}</span>`}
+ case 'number':return v===''||v==null?dash:esc(v);
+ default:return v===''||v==null?(f.type==='longtext'?'':dash):first?`<b>${esc(v)}</b>`:esc(v)}}
+function rowsView(){let rs=S.rows.slice();const q=view.q.trim().toLowerCase();
+ if(q)rs=rs.filter(r=>S.fields.some(f=>String(r.v[f.id]??'').toLowerCase().includes(q)));
+ if(view.fe)rs=rs.filter(r=>r.v.estado===view.fe);
+ if(view.fp)rs=rs.filter(r=>r.v.prio===view.fp);
+ if(view.fa)rs=rs.filter(r=>r.v.agenda===true);
+ const f=view.sort&&fld(view.sort.id);
+ if(f){const k=r=>{const v=r.v[f.id];if(f.type==='select'){const i=(f.options||[]).findIndex(o=>o.label===v);return i<0?999:i}if(f.type==='checkbox')return v?0:1;if(f.type==='number')return v===''||v==null?Infinity:+v;return v==null||v===''?'￿':String(v).toLowerCase()};
+  rs.sort((a,b)=>{const x=k(a),y=k(b);return (x<y?-1:x>y?1:0)*view.sort.dir})}
+ return rs}
+function renderTable(){const cols=S.fields.filter(f=>f.visible!==false);const rs=rowsView();
+ const th=cols.map(f=>`<th><button class="sort" data-s="${esc(f.id)}">${esc(f.name)}${view.sort&&view.sort.id===f.id?(view.sort.dir>0?' ↑':' ↓'):''}</button></th>`).join('');
+ const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}</td>`).join('')}</tr>`).join('');
+ $('#tbl').innerHTML=`<thead><tr>${th}</tr></thead><tbody>${tb||`<tr><td colspan="${cols.length||1}" class="empty">No hay temas con estos filtros.</td></tr>`}</tbody>`;
+ $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para editarla`}
+function renderKpis(){const R=S.rows,open=R.filter(r=>!isDone(r));
+ const due=id=>open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)>=0&&days(d)<=7}).length;
+ const late=open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)<0}).length;
+ const K=[['Temas',R.length,'var(--ink)','en el tablero'],
+ ['En agenda',fld('agenda')?R.filter(r=>r.v.agenda===true).length:'—','var(--grn)','confirmados'],
+ ['Prioridad alta',fld('prio')?open.filter(r=>r.v.prio==='Alta').length:'—','var(--red)','sin terminar'],
+ ['Bloqueados',fld('estado')?R.filter(r=>r.v.estado==='Bloqueado').length:'—','var(--red)','esperan a terceros'],
+ ['Vencen en 7 días',fld('fecha')?due():'—','var(--amb)',late?`${late} vencido${late>1?'s':''}`:'ninguno vencido']];
+ $('#kpis').innerHTML=K.map(([l,n,c,h])=>`<div class="kpi" style="--c:${c}"><b>${n}</b><span>${l}</span><small>${esc(h)}</small></div>`).join('');
+ const fe=fld('estado');
+ if(fe&&fe.type==='select'&&R.length){const parts=(fe.options||[]).map(o=>({o,n:R.filter(r=>r.v.estado===o.label).length})).filter(p=>p.n);
+  const done=R.filter(isDone).length;
+  $('#bar').innerHTML=`<div class="bh"><b>Estado general</b><span>${Math.round(done/R.length*100)}% terminado</span></div><div class="stk">${parts.map(p=>`<span style="--c:${COLORS[p.o.color]||COLORS.gris};--t:${p.o.color==='amarillo'?'#111':'#fff'};flex:${p.n}" title="${esc(p.o.label)}: ${p.n}">${esc(p.o.label)} · ${p.n}</span>`).join('')}</div>`;$('#bar').hidden=false}
+ else $('#bar').hidden=true}
+function renderFilters(){const mk=(id,el,ph)=>{const f=fld(id);el.hidden=!(f&&f.type==='select');if(el.hidden)return;el.innerHTML=`<option value="">${ph}</option>`+(f.options||[]).map(o=>`<option ${view[el.id]===o.label?'selected':''}>${esc(o.label)}</option>`).join('')};
+ mk('estado',$('#fe'),'Todos los estados');mk('prio',$('#fp'),'Todas las prioridades');$('#fa').closest('label').hidden=!fld('agenda')}
+function renderFields(){const M=[['title','Título'],['sub','Subtítulo'],['desc','Descripción'],['author','Firma']];
+ $('#meta').innerHTML=M.map(([k,l])=>`<div class="fl"><label for="m-${k}">${l}</label>${k==='desc'?`<textarea id="m-${k}" data-m="${k}" rows="2">${esc(S.meta[k])}</textarea>`:`<input id="m-${k}" data-m="${k}" value="${esc(S.meta[k])}">`}</div>`).join('');
+ const n=S.fields.length;
+ $('#fields').innerHTML=S.fields.map((f,i)=>`<div class="fc" data-f="${esc(f.id)}"><div class="fr"><span class="num">${i+1}</span>
+ <input class="fn" data-k="name" value="${esc(f.name)}" aria-label="Nombre del campo">
+ <select data-k="type" aria-label="Tipo de dato">${Object.entries(TYPES).map(([t,l])=>`<option value="${t}" ${t===f.type?'selected':''}>${l}</option>`).join('')}</select>
+ <label class="chk"><input type="checkbox" data-k="visible" ${f.visible!==false?'checked':''}> En tabla</label>
+ <span class="mv"><button class="ghost" data-a="up" ${i?'':'disabled'} aria-label="Subir">↑</button><button class="ghost" data-a="down" ${i<n-1?'':'disabled'} aria-label="Bajar">↓</button><button class="danger" data-a="del">Eliminar</button></span></div>
+ ${f.type==='select'?`<div class="opts">${(f.options||[]).map((o,j)=>`<div class="op" data-o="${j}"><span class="pill" style="--c:${COLORS[o.color]||COLORS.gris}">${esc(o.label)}</span><input data-ok="label" value="${esc(o.label)}" aria-label="Opción"><select data-ok="color" aria-label="Color">${Object.keys(COLORS).map(c=>`<option value="${c}" ${c===o.color?'selected':''}>${CNAME[c]}</option>`).join('')}</select><button class="ghost" data-a="delo">Quitar</button></div>`).join('')}<div><button class="ghost" data-a="addo">+ Opción</button></div></div>`:''}</div>`).join('')}
+function renderAll(){$('#t').textContent=S.meta.title;$('#sub').textContent=S.meta.sub;$('#desc').textContent=S.meta.desc;$('#who').textContent=S.meta.author;
+ $('#undo').disabled=!S.undo||readOnly;$('#add').disabled=readOnly;$('#addf').disabled=readOnly;
+ renderKpis();renderFilters();renderTable();renderFields();route()}
+function route(){const v=location.hash==='#campos'?'campos':'temas';$('#v-temas').hidden=v!=='temas';$('#v-campos').hidden=v!=='campos';document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v))}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2400)}
+function status(m,c){const s=$('#st');s.textContent=m;s.style.setProperty('--c',c||'var(--grn)')}
+function commit(fn,msg){if(readOnly){toast('Solo lectura: no podés editar este tablero');return}
+ S.undo=JSON.stringify({fields:S.fields,rows:S.rows,meta:S.meta});fn();S.saved=Date.now();renderAll();if(msg)toast(msg);schedule()}
+function undo(){if(!S.undo||readOnly)return;const u=JSON.parse(S.undo);S.fields=u.fields;S.rows=u.rows;S.meta=u.meta;S.undo=null;S.saved=Date.now();renderAll();toast('Cambio deshecho');schedule()}
+function schedule(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}status('Cambios sin publicar…','var(--amb)');clearTimeout(timer);timer=setTimeout(save,2500)}
+function buildDoc(){const j=JSON.stringify(S).replace(/</g,'\\u003c');
+ return '<!DOCTYPE html><html lang="es"><head>'+HEAD+'<style id="css">'+$('#css').textContent+'</style></head><body><div id="root"></div><script id="state" type="application/json">'+j+'</'+'script><script id="code">'+$('#code').textContent+'</'+'script></body></html>'}
+async function save(){clearTimeout(timer);if(!art){status('Guardado solo en este navegador','var(--amb)');return}
+ status('Guardando…','var(--amb)');
+ try{try{sessionStorage.setItem(LS+'-h',location.hash)}catch(e){}await art.publish(buildDoc());try{localStorage.removeItem(LS)}catch(e){}status('Guardado')}
+ catch(e){const c=String(e&&(e.code||e.reason||e.message)||e);
+  if(/not_granted|not_writer/.test(c)){readOnly=true;status('Solo lectura','var(--mute)');renderAll()}
+  else if(/conflict/.test(c))status('Otro cambio llegó antes; recargando…','var(--amb)');
+  else status('No se pudo guardar: tus cambios quedan en este navegador','var(--red)')}}
+function closeDrawer(){$('#drawer').hidden=true;$('#scrim').hidden=true}
+function openDrawer(id){const r=id?S.rows.find(x=>x.id===id):null;const v=r?r.v:{};
+ const inp=f=>{const x=v[f.id];const n=`name="${esc(f.id)}" id="i-${esc(f.id)}"`;
+  switch(f.type){case 'longtext':return `<textarea ${n} rows="3">${esc(x)}</textarea>`;
+  case 'select':return `<select ${n}><option value="">—</option>${(f.options||[]).map(o=>`<option ${o.label===x?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
+  case 'checkbox':return `<label class="chk"><input type="checkbox" ${n} ${x?'checked':''}> Sí</label>`;
+  case 'date':return `<input type="date" ${n} value="${esc(x)}">`;
+  case 'number':return `<input type="number" step="any" ${n} value="${esc(x)}">`;
+  default:return `<input ${n} value="${esc(x)}">`}};
+ const d=$('#drawer');
+ d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close>Cerrar</button></div>${S.fields.map(f=>`<div class="fl"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]}</small></label>${inp(f)}</div>`).join('')}<div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" data-close>Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
+ d.hidden=false;$('#scrim').hidden=false;const first=d.querySelector('input,textarea,select');if(first)first.focus();
+ d.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDrawer);
+ $('#df').onsubmit=e=>{e.preventDefault();const fm=e.target,nv={};
+  S.fields.forEach(f=>{const el=fm.elements[f.id];if(!el)return;nv[f.id]=f.type==='checkbox'?el.checked:f.type==='number'?(el.value===''?'':+el.value):el.value.trim()});
+  commit(()=>{if(r)Object.assign(r.v,nv);else S.rows.push({id:uid(),v:nv})},r?'Tema actualizado':'Tema creado');closeDrawer()};
+ const del=$('#del');if(del)del.onclick=()=>{if(!del.classList.contains('arm')){del.classList.add('arm');del.textContent='¿Eliminar definitivamente?';return}
+  commit(()=>{S.rows=S.rows.filter(x=>x.id!==r.id)},'Tema eliminado');closeDrawer()}}
+function convert(f,t){const old=f.type;f.type=t;
+ S.rows.forEach(r=>{let v=r.v[f.id];
+  if(t==='checkbox')v=v===true||/^(s[ií]|true|1|x)$/i.test(String(v??'').trim());
+  else if(t==='number'){const n=parseFloat(String(v??'').replace(',','.'));v=isNaN(n)?'':n}
+  else if(t==='date')v=parseD(v)?v:'';
+  else if(old==='checkbox')v=v?'Sí':'No';
+  else v=v==null?'':String(v);
+  r.v[f.id]=v});
+ if(t==='select'){f.options=(f.options&&f.options.length)?f.options:[];S.rows.forEach(r=>{const v=r.v[f.id];if(v&&!f.options.some(o=>o.label===v)&&f.options.length<40)f.options.push({label:v,color:'gris'})});if(!f.options.length)f.options=[{label:'Opción 1',color:'gris'}]}}
+function csv(){const q=s=>{s=s==null?'':String(s);return /[",;\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+ return [S.fields.map(f=>q(f.name)).join(','),...S.rows.map(r=>S.fields.map(f=>{const v=r.v[f.id];return q(f.type==='checkbox'?(v?'Sí':'No'):f.type==='date'?fmtD(v):v)}).join(','))].join('\n')}
+/* eventos: temas */
+$('#q').oninput=e=>{view.q=e.target.value;renderTable()};
+$('#fe').onchange=e=>{view.fe=e.target.value;renderTable()};
+$('#fp').onchange=e=>{view.fp=e.target.value;renderTable()};
+$('#fa').onchange=e=>{view.fa=e.target.checked;renderTable()};
+$('#add').onclick=()=>openDrawer(null);
+$('#undo').onclick=undo;
+$('#csv').onclick=()=>{try{navigator.clipboard.writeText(csv()).then(()=>toast('CSV copiado: pegalo en Excel o Sheets'),()=>toast('No se pudo copiar'))}catch(e){toast('No se pudo copiar')}};
+$('#scrim').onclick=closeDrawer;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#drawer').hidden)closeDrawer()});
+$('#tbl').addEventListener('click',e=>{if(e.target.closest('.tg'))return;const s=e.target.closest('[data-s]');
+ if(s){const id=s.dataset.s;view.sort=view.sort&&view.sort.id===id?(view.sort.dir>0?{id,dir:-1}:null):{id,dir:1};renderTable();return}
+ const tr=e.target.closest('tr[data-id]');if(tr)openDrawer(tr.dataset.id)});
+$('#tbl').addEventListener('keydown',e=>{const tr=e.target.closest('tr[data-id]');if(tr&&e.key==='Enter'&&e.target===tr)openDrawer(tr.dataset.id)});
+$('#tbl').addEventListener('change',e=>{const t=e.target.closest('.tg');if(!t)return;const r=S.rows.find(x=>x.id===t.dataset.r);if(r)commit(()=>{r.v[t.dataset.f]=t.checked})});
+/* eventos: campos */
+$('#meta').addEventListener('change',e=>{const k=e.target.dataset.m;if(k)commit(()=>{S.meta[k]=e.target.value.trim()},'Datos del tablero actualizados')});
+$('#fields').addEventListener('change',e=>{const card=e.target.closest('[data-f]');if(!card)return;const f=fld(card.dataset.f);if(!f)return;
+ const k=e.target.dataset.k,ok=e.target.dataset.ok;
+ if(k==='name'){const v=e.target.value.trim();if(!v){e.target.value=f.name;return}commit(()=>{f.name=v},'Campo renombrado')}
+ else if(k==='type')commit(()=>convert(f,e.target.value),'Tipo de dato actualizado');
+ else if(k==='visible')commit(()=>{f.visible=e.target.checked});
+ else if(ok){const j=+e.target.closest('[data-o]').dataset.o;const o=f.options[j];if(!o)return;
+  if(ok==='label'){const v=e.target.value.trim();if(!v||f.options.some((x,i)=>i!==j&&x.label.toLowerCase()===v.toLowerCase())){e.target.value=o.label;toast('Esa opción ya existe o está vacía');return}
+   const old=o.label;commit(()=>{o.label=v;S.rows.forEach(r=>{if(r.v[f.id]===old)r.v[f.id]=v})},'Opción renombrada')}
+  else commit(()=>{o.color=e.target.value})}});
+$('#fields').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const card=b.closest('[data-f]');const f=fld(card.dataset.f);if(!f)return;const i=S.fields.indexOf(f),a=b.dataset.a;
+ if(a==='up'||a==='down'){const j=a==='up'?i-1:i+1;commit(()=>{S.fields.splice(i,1);S.fields.splice(j,0,f)})}
+ else if(a==='del'){if(!b.classList.contains('arm')){b.classList.add('arm');b.textContent='¿Borrar campo y sus datos?';return}commit(()=>{S.fields.splice(i,1);S.rows.forEach(r=>delete r.v[f.id])},'Campo eliminado')}
+ else if(a==='addo'){commit(()=>{let n=f.options.length+1;while(f.options.some(o=>o.label==='Opción '+n))n++;f.options.push({label:'Opción '+n,color:'gris'})})}
+ else if(a==='delo'){const j=+b.closest('[data-o]').dataset.o;const o=f.options[j];if(!o)return;commit(()=>{f.options.splice(j,1);S.rows.forEach(r=>{if(r.v[f.id]===o.label)r.v[f.id]=''})},'Opción quitada')}});
+$('#addf').onclick=()=>commit(()=>{S.fields.push({id:'f'+uid(),name:'Nuevo campo',type:'text',visible:true})},'Campo agregado');
+document.addEventListener('input',()=>{if(timer){clearTimeout(timer);timer=setTimeout(save,2500)}});
+addEventListener('hashchange',route);
+try{const h=sessionStorage.getItem(LS+'-h');if(h&&!location.hash)history.replaceState(null,'',h);sessionStorage.removeItem(LS+'-h')}catch(e){}
+renderAll();
+if(recovered){const b=$('#banner');b.hidden=false;b.innerHTML='<span>Hay cambios guardados solo en este navegador.</span><button class="pri" id="pub">Publicar ahora</button>';$('#pub').onclick=()=>{b.hidden=true;save()}}
+status('Conectando…','var(--mute)');
+try{const u=window.claude&&window.claude.use;if(u)u('artifact').then(a=>{art=a;status(a?'Guardado':'Guardado solo en este navegador',a?'var(--grn)':'var(--amb)')},()=>status('Guardado solo en este navegador','var(--amb)'));else status('Vista previa: cambios solo en este navegador','var(--amb)')}catch(e){status('Guardado solo en este navegador','var(--amb)')}
+}
+</script></body></html>
