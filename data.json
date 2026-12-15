@@ -1,5 +1,5 @@
 {
- "saved": 1797370921306,
+ "saved": 1797370928889,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -138,7 +138,7 @@
   },
   {
    "id": "fecha",
-   "name": "Estimación",
+   "name": "Días",
    "type": "number",
    "visible": true
   },
