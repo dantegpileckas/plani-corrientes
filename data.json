@@ -1,5 +1,5 @@
 {
- "saved": 1797442512786,
+ "saved": 1797442515617,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -366,7 +366,7 @@
      "Cliente",
      "Bakanium"
     ],
-    "fecha": "",
+    "fecha": "Enero",
     "agenda": true,
     "paso": "Modernización: Relevar el requerimiento\nBakanium: Desarrollar\nCliente: Capacitación",
     "fmxnjwsvid2cd": [],
