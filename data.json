@@ -1,5 +1,5 @@
 {
- "saved": 1797441243723,
+ "saved": 1797442467267,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -182,7 +182,7 @@
      "Cliente",
      "Salesforce"
     ],
-    "fecha": "",
+    "fecha": "Enero",
     "agenda": true,
     "paso": "1.- Probar las APIS\n2- Analizar los procesos incorporados en el portal\n3.- Solicitar a cliente que carge la interna para hacer la conexión\n4.- Cargar flujograma y documentación funcional al equipo de Salesforce",
     "fmxnjwsvid2cd": [
