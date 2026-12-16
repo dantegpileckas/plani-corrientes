@@ -1,5 +1,5 @@
 {
- "saved": 1797442494711,
+ "saved": 1797442498214,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -287,7 +287,7 @@
      "Cliente",
      "Salesforce"
     ],
-    "fecha": "",
+    "fecha": "Enero",
     "agenda": true,
     "paso": "Definir alcance y canales, tipificar las consultas frecuentes con sus respuestas, y fijar tiempos de respuesta y circuito de escalamiento a los organismos.",
     "fmxnjwsvid2cd": [],
