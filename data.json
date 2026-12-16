@@ -1,5 +1,5 @@
 {
- "saved": 1797431024284,
+ "saved": 1797434284358,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -420,7 +420,7 @@
     "estado": "Pendiente",
     "resp": [],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Pedir la documentación (endpoints, autenticación, parámetros, respuestas y errores) y que asocien una credencial al usuario de prueba (CUIT 27410255133). Probar la consulta y documentar los errores.",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
