@@ -1,5 +1,5 @@
 {
- "saved": 1797442467267,
+ "saved": 1797442477928,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -203,7 +203,7 @@
      "Modernización",
      "Salesforce"
     ],
-    "fecha": "",
+    "fecha": "Diciembre",
     "agenda": true,
     "paso": "Validar ambiente productivo y corregir la documentación de la API.",
     "fmxnjwsvid2cd": [
