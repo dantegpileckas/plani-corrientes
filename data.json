@@ -1,5 +1,5 @@
 {
- "saved": 1797441213241,
+ "saved": 1797441243723,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -138,7 +138,7 @@
   },
   {
    "id": "fecha",
-   "name": "Para",
+   "name": "Mes",
    "type": "text",
    "visible": true
   },
