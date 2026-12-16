@@ -1,5 +1,5 @@
 {
- "saved": 1797434284358,
+ "saved": 1797434287131,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -394,6 +394,22 @@
    }
   },
   {
+   "id": "p2",
+   "v": {
+    "tema": "Mi credencial digital de salud",
+    "desc": "Trámite de etapa 2 (Ministerio de Salud Pública) todavía sin LITO ni link al portal. Falta documentación actualizada de la consulta y un usuario de prueba con credencial asociada.",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "",
+    "agenda": true,
+    "paso": "Pedir la documentación (endpoints, autenticación, parámetros, respuestas y errores) y que asocien una credencial al usuario de prueba (CUIT 27410255133). Probar la consulta y documentar los errores.",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [],
+    "eje": "Integraciones"
+   }
+  },
+  {
    "id": "mxoohuaz926j",
    "v": {
     "tema": "Ventanilla Digital: respuestas a ciudadanos",
@@ -407,22 +423,6 @@
     "fmxnjwsvid2cd": [
      "https://drive.google.com/file/d/1yg0EFDXA4uKqVkQnLgt__Nx1ey3vz6xa/view?usp=sharing"
     ],
-    "fmxp2ddtcbxse": [],
-    "eje": "Integraciones"
-   }
-  },
-  {
-   "id": "p2",
-   "v": {
-    "tema": "Mi credencial digital de salud",
-    "desc": "Trámite de etapa 2 (Ministerio de Salud Pública) todavía sin LITO ni link al portal. Falta documentación actualizada de la consulta y un usuario de prueba con credencial asociada.",
-    "prio": "",
-    "estado": "Pendiente",
-    "resp": [],
-    "fecha": "",
-    "agenda": true,
-    "paso": "Pedir la documentación (endpoints, autenticación, parámetros, respuestas y errores) y que asocien una credencial al usuario de prueba (CUIT 27410255133). Probar la consulta y documentar los errores.",
-    "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
    }
