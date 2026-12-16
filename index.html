@@ -360,7 +360,11 @@ async function buildPDF(){
  const doc=new jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
  const W=doc.internal.pageSize.getWidth(),H=doc.internal.pageSize.getHeight(),M=12;
  const RED=[230,38,31],AMB=[255,180,0],GRN=[0,160,90],INK=[17,20,24],MUTE=[93,99,107],LINE=[227,227,222],PAN=[246,246,243],WHITE=[255,255,255],BLUE=[10,92,255];
- const fields=S.fields.filter(f=>f.visible!==false&&f.type!=='checkbox');
+ /* el PDF llega solo hasta la columna «Semanas» (inclusive); si todavía no existe, corta en la columna de tiempo (id fecha) */
+ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+ const cols=S.fields.filter(f=>f.visible!==false&&f.type!=='checkbox');
+ let cut=cols.findIndex(f=>/^semanas?$/.test(norm(f.name)));if(cut<0)cut=cols.findIndex(f=>f.id==='fecha');
+ const fields=cut>=0?cols.slice(0,cut+1):cols;
  const stamp=fmtD(new Date().toISOString().slice(0,10))+' '+hhmm();
  const author=S.meta.author||'Dante G Pileckas - Analista de Modernización';
  const header=()=>{const sw=W/3;doc.setFillColor(...RED);doc.rect(0,0,sw,2.4,'F');doc.setFillColor(...AMB);doc.rect(sw,0,sw,2.4,'F');doc.setFillColor(...GRN);doc.rect(2*sw,0,sw+1,2.4,'F');
