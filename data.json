@@ -1,5 +1,5 @@
 {
- "saved": 1797434294232,
+ "saved": 1797434374736,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -455,7 +455,7 @@
      "Desarrollo"
     ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "Terminar la integración en LITO webchat y WhatsApp y probarla en los dos canales.",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
