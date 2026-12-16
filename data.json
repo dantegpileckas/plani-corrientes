@@ -1,5 +1,5 @@
 {
- "saved": 1797434378873,
+ "saved": 1797434544566,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -593,21 +593,6 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Trámites"
-   }
-  },
-  {
-   "id": "p13",
-   "v": {
-    "tema": "PDF roto de la credencial de pesca y caza",
-    "desc": "El PDF que se descarga desde la credencial llega roto y no abre en un visor de PDF.",
-    "prio": "",
-    "estado": "Pendiente",
-    "resp": [],
-    "fecha": "",
-    "agenda": false,
-    "paso": "Reproducir con un trámite de QA, revisar la generación (contenido truncado, codificación, cabeceras Content-Type y Content-Disposition), corregir y probar en al menos dos visores.",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
    }
   },
   {
