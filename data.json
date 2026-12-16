@@ -1,5 +1,5 @@
 {
- "saved": 1797427065318,
+ "saved": 1797427188995,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -195,7 +195,7 @@
     "tema": "Trámites en etapa 2",
     "desc": "Integrar los siguientes trámites a la web y a lito\n1.- Preinscripción a los Centros de Desarrollo Infantil (CDI) - En la API del IMI\n2.- Solicitud de Carnet Único Provincial de Emprendedores - En la API del IMI\n3.- Asesoramiento para Conformación de Cooperativas -En la API del IMI\n4.- Certificado de cooperativa en vigencia - En la API del IMI\n5.- Convocatoria de asamblea ordinaria - EN la API del IMI\n6.- Documentación Post Asamblea - COOPERATIVAS - En la API del IMI\n7.- Mi credencial digital de salud - EXTERNO",
     "prio": "Alta",
-    "estado": "Pendiente",
+    "estado": "En curso",
     "resp": [
      "Modernización",
      "Cliente",
@@ -203,7 +203,7 @@
     ],
     "fecha": "",
     "agenda": true,
-    "paso": "Revisar el material que se tiene de cada uno de estos trámites\nRevisar viabilidad\nRevisar experiencia",
+    "paso": "1.- Probar las APIS\n2- Analizar los procesos incorporados en el portal\n3.- Solicitar a cliente que carge la interna para hacer la conexión\n4.- Cargar flujograma y documentación funcional al equipo de Salesforce",
     "fmxnjwsvid2cd": [
      "https://dantegpileckas.github.io/Tablero-tr-mites/"
     ],
