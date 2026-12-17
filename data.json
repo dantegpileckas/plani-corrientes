@@ -1,5 +1,5 @@
 {
- "saved": 1797545426538,
+ "saved": 1797545434713,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -430,6 +430,26 @@
    }
   },
   {
+   "id": "mxs44vvu1lwy",
+   "v": {
+    "tema": "Links en páginas directas",
+    "desc": "Se solicita la eliminación del \"direct\"  y que solamente este el slug",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Cuentas",
+     "Bakanium"
+    ],
+    "fecha": "Diciembre",
+    "agenda": true,
+    "paso": "1.- Cargar ticket a bakanium\n2.- Probar\n3.- Avisar a Cuentas\n4.- Pasaje a PRD",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
    "id": "mxooidrcy4ka",
    "v": {
     "tema": "Primeros Latidos - Retiro de Pañales",
@@ -654,26 +674,6 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
-   }
-  },
-  {
-   "id": "mxs44vvu1lwy",
-   "v": {
-    "tema": "Links en páginas directas",
-    "desc": "Se solicita la eliminación del \"direct\"  y que solamente este el slug",
-    "eje": "Portal web",
-    "prio": "Media",
-    "estado": "Pendiente",
-    "resp": [
-     "Modernización",
-     "Cuentas",
-     "Bakanium"
-    ],
-    "fecha": "Diciembre",
-    "agenda": true,
-    "paso": "1.- Cargar ticket a bakanium\n2.- Probar\n3.- Avisar a Cuentas\n4.- Pasaje a PRD",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
    }
   }
  ]
