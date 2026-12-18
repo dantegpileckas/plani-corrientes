@@ -1,5 +1,5 @@
 {
- "saved": 1797558314344,
+ "saved": 1797558331661,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -238,9 +238,9 @@
    "v": {
     "tema": "Agenda",
     "desc": "",
-    "eje": "",
-    "prio": "",
-    "estado": "",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "Pendiente",
     "resp": [
      "Modernización",
      "Diseño",
