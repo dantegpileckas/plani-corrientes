@@ -1,5 +1,5 @@
 {
- "saved": 1797622665316,
+ "saved": 1797622985729,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -271,7 +271,9 @@
     "fmxnjwsvid2cd": [
      "https://claude.ai/artifact/EPzfueUmPgrC6rpr998b8m?sk=0G8rozYZuNP7ogtd7S120w"
     ],
-    "fmxp2ddtcbxse": [],
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-99"
+    ],
     "eje": "Portal web"
    }
   },
