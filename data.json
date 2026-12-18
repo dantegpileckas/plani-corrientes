@@ -1,5 +1,5 @@
 {
- "saved": 1797558253501,
+ "saved": 1797558306705,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -697,6 +697,26 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
+   }
+  },
+  {
+   "id": "mxsbsya9gca2",
+   "v": {
+    "tema": "Agenda",
+    "desc": "",
+    "eje": "",
+    "prio": "",
+    "estado": "",
+    "resp": [
+     "Modernización",
+     "Diseño",
+     "Bakanium"
+    ],
+    "fecha": "",
+    "agenda": false,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
    }
   }
  ]
