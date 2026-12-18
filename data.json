@@ -1,5 +1,5 @@
 {
- "saved": 1797545636224,
+ "saved": 1797558253501,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -207,7 +207,8 @@
     "agenda": true,
     "paso": "Validar ambiente productivo y corregir la documentación de la API.",
     "fmxnjwsvid2cd": [
-     "https://drive.google.com/file/d/1dDO8BIat2ye1GG6lpyrXsEUZecDgnIpu/view?usp=sharing"
+     "https://drive.google.com/file/d/1dDO8BIat2ye1GG6lpyrXsEUZecDgnIpu/view?usp=sharing",
+     "https://stg.webcorrientes.com/tramites-y-servicios/registro-de-propiedad-inmueble"
     ],
     "fmxp2ddtcbxse": [],
     "eje": "Trámites"
