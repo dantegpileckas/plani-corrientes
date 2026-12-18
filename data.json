@@ -1,5 +1,5 @@
 {
- "saved": 1797558331661,
+ "saved": 1797558339121,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -256,7 +256,7 @@
   {
    "id": "r3",
    "v": {
-    "tema": "Portal de prensa & Agenda",
+    "tema": "Portal de prensa",
     "desc": "Mejoras en el portal (escuchar, resumen con IA, compartir, temas relacionados).",
     "prio": "Media",
     "estado": "Pendiente",
