@@ -1,5 +1,5 @@
 {
- "saved": 1797622634263,
+ "saved": 1797622639140,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -506,7 +506,7 @@
      "Salesforce"
     ],
     "fecha": "Enero",
-    "agenda": false,
+    "agenda": true,
     "paso": "Validar algunas cosas con SF y Chervo",
     "fmxnjwsvid2cd": [
      "https://docs.google.com/document/d/1YUlnMdQl5iOJBNoyIMkPXXEaabT5UeJEVQME30ZX_lQ/edit?tab=t.mwglz9g4gtyo#bookmark=id.v4saw6k1uxvj"
