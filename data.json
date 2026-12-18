@@ -1,5 +1,5 @@
 {
- "saved": 1797599793474,
+ "saved": 1797622606005,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -198,7 +198,7 @@
     "tema": "Trámite RPI",
     "desc": "Integrar la consulta de trámites del Registro de la Propiedad Inmueble en el portal. La API de desarrollo ya responde.",
     "prio": "Alta",
-    "estado": "En curso",
+    "estado": "Hecho",
     "resp": [
      "Modernización",
      "Salesforce"
