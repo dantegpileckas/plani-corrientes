@@ -1,5 +1,5 @@
 {
- "saved": 1797622606005,
+ "saved": 1797622622249,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -484,7 +484,7 @@
      "Bakanium"
     ],
     "fecha": "",
-    "agenda": false,
+    "agenda": true,
     "paso": "",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [
