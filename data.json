@@ -1,5 +1,5 @@
 {
- "saved": 1797558371141,
+ "saved": 1797599789262,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -717,6 +717,28 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
+   }
+  },
+  {
+   "id": "mxt0i2fil8ff",
+   "v": {
+    "tema": "URL Limpia",
+    "desc": "Erradicar el direct de las páginas directas",
+    "eje": "Portal web",
+    "prio": "Alta",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Cuentas",
+     "Bakanium"
+    ],
+    "fecha": "",
+    "agenda": false,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-98"
+    ]
    }
   }
  ]
