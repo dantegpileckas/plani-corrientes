@@ -1,5 +1,5 @@
 {
- "saved": 1797622985729,
+ "saved": 1797862868811,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -471,28 +471,6 @@
     "paso": "1.- Cargar ticket a bakanium\n2.- Probar\n3.- Avisar a Cuentas\n4.- Pasaje a PRD",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
-   }
-  },
-  {
-   "id": "mxt0i2fil8ff",
-   "v": {
-    "tema": "URL Limpia",
-    "desc": "Erradicar el direct de las páginas directas",
-    "eje": "Portal web",
-    "prio": "Alta",
-    "estado": "Pendiente",
-    "resp": [
-     "Modernización",
-     "Cuentas",
-     "Bakanium"
-    ],
-    "fecha": "Diciembre",
-    "agenda": true,
-    "paso": "",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": [
-     "https://prosumia.atlassian.net/browse/COR-98"
-    ]
    }
   },
   {
