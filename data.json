@@ -1,5 +1,5 @@
 {
- "saved": 1797863028569,
+ "saved": 1797863238327,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -257,6 +257,24 @@
    }
   },
   {
+   "id": "mxp56qe9y1ar",
+   "v": {
+    "tema": "Vista previa al compartir links (Open Graph / metadatos)",
+    "desc": "Al compartir links de la web de Corrientes por WhatsApp la vista previa sale genérica (sin título, descripción ni imagen de la página); en Chubut pasa lo mismo y generó muchos reclamos. Tema importante para Prosumia.\nNecesidad: cada página (noticia, trámite, categoría, etc.) de Corrientes, Chubut y toda web nueva sobre la misma base genera sola sus metadatos: título, bajada e imagen propia (o imagen institucional por defecto). Home y listados usan los metadatos institucionales.\nCriterios: se ve bien en WhatsApp, Facebook, X, LinkedIn, Telegram y Slack; pasa Facebook Sharing Debugger; cubre todos los tipos de página; las páginas nuevas lo generan sin carga manual.",
+    "eje": "Portal web",
+    "prio": "Alta",
+    "estado": "Pendiente",
+    "resp": [
+     "Bakanium"
+    ],
+    "fecha": "Diciembre",
+    "agenda": true,
+    "paso": "Confirmar prioridad con Bakanium (según Matías ya se les había pedido).",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
    "id": "mxp55zdfmu7i",
    "v": {
     "tema": "Mensajes de Lito",
@@ -439,24 +457,6 @@
     "fecha": "Enero",
     "agenda": true,
     "paso": "Modernización: Relevar el requerimiento\nBakanium: Desarrollar\nCliente: Capacitación",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
-   }
-  },
-  {
-   "id": "mxp56qe9y1ar",
-   "v": {
-    "tema": "Vista previa al compartir links (Open Graph / metadatos)",
-    "desc": "Al compartir links de la web de Corrientes por WhatsApp la vista previa sale genérica (sin título, descripción ni imagen de la página); en Chubut pasa lo mismo y generó muchos reclamos. Tema importante para Prosumia.\nNecesidad: cada página (noticia, trámite, categoría, etc.) de Corrientes, Chubut y toda web nueva sobre la misma base genera sola sus metadatos: título, bajada e imagen propia (o imagen institucional por defecto). Home y listados usan los metadatos institucionales.\nCriterios: se ve bien en WhatsApp, Facebook, X, LinkedIn, Telegram y Slack; pasa Facebook Sharing Debugger; cubre todos los tipos de página; las páginas nuevas lo generan sin carga manual.",
-    "eje": "Portal web",
-    "prio": "Alta",
-    "estado": "Pendiente",
-    "resp": [
-     "Bakanium"
-    ],
-    "fecha": "Diciembre",
-    "agenda": true,
-    "paso": "Confirmar prioridad con Bakanium (según Matías ya se les había pedido).",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
    }
