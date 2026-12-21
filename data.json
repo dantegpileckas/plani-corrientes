@@ -1,5 +1,5 @@
 {
- "saved": 1797862874630,
+ "saved": 1797862884210,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -232,6 +232,28 @@
     ],
     "fmxp2ddtcbxse": [],
     "eje": "Trámites"
+   }
+  },
+  {
+   "id": "mxs495ll4f2b",
+   "v": {
+    "tema": "Scraping",
+    "desc": "Que Lito pueda consumir",
+    "eje": "LITO",
+    "prio": "Media",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Cuentas",
+     "Salesforce"
+    ],
+    "fecha": "Enero",
+    "agenda": true,
+    "paso": "Validar algunas cosas con SF y Chervo",
+    "fmxnjwsvid2cd": [
+     "https://docs.google.com/document/d/1YUlnMdQl5iOJBNoyIMkPXXEaabT5UeJEVQME30ZX_lQ/edit?tab=t.mwglz9g4gtyo#bookmark=id.v4saw6k1uxvj"
+    ],
+    "fmxp2ddtcbxse": []
    }
   },
   {
@@ -470,28 +492,6 @@
     "agenda": true,
     "paso": "",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
-   }
-  },
-  {
-   "id": "mxs495ll4f2b",
-   "v": {
-    "tema": "Scraping",
-    "desc": "Que Lito pueda consumir",
-    "eje": "LITO",
-    "prio": "Media",
-    "estado": "Pendiente",
-    "resp": [
-     "Modernización",
-     "Cuentas",
-     "Salesforce"
-    ],
-    "fecha": "Enero",
-    "agenda": true,
-    "paso": "Validar algunas cosas con SF y Chervo",
-    "fmxnjwsvid2cd": [
-     "https://docs.google.com/document/d/1YUlnMdQl5iOJBNoyIMkPXXEaabT5UeJEVQME30ZX_lQ/edit?tab=t.mwglz9g4gtyo#bookmark=id.v4saw6k1uxvj"
-    ],
     "fmxp2ddtcbxse": []
    }
   },
