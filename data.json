@@ -1,5 +1,5 @@
 {
- "saved": 1797863238327,
+ "saved": 1797870158965,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -263,7 +263,7 @@
     "desc": "Al compartir links de la web de Corrientes por WhatsApp la vista previa sale genérica (sin título, descripción ni imagen de la página); en Chubut pasa lo mismo y generó muchos reclamos. Tema importante para Prosumia.\nNecesidad: cada página (noticia, trámite, categoría, etc.) de Corrientes, Chubut y toda web nueva sobre la misma base genera sola sus metadatos: título, bajada e imagen propia (o imagen institucional por defecto). Home y listados usan los metadatos institucionales.\nCriterios: se ve bien en WhatsApp, Facebook, X, LinkedIn, Telegram y Slack; pasa Facebook Sharing Debugger; cubre todos los tipos de página; las páginas nuevas lo generan sin carga manual.",
     "eje": "Portal web",
     "prio": "Alta",
-    "estado": "Pendiente",
+    "estado": "Hecho",
     "resp": [
      "Bakanium"
     ],
