@@ -1,5 +1,5 @@
 {
- "saved": 1797870158965,
+ "saved": 1797943894993,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -523,7 +523,7 @@
     "tema": "Ventanilla Digital: respuestas a ciudadanos",
     "desc": "Servicio puente respuesta.mi.corrientes.gob.ar: avisa por mail al ciudadano los mensajes que los organismos le escriben desde la Ventanilla Digital del IMI y le permite responder con texto y archivos (la respuesta se carga en el trámite). Funciona en producción en modo prueba: los mails van solo a una casilla interna y solo se procesa el CUIL de prueba. Para salir a producción real falta el email de los ciudadanos.",
     "prio": "",
-    "estado": "En curso",
+    "estado": "Pendiente",
     "resp": [],
     "fecha": "",
     "agenda": false,
