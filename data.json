@@ -1,5 +1,5 @@
 {
- "saved": 1797945009835,
+ "saved": 1797945040442,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -488,7 +488,7 @@
     "tema": "Municipios y Provinciales",
     "desc": "Trámites municipales o nacionales: ser estrictos con lo que se incluye.",
     "eje": "Trámites",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
     "resp": [
      "Modernización",
