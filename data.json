@@ -1,5 +1,5 @@
 {
- "saved": 1797954974318,
+ "saved": 1797954983271,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -366,27 +366,6 @@
    }
   },
   {
-   "id": "r5",
-   "v": {
-    "tema": "RRSS",
-    "desc": "Comentarios que dejan los usuarios\nAnalizarlo y revisar ajustes o mejoras",
-    "prio": "Baja",
-    "estado": "En curso",
-    "resp": [
-     "Modernización",
-     "Planificación"
-    ],
-    "fecha": "Diciembre + Enero",
-    "agenda": true,
-    "paso": "Seguimiento junto a Pilar de Operaciones",
-    "fmxnjwsvid2cd": [
-     "https://drive.google.com/file/d/1gZD4zEnY7GOiSKYM0A7AlvQRdxlknaX5/view?usp=sharing"
-    ],
-    "fmxp2ddtcbxse": [],
-    "eje": "LITO"
-   }
-  },
-  {
    "id": "p12",
    "v": {
     "tema": "Equipo de atención ciudadana",
@@ -501,6 +480,27 @@
     "paso": "",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "r5",
+   "v": {
+    "tema": "RRSS",
+    "desc": "Comentarios que dejan los usuarios\nAnalizarlo y revisar ajustes o mejoras",
+    "prio": "Baja",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Planificación"
+    ],
+    "fecha": "Diciembre + Enero",
+    "agenda": true,
+    "paso": "Seguimiento junto a Pilar de Operaciones",
+    "fmxnjwsvid2cd": [
+     "https://drive.google.com/file/d/1gZD4zEnY7GOiSKYM0A7AlvQRdxlknaX5/view?usp=sharing"
+    ],
+    "fmxp2ddtcbxse": [],
+    "eje": "LITO"
    }
   },
   {
