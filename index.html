@@ -88,9 +88,19 @@ h2{font-size:21px;margin:26px 0 8px}h2:first-child{margin-top:0}
 .num{font-weight:800;color:var(--mute);width:22px}.mv{display:flex;gap:6px;margin-left:auto}
 .opts{display:grid;gap:8px;margin:12px 0 0 32px}.op{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.op .pill{min-width:96px}.op input{flex:1 1 160px;width:auto}.op select{width:auto}
 .scrim{position:fixed;inset:0;background:rgb(0 0 0/.38);z-index:9}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--bg);border-left:4px solid var(--red);z-index:10;overflow:auto;padding:20px 20px 0;box-shadow:-10px 0 30px rgb(0 0 0/.18)}
+/* pop-up centrado: ver y editar un tema */
+.drawer{--rc:var(--red);position:fixed;inset:0;margin:auto;width:min(780px,calc(100% - 32px));height:fit-content;max-height:calc(100dvh - 48px);background:var(--bg);border:1px solid var(--line);border-top:5px solid var(--rc);border-radius:14px;z-index:10;overflow:auto;overscroll-behavior:contain;padding:0 26px;box-shadow:0 24px 70px rgb(0 0 0/.45);animation:pop .16s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.985)}}
+html.modal{overflow:hidden;scrollbar-gutter:stable}
+.drawer .dh{position:sticky;top:0;z-index:2;background:var(--bg);padding:18px 0 12px;gap:16px;align-items:flex-start}.drawer .dh h2{font-size:23px;line-height:1.25;overflow-wrap:anywhere}.drawer .dh button{flex:none}
+.vk{font-size:12.5px;font-weight:700;color:var(--mute);margin:0 0 6px}
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px 20px;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:20px}
+.vs{margin-bottom:20px}.vt{white-space:pre-line;overflow-wrap:anywhere;max-width:72ch;line-height:1.6}
+.vs .links{display:flex;flex-wrap:wrap;gap:8px}.vs .lnk{border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.eg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px;grid-auto-flow:dense}.eg .full{grid-column:1/-1}.eg .fl{align-content:start}
+.eg textarea{field-sizing:content;min-height:96px;max-height:320px;line-height:1.5}
 .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h2{margin:0}
-.df{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:12px 0 20px;border-top:1px solid var(--line)}.df .danger{margin-left:auto}
+.df{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:12px 0 20px;border-top:1px solid var(--line)}.df .danger{margin-left:auto}@media(max-width:600px){.eg{grid-template-columns:1fr}.drawer{padding:0 16px;width:calc(100% - 16px);max-height:calc(100dvh - 16px)}}
 .gh ol{padding-left:20px;margin:6px 0 14px}.gh li{margin-bottom:6px}.gh code{background:var(--pan);padding:1px 6px;border-radius:5px;font-size:14px}.gh .ok{color:var(--grn);font-weight:700}
 @media(max-width:880px){.scroll{border:0}th,tbody td:first-child{position:static;box-shadow:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}tbody tr[data-id]:is(.s-done,.s-prog){box-shadow:inset 4px 0 0 var(--rc);padding-inline:12px 8px}tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{box-shadow:none}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
 const SHELL=`<style>${VIEWCSS}</style><div class="app">
@@ -105,7 +115,7 @@ const SHELL=`<style>${VIEWCSS}</style><div class="app">
 <section id="v-campos" hidden><h2>Datos del tablero</h2><div class="meta" id="meta"></div>
 <h2>Campos de la tabla</h2><p class="mute">Cada campo es una columna: cambiá su nombre, su tipo de dato, el orden y si se muestra en la tabla. Los desplegables llevan opciones con color; el desplegable múltiple permite elegir más de una.</p>
 <div id="fields"></div><button id="addf" class="pri">+ Agregar campo</button></section></main></div>
-<div class="scrim" id="scrim" hidden></div><aside class="drawer" id="drawer" hidden aria-label="Panel lateral"></aside><div class="toast" id="toast" hidden></div>`;
+<div class="scrim" id="scrim" hidden></div><div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Detalle" hidden></div><div class="toast" id="toast" hidden></div>`;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const COLORS={rojo:'#e6261f',amarillo:'#ffb400',verde:'#00a05a',gris:'#8a8f98',azul:'#0a5cff',naranja:'#ff7a1a',violeta:'#7a4fd6',celeste:'#14a3c7',rosa:'#e0528a'};
@@ -195,7 +205,7 @@ function renderTable(){const cols=S.fields.filter(f=>f.visible!==false);const rs
  const th=cols.map(f=>`<th><button class="sort" data-s="${esc(f.id)}">${esc(f.name)}${view.sort&&view.sort.id===f.id?(view.sort.dir>0?' ↑':' ↓'):''}</button></th>`).join('');
  const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" class="${rowCls(r)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}</td>`).join('')}</tr>`).join('');
  $('#tbl').innerHTML=`<thead><tr>${th}</tr></thead><tbody>${tb||`<tr><td colspan="${cols.length||1}" class="empty">No hay temas con estos filtros.</td></tr>`}</tbody>`;
- $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para editarla · arrastrá desde ⠿ para cambiar el orden`}
+ $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para verla o editarla · arrastrá desde ⠿ para cambiar el orden`}
 function renderKpis(){const R=S.rows,open=R.filter(r=>!isDone(r));
  const due=()=>open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)>=0&&days(d)<=7}).length;
  const late=open.filter(r=>{const d=parseD(r.v.fecha);return d&&days(d)<0}).length;
@@ -292,7 +302,7 @@ async function sync(first){
 let tick=0;setInterval(()=>{tick++;if(!document.hidden&&(tok||tick%10===0))sync(false)},30000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync(false)});
 function ghButton(){const b=$('#gh');if(!b)return;b.textContent=tok?(ghOK?'GitHub ✓':'GitHub'):'Conectar GitHub'}
-function openGitHub(){const d=$('#drawer');
+function openGitHub(){const d=$('#drawer');d.style.removeProperty('--rc');formDirty=false;document.documentElement.classList.add('modal');
  d.innerHTML=`<div class="gh"><div class="dh"><h2>Guardar en GitHub</h2><button type="button" class="ghost" data-close>Cerrar</button></div>
  <p>Así cada cambio queda guardado en el repositorio y lo ve cualquier persona que abra el tablero, desde cualquier navegador. Los datos se guardan en <code>${DATA}</code>, al lado del <code>index.html</code>.</p>
  <div class="fl"><label for="gh-repo">Repositorio <small>usuario/repositorio</small></label><input id="gh-repo" value="${esc(repo)}"></div>
@@ -322,7 +332,26 @@ function openGitHub(){const d=$('#drawer');
  const out=$('#gh-out');if(out)out.onclick=()=>{tok='';ghOK=false;try{localStorage.removeItem(TK)}catch(e){}closeDrawer();ghButton();status('Cambios solo en este navegador · conectá GitHub','var(--amb)');toast('Token quitado de este navegador')}}
 
 /* ---------- panel de edición ---------- */
-function closeDrawer(){$('#drawer').hidden=true;$('#scrim').hidden=true}
+let formDirty=false,backTo=null;
+function closeDrawer(){$('#drawer').hidden=true;$('#scrim').hidden=true;formDirty=false;document.documentElement.classList.remove('modal');
+ const tr=backTo&&document.querySelector('#tbl tr[data-id="'+CSS.escape(backTo)+'"]');backTo=null;if(tr)tr.focus({preventScroll:true})}
+/* clic afuera o Escape: no descarta cambios sin guardar */
+function dismiss(){if(formDirty){toast('Tenés cambios sin guardar: tocá Guardar o Cancelar');return}closeDrawer()}
+function showModal(r){const d=$('#drawer'),fe=fld('estado');d.style.setProperty('--rc',r&&fe&&r.v.estado?optC(fe,r.v.estado):'var(--red)');
+ formDirty=false;backTo=r?r.id:null;document.documentElement.classList.add('modal');d.hidden=false;$('#scrim').hidden=false;d.scrollTop=0}
+/* pone cada paso numerado (1.- 2.- 3.-) en su propio renglón, solo al mostrarlo */
+const steps=t=>String(t??'').trim().replace(/[ ]+(?=[0-9]{1,2}[.]-)/g,String.fromCharCode(10));
+function openView(id){const r=S.rows.find(x=>x.id===id);if(!r)return;const d=$('#drawer'),v=r.v,[f0,...fs]=S.fields;
+ const full=f=>f.type==='longtext'||f.type==='url';
+ const val=f=>f.type==='checkbox'?`<span class="pill" style="--c:${v[f.id]?COLORS.verde:COLORS.gris}">${v[f.id]?'Sí':'No'}</span>`:cell(f,r,false)||dash;
+ const facts=fs.filter(f=>!full(f)),long=fs.filter(f=>f.type==='longtext'),urls=fs.filter(f=>f.type==='url'&&links(v[f.id]).length);
+ d.innerHTML=`<div class="dh"><h2>${esc(f0&&arr(v[f0.id]).join(', ')||'Sin título')}</h2><button type="button" class="ghost" data-close aria-label="Cerrar">✕</button></div>
+ ${facts.length?`<div class="vg">${facts.map(f=>`<div><p class="vk">${esc(f.name)}</p>${val(f)}</div>`).join('')}</div>`:''}
+ ${long.map(f=>`<div class="vs"><p class="vk">${esc(f.name)}</p><div class="vt">${v[f.id]?esc(steps(v[f.id])):'<span class="mute">Sin completar</span>'}</div></div>`).join('')}
+ ${urls.map(f=>`<div class="vs"><p class="vk">${esc(f.name)}</p>${val(f)}</div>`).join('')}
+ <div class="df">${readOnly?'':'<button type="button" class="pri" id="ed">Editar</button>'}<button type="button" class="ghost" data-close>Cerrar</button></div>`;
+ showModal(r);d.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDrawer);
+ const ed=$('#ed');if(ed){ed.onclick=()=>openDrawer(id);ed.focus({preventScroll:true})}}
 function openDrawer(id){const r=id?S.rows.find(x=>x.id===id):null;const v=r?r.v:{};
  const inp=f=>{const x=v[f.id];const n=`name="${esc(f.id)}" id="i-${esc(f.id)}"`;
   switch(f.type){case 'longtext':return `<textarea ${n} rows="3">${esc(x)}</textarea>`;
@@ -335,11 +364,12 @@ function openDrawer(id){const r=id?S.rows.find(x=>x.id===id):null;const v=r?r.v:
    return `<div class="lks" id="i-${esc(f.id)}" data-tpl="${esc(one(''))}">${(a.length?a:['']).map(one).join('')}</div><button type="button" class="ghost" data-addlink="${esc(f.id)}">+ Agregar otro link</button>`}
   default:return `<input ${n} value="${esc(x)}">`}};
  const d=$('#drawer');
- d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close>Cerrar</button></div>${S.fields.map(f=>`<div class="fl"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]||''}</small></label>${inp(f)}</div>`).join('')}<div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" data-close>Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
- d.hidden=false;$('#scrim').hidden=false;const first=d.querySelector('input,textarea,select');if(first)first.focus();
+ d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close aria-label="Cerrar">✕</button></div><div class="eg">${S.fields.map((f,i)=>`<div class="fl${!i||/^(longtext|multi|url)$/.test(f.type)?' full':''}"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]||''}</small></label>${inp(f)}</div>`).join('')}</div><div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" id="cancel">Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
+ showModal(r);const first=d.querySelector('input,textarea,select');if(first)first.focus({preventScroll:true});
+ $('#df').oninput=()=>{formDirty=true};$('#cancel').onclick=()=>r?openView(r.id):closeDrawer();
  d.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDrawer);
  $('#df').addEventListener('click',e=>{const add=e.target.closest('[data-addlink]');if(add){const box=$('#i-'+CSS.escape(add.dataset.addlink));box.insertAdjacentHTML('beforeend',box.dataset.tpl);box.lastElementChild.querySelector('input').focus();return}
-  const rm=e.target.closest('[data-rmlink]');if(rm){const box=rm.closest('.lks');if(box.children.length>1)rm.parentElement.remove();else rm.parentElement.querySelector('input').value=''}});
+  const rm=e.target.closest('[data-rmlink]');if(rm){formDirty=true;const box=rm.closest('.lks');if(box.children.length>1)rm.parentElement.remove();else rm.parentElement.querySelector('input').value=''}});
  $('#df').onsubmit=e=>{e.preventDefault();const fm=e.target,nv={};
   S.fields.forEach(f=>{if(f.type==='url'){nv[f.id]=[...fm.querySelectorAll('input[type=url]')].filter(i=>i.name===f.id).map(i=>i.value.trim()).filter(Boolean);return}
    if(f.type==='multi'){nv[f.id]=[...fm.querySelectorAll('input[type=checkbox]')].filter(i=>i.name===f.id&&i.checked).map(i=>i.value);return}
@@ -454,12 +484,14 @@ $('#add').onclick=()=>openDrawer(null);
 $('#undo').onclick=undo;
 $('#gh').onclick=openGitHub;
 $('#csv').onclick=()=>{try{navigator.clipboard.writeText(csv()).then(()=>toast('CSV copiado: pegalo en Excel o Sheets'),()=>toast('No se pudo copiar'))}catch(e){toast('No se pudo copiar')}};
-$('#scrim').onclick=closeDrawer;
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#drawer').hidden)closeDrawer()});
+$('#scrim').onclick=dismiss;
+document.addEventListener('keydown',e=>{if($('#drawer').hidden)return;if(e.key==='Escape')return dismiss();
+ if(e.key==='Tab'){const a=[...$('#drawer').querySelectorAll('a[href],button,input,select,textarea')].filter(x=>!x.disabled&&x.offsetParent),z=a.length-1,c=document.activeElement;
+  if(z>=0&&(!$('#drawer').contains(c)||c===a[e.shiftKey?0:z])){e.preventDefault();a[e.shiftKey?z:0].focus()}}});
 $('#tbl').addEventListener('click',e=>{if(e.target.closest('.tg')||e.target.closest('a'))return;const s=e.target.closest('[data-s]');
  if(s){const id=s.dataset.s;view.sort=view.sort&&view.sort.id===id?(view.sort.dir>0?{id,dir:-1}:null):{id,dir:1};renderTable();return}
- const tr=e.target.closest('tr[data-id]');if(tr)openDrawer(tr.dataset.id)});
-$('#tbl').addEventListener('keydown',e=>{const tr=e.target.closest('tr[data-id]');if(tr&&e.key==='Enter'&&e.target===tr)openDrawer(tr.dataset.id)});
+ const tr=e.target.closest('tr[data-id]');if(tr)openView(tr.dataset.id)});
+$('#tbl').addEventListener('keydown',e=>{const tr=e.target.closest('tr[data-id]');if(tr&&e.key==='Enter'&&e.target===tr){e.preventDefault();openView(tr.dataset.id)}});
 $('#tbl').addEventListener('change',e=>{const t=e.target.closest('.tg');if(!t)return;const r=S.rows.find(x=>x.id===t.dataset.r);if(r)commit(()=>{r.v[t.dataset.f]=t.checked})});
 $('#meta').addEventListener('change',e=>{const k=e.target.dataset.m;if(k)commit(()=>{S.meta[k]=e.target.value.trim()},'Datos del tablero actualizados')});
 $('#fields').addEventListener('change',e=>{const card=e.target.closest('[data-f]');if(!card)return;const f=fld(card.dataset.f);if(!f)return;
