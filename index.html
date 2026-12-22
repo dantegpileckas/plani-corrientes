@@ -51,6 +51,12 @@ tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:var(--pan)}
 td.t-longtext{min-width:210px;max-width:320px;color:var(--mute)}td.t-text:first-child{min-width:160px;max-width:220px}td.t-checkbox{text-align:center}td.t-multi{min-width:130px}td.t-url{min-width:118px}td.t-select{min-width:96px}
 tbody tr[data-id] td:first-child::before{content:'⠿';color:var(--mute);margin-right:7px;cursor:grab;font-weight:400}
 tbody tr.drag{outline:2px dashed var(--amb);outline-offset:-2px;background:var(--pan);box-shadow:0 10px 26px rgb(0 0 0/.3)}
+/* fila coloreada segun el estado: Hecho = verde, En curso = amarillo */
+tbody tr.s-done{--rc:var(--grn)}tbody tr.s-prog{--rc:var(--amb)}
+tbody tr[data-id]:is(.s-done,.s-prog),tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{background:color-mix(in srgb,var(--rc) 16%,var(--bg))}
+tbody tr[data-id]:is(.s-done,.s-prog):hover,tbody tr[data-id]:is(.s-done,.s-prog):hover td:first-child{background:color-mix(in srgb,var(--rc) 25%,var(--bg))}
+tbody tr[data-id]:is(.s-done,.s-prog) td{border-bottom-color:color-mix(in srgb,var(--rc) 30%,var(--line))}
+tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{box-shadow:inset 4px 0 0 var(--rc),1px 0 0 var(--line)}
 body.rowdrag,body.rowdrag *{cursor:grabbing!important;user-select:none!important}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap;background:color-mix(in srgb,var(--c) 18%,transparent);color:color-mix(in srgb,var(--c) 58%,var(--ink))}
 .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
@@ -75,7 +81,7 @@ h2{font-size:21px;margin:26px 0 8px}h2:first-child{margin-top:0}
 .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h2{margin:0}
 .df{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:12px 0 20px;border-top:1px solid var(--line)}.df .danger{margin-left:auto}
 .gh ol{padding-left:20px;margin:6px 0 14px}.gh li{margin-bottom:6px}.gh code{background:var(--pan);padding:1px 6px;border-radius:5px;font-size:14px}.gh .ok{color:var(--grn);font-weight:700}
-@media(max-width:600px){.scroll{max-height:none;border:0}th,tbody td:first-child{position:static;box-shadow:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
+@media(max-width:600px){.scroll{max-height:none;border:0}th,tbody td:first-child{position:static;box-shadow:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}tbody tr[data-id]:is(.s-done,.s-prog){box-shadow:inset 4px 0 0 var(--rc);padding-inline:12px 8px}tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{box-shadow:none}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
 const SHELL=`<style>${VIEWCSS}</style><div class="app">
 <aside class="side"><div class="brand"><span class="dots"><i style="background:var(--red)"></i><i style="background:var(--amb)"></i><i style="background:var(--grn)"></i></span>Prosumia<small>Backoffice</small></div>
 <nav><a href="#temas" data-v="temas">Temas</a><a href="#campos" data-v="campos">Campos y tipos</a></nav><div class="who" id="who"></div></aside>
@@ -151,6 +157,7 @@ const optC=(f,l)=>{const o=(f.options||[]).find(o=>o.label===l);return COLORS[o&
 const pill=(f,v)=>v?`<span class="pill" style="--c:${optC(f,v)}">${esc(v)}</span>`:'<span class="mute">—</span>';
 const href=u=>{u=String(u||'').trim();return /^https?:\/\//i.test(u)?u:'https://'+u};
 const isDone=r=>r.v.estado==='Hecho';
+const rowCls=r=>isDone(r)?'s-done':r.v.estado==='En curso'?'s-prog':'';
 const dash='<span class="mute">—</span>';
 function cell(f,r,first){const v=r.v[f.id];
  switch(f.type){
@@ -175,7 +182,7 @@ function rowsView(){let rs=S.rows.slice();const q=norm(view.q);
  return sortRows(rs)}
 function renderTable(){const cols=S.fields.filter(f=>f.visible!==false);const rs=rowsView();
  const th=cols.map(f=>`<th><button class="sort" data-s="${esc(f.id)}">${esc(f.name)}${view.sort&&view.sort.id===f.id?(view.sort.dir>0?' ↑':' ↓'):''}</button></th>`).join('');
- const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}</td>`).join('')}</tr>`).join('');
+ const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" class="${rowCls(r)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}</td>`).join('')}</tr>`).join('');
  $('#tbl').innerHTML=`<thead><tr>${th}</tr></thead><tbody>${tb||`<tr><td colspan="${cols.length||1}" class="empty">No hay temas con estos filtros.</td></tr>`}</tbody>`;
  $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para editarla · arrastrá desde ⠿ para cambiar el orden`}
 function renderKpis(){const R=S.rows,open=R.filter(r=>!isDone(r));
