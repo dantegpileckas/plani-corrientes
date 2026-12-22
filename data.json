@@ -1,5 +1,5 @@
 {
- "saved": 1797944464652,
+ "saved": 1797944474319,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -364,7 +364,7 @@
     "tema": "Equipo de atención ciudadana",
     "desc": "Los ciudadanos con dudas o problemas con LITO o el portal no tienen quién les responda.",
     "prio": "Media",
-    "estado": "Pendiente",
+    "estado": "En curso",
     "resp": [
      "Modernización",
      "Cliente",
