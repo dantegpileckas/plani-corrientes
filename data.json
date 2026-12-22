@@ -1,5 +1,5 @@
 {
- "saved": 1797944838287,
+ "saved": 1797944948155,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -243,7 +243,7 @@
     "desc": "Que Lito pueda consumir",
     "eje": "LITO",
     "prio": "Media",
-    "estado": "Pendiente",
+    "estado": "En curso",
     "resp": [
      "Modernización",
      "Cuentas",
@@ -251,7 +251,7 @@
     ],
     "fecha": "Enero",
     "agenda": true,
-    "paso": "Validar algunas cosas con SF y Chervo",
+    "paso": "1.- Se realiza la viabilidad y los requerimientos desde modernización\n2.- Se carga ticket en el tablero\n3.- Se gestiona con Kim el pedido para Eric y se avisa por el canal",
     "fmxnjwsvid2cd": [
      "https://docs.google.com/document/d/1YUlnMdQl5iOJBNoyIMkPXXEaabT5UeJEVQME30ZX_lQ/edit?tab=t.mwglz9g4gtyo#bookmark=id.v4saw6k1uxvj"
     ],
