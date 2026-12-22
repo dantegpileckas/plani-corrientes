@@ -1,5 +1,5 @@
 {
- "saved": 1797944458927,
+ "saved": 1797944464652,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -383,7 +383,7 @@
    "v": {
     "tema": "Tutorial para el ciudadano",
     "desc": "Documentación para el uso de Lito, Web, Datos, etc.\n\n1.- Para ciudadanos\n2.- Para formadores",
-    "prio": "Baja",
+    "prio": "Media",
     "estado": "Pendiente",
     "resp": [
      "Modernización",
