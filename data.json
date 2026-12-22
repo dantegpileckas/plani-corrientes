@@ -1,5 +1,5 @@
 {
- "saved": 1797954964763,
+ "saved": 1797954967656,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -193,28 +193,6 @@
    }
   },
   {
-   "id": "mxs44vvu1lwy",
-   "v": {
-    "tema": "Links en páginas directas",
-    "desc": "Se solicita la eliminación del \"direct\"  y que solamente este el slug",
-    "eje": "Portal web",
-    "prio": "Media",
-    "estado": "Pendiente",
-    "resp": [
-     "Modernización",
-     "Cuentas",
-     "Bakanium"
-    ],
-    "fecha": "Diciembre",
-    "agenda": true,
-    "paso": "1.- Cargar ticket a bakanium\n2.- Probar\n3.- Avisar a Cuentas\n4.- Pasaje a PRD",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": [
-     "https://prosumia.atlassian.net/browse/COR-98"
-    ]
-   }
-  },
-  {
    "id": "r2",
    "v": {
     "tema": "Trámite RPI",
@@ -300,6 +278,28 @@
     ],
     "fmxp2ddtcbxse": [],
     "eje": "Portal web"
+   }
+  },
+  {
+   "id": "mxs44vvu1lwy",
+   "v": {
+    "tema": "Links en páginas directas",
+    "desc": "Se solicita la eliminación del \"direct\"  y que solamente este el slug",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Cuentas",
+     "Bakanium"
+    ],
+    "fecha": "Diciembre",
+    "agenda": true,
+    "paso": "1.- Cargar ticket a bakanium\n2.- Probar\n3.- Avisar a Cuentas\n4.- Pasaje a PRD",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-98"
+    ]
    }
   },
   {
