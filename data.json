@@ -1,5 +1,5 @@
 {
- "saved": 1797944979747,
+ "saved": 1797945009835,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -404,7 +404,7 @@
    "v": {
     "tema": "Mi credencial digital de salud",
     "desc": "Trámite de etapa 2 (Ministerio de Salud Pública) todavía sin LITO ni link al portal. Falta documentación actualizada de la consulta y un usuario de prueba con credencial asociada.",
-    "prio": "",
+    "prio": "Media",
     "estado": "Pendiente",
     "resp": [
      "Modernización",
