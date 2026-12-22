@@ -1,5 +1,5 @@
 {
- "saved": 1797944474319,
+ "saved": 1797944838287,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -209,7 +209,9 @@
     "agenda": true,
     "paso": "1.- Cargar ticket a bakanium\n2.- Probar\n3.- Avisar a Cuentas\n4.- Pasaje a PRD",
     "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-98"
+    ]
    }
   },
   {
