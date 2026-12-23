@@ -1,5 +1,5 @@
 {
- "saved": 1798035185483,
+ "saved": 1798043999977,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -171,28 +171,6 @@
  ],
  "rows": [
   {
-   "id": "r1",
-   "v": {
-    "tema": "Trámites en etapa 2",
-    "desc": "Integrar los siguientes trámites a la web y a lito\n1.- Preinscripción a los Centros de Desarrollo Infantil (CDI) - En la API del IMI\n2.- Solicitud de Carnet Único Provincial de Emprendedores - En la API del IMI\n3.- Asesoramiento para Conformación de Cooperativas -En la API del IMI\n4.- Certificado de cooperativa en vigencia - En la API del IMI\n5.- Convocatoria de asamblea ordinaria - EN la API del IMI\n6.- Documentación Post Asamblea - COOPERATIVAS - En la API del IMI",
-    "prio": "Alta",
-    "estado": "En curso",
-    "resp": [
-     "Modernización",
-     "Cliente",
-     "Salesforce"
-    ],
-    "fecha": "Enero",
-    "agenda": true,
-    "paso": "1.- Probar las APIS\n2- Analizar los procesos incorporados en el portal\n3.- Solicitar a cliente que carge la interna para hacer la conexión\n4.- Cargar flujograma y documentación funcional al equipo de Salesforce",
-    "fmxnjwsvid2cd": [
-     "https://dantegpileckas.github.io/Tablero-tr-mites/"
-    ],
-    "fmxp2ddtcbxse": [],
-    "eje": "Trámites"
-   }
-  },
-  {
    "id": "r2",
    "v": {
     "tema": "Trámite RPI",
@@ -209,6 +187,46 @@
     "fmxnjwsvid2cd": [
      "https://drive.google.com/file/d/1dDO8BIat2ye1GG6lpyrXsEUZecDgnIpu/view?usp=sharing",
      "https://stg.webcorrientes.com/tramites-y-servicios/registro-de-propiedad-inmueble"
+    ],
+    "fmxp2ddtcbxse": [],
+    "eje": "Trámites"
+   }
+  },
+  {
+   "id": "mxp56qe9y1ar",
+   "v": {
+    "tema": "Vista previa al compartir links (Open Graph / metadatos)",
+    "desc": "Al compartir links de la web de Corrientes por WhatsApp la vista previa sale genérica (sin título, descripción ni imagen de la página); en Chubut pasa lo mismo y generó muchos reclamos. Tema importante para Prosumia.\nNecesidad: cada página (noticia, trámite, categoría, etc.) de Corrientes, Chubut y toda web nueva sobre la misma base genera sola sus metadatos: título, bajada e imagen propia (o imagen institucional por defecto). Home y listados usan los metadatos institucionales.\nCriterios: se ve bien en WhatsApp, Facebook, X, LinkedIn, Telegram y Slack; pasa Facebook Sharing Debugger; cubre todos los tipos de página; las páginas nuevas lo generan sin carga manual.",
+    "eje": "Portal web",
+    "prio": "Alta",
+    "estado": "Hecho",
+    "resp": [
+     "Bakanium"
+    ],
+    "fecha": "Diciembre",
+    "agenda": true,
+    "paso": "Confirmar prioridad con Bakanium (según Matías ya se les había pedido).",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "r1",
+   "v": {
+    "tema": "Trámites en etapa 2",
+    "desc": "Integrar los siguientes trámites a la web y a lito\n1.- Preinscripción a los Centros de Desarrollo Infantil (CDI) - En la API del IMI\n2.- Solicitud de Carnet Único Provincial de Emprendedores - En la API del IMI\n3.- Asesoramiento para Conformación de Cooperativas -En la API del IMI\n4.- Certificado de cooperativa en vigencia - En la API del IMI\n5.- Convocatoria de asamblea ordinaria - EN la API del IMI\n6.- Documentación Post Asamblea - COOPERATIVAS - En la API del IMI",
+    "prio": "Alta",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Salesforce"
+    ],
+    "fecha": "Enero",
+    "agenda": true,
+    "paso": "1.- Probar las APIS\n2- Analizar los procesos incorporados en el portal\n3.- Solicitar a cliente que carge la interna para hacer la conexión\n4.- Cargar flujograma y documentación funcional al equipo de Salesforce",
+    "fmxnjwsvid2cd": [
+     "https://dantegpileckas.github.io/Tablero-tr-mites/"
     ],
     "fmxp2ddtcbxse": [],
     "eje": "Trámites"
@@ -236,24 +254,6 @@
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/SFT-164"
     ]
-   }
-  },
-  {
-   "id": "mxp56qe9y1ar",
-   "v": {
-    "tema": "Vista previa al compartir links (Open Graph / metadatos)",
-    "desc": "Al compartir links de la web de Corrientes por WhatsApp la vista previa sale genérica (sin título, descripción ni imagen de la página); en Chubut pasa lo mismo y generó muchos reclamos. Tema importante para Prosumia.\nNecesidad: cada página (noticia, trámite, categoría, etc.) de Corrientes, Chubut y toda web nueva sobre la misma base genera sola sus metadatos: título, bajada e imagen propia (o imagen institucional por defecto). Home y listados usan los metadatos institucionales.\nCriterios: se ve bien en WhatsApp, Facebook, X, LinkedIn, Telegram y Slack; pasa Facebook Sharing Debugger; cubre todos los tipos de página; las páginas nuevas lo generan sin carga manual.",
-    "eje": "Portal web",
-    "prio": "Alta",
-    "estado": "Hecho",
-    "resp": [
-     "Bakanium"
-    ],
-    "fecha": "Diciembre",
-    "agenda": true,
-    "paso": "Confirmar prioridad con Bakanium (según Matías ya se les había pedido).",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
    }
   },
   {
