@@ -1,5 +1,5 @@
 {
- "saved": 1798045991410,
+ "saved": 1798045996301,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -299,6 +299,22 @@
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/COR-107"
     ]
+   }
+  },
+  {
+   "id": "my0e5q7myd4p",
+   "v": {
+    "tema": "Fiesta Chamamé",
+    "desc": "",
+    "eje": "",
+    "prio": "",
+    "estado": "Pendiente",
+    "resp": [],
+    "fecha": "Enero",
+    "agenda": true,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
    }
   },
   {
@@ -749,22 +765,6 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
-   }
-  },
-  {
-   "id": "my0e5q7myd4p",
-   "v": {
-    "tema": "Fiesta Chamamé",
-    "desc": "",
-    "eje": "",
-    "prio": "",
-    "estado": "Pendiente",
-    "resp": [],
-    "fecha": "Enero",
-    "agenda": true,
-    "paso": "",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
    }
   }
  ]
