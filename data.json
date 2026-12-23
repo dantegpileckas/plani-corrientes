@@ -1,5 +1,5 @@
 {
- "saved": 1798032045198,
+ "saved": 1798035180832,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -728,6 +728,27 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
+   }
+  },
+  {
+   "id": "my07q0psr1u7",
+   "v": {
+    "tema": "Cambiar voz portal de Noticia",
+    "desc": "Cambiar credencial y voz en el portal de Noticia",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Bakanium"
+    ],
+    "fecha": "",
+    "agenda": true,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-107"
+    ]
    }
   }
  ]
