@@ -1,5 +1,5 @@
 {
- "saved": 1798471759295,
+ "saved": 1798479219994,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -261,9 +261,9 @@
    "id": "mxoydlx2uw6c",
    "v": {
     "tema": "Verano Seguro",
-    "desc": "Página directa implementada en el portal",
+    "desc": "Página directa implementada en el portal\n(Queda bloqueado por Situación de Corrientes)",
     "prio": "Alta",
-    "estado": "En curso",
+    "estado": "Bloqueado",
     "resp": [
      "Modernización",
      "Diseño",
