@@ -1,5 +1,5 @@
 {
- "saved": 1798465354883,
+ "saved": 1798465359045,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -207,6 +207,29 @@
     "agenda": true,
     "paso": "Confirmar prioridad con Bakanium (según Matías ya se les había pedido).",
     "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
+   "id": "my7bu54zgt4o",
+   "v": {
+    "tema": "Mejora funcional y visual en Trámites online",
+    "desc": "Bosco solicita mejorar la interfaz de trámites online, agregando buscador y etiquetas",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Cliente",
+     "Bakanium"
+    ],
+    "fecha": "Enero",
+    "agenda": true,
+    "paso": "",
+    "fmxnjwsvid2cd": [
+     "https://drive.google.com/file/d/16Ea879Qwt2naJ8VUNTeG1fTL8VQaMZOc/view?usp=sharing",
+     "https://claude.ai/artifact/HP7MwHcTuFgrXGkWQsgnAZ?sk=BThwctRrmhbVWoQgYaMK8A#page-dcb81aee8d83"
+    ],
     "fmxp2ddtcbxse": []
    }
   },
@@ -767,29 +790,6 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
-   }
-  },
-  {
-   "id": "my7bu54zgt4o",
-   "v": {
-    "tema": "Mejora funcional y visual en Trámites online",
-    "desc": "Bosco solicita mejorar la interfaz de trámites online, agregando buscador y etiquetas",
-    "eje": "Portal web",
-    "prio": "Media",
-    "estado": "En curso",
-    "resp": [
-     "Modernización",
-     "Cliente",
-     "Bakanium"
-    ],
-    "fecha": "Enero",
-    "agenda": true,
-    "paso": "",
-    "fmxnjwsvid2cd": [
-     "https://drive.google.com/file/d/16Ea879Qwt2naJ8VUNTeG1fTL8VQaMZOc/view?usp=sharing",
-     "https://claude.ai/artifact/HP7MwHcTuFgrXGkWQsgnAZ?sk=BThwctRrmhbVWoQgYaMK8A#page-dcb81aee8d83"
-    ],
-    "fmxp2ddtcbxse": []
    }
   }
  ]
