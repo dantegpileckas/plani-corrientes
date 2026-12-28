@@ -52,12 +52,12 @@ tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:var(--pan)}
 td.t-longtext{min-width:210px;max-width:320px;color:var(--mute)}td.t-text:first-child{min-width:160px;max-width:220px}td.t-checkbox{text-align:center}td.t-multi{min-width:130px}td.t-url{min-width:118px}td.t-select{min-width:96px}
 tbody tr[data-id] td:first-child::before{content:'⠿';color:var(--mute);margin-right:7px;cursor:grab;font-weight:400}
 tbody tr.drag{outline:2px dashed var(--amb);outline-offset:-2px;background:var(--pan);box-shadow:0 10px 26px rgb(0 0 0/.3)}
-/* fila coloreada segun el estado: Hecho = verde, En curso = amarillo */
-tbody tr.s-done{--rc:var(--grn)}tbody tr.s-prog{--rc:var(--amb)}
-tbody tr[data-id]:is(.s-done,.s-prog),tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{background:color-mix(in srgb,var(--rc) 16%,var(--bg))}
-tbody tr[data-id]:is(.s-done,.s-prog):hover,tbody tr[data-id]:is(.s-done,.s-prog):hover td:first-child{background:color-mix(in srgb,var(--rc) 25%,var(--bg))}
-tbody tr[data-id]:is(.s-done,.s-prog) td{border-bottom-color:color-mix(in srgb,var(--rc) 30%,var(--line))}
-tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{box-shadow:inset 4px 0 0 var(--rc),1px 0 0 var(--line)}
+/* fila coloreada segun el estado: Hecho = verde, En curso = amarillo, Bloqueado = rojo */
+tbody tr.s-done{--rc:var(--grn)}tbody tr.s-prog{--rc:var(--amb)}tbody tr.s-block{--rc:var(--red)}
+tbody tr[data-id]:is(.s-done,.s-prog,.s-block),tbody tr[data-id]:is(.s-done,.s-prog,.s-block) td:first-child{background:color-mix(in srgb,var(--rc) 16%,var(--bg))}
+tbody tr[data-id]:is(.s-done,.s-prog,.s-block):hover,tbody tr[data-id]:is(.s-done,.s-prog,.s-block):hover td:first-child{background:color-mix(in srgb,var(--rc) 25%,var(--bg))}
+tbody tr[data-id]:is(.s-done,.s-prog,.s-block) td{border-bottom-color:color-mix(in srgb,var(--rc) 30%,var(--line))}
+tbody tr[data-id]:is(.s-done,.s-prog,.s-block) td:first-child{box-shadow:inset 4px 0 0 var(--rc),1px 0 0 var(--line)}
 @media(min-width:881px){
 #tbl{font-size:clamp(11.5px,1.05cqi,13.5px)}
 #tbl td{padding:9px clamp(4px,.6cqi,10px);overflow-wrap:break-word}#tbl td.t-longtext{overflow-wrap:anywhere}#tbl .sort{padding:9px clamp(4px,.6cqi,10px)}
@@ -102,7 +102,7 @@ html.modal{overflow:hidden;scrollbar-gutter:stable}
 .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h2{margin:0}
 .df{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--bg);padding:12px 0 20px;border-top:1px solid var(--line)}.df .danger{margin-left:auto}@media(max-width:600px){.eg{grid-template-columns:1fr}.drawer{padding:0 16px;width:calc(100% - 16px);max-height:calc(100dvh - 16px)}}
 .gh ol{padding-left:20px;margin:6px 0 14px}.gh li{margin-bottom:6px}.gh code{background:var(--pan);padding:1px 6px;border-radius:5px;font-size:14px}.gh .ok{color:var(--grn);font-weight:700}
-@media(max-width:880px){.scroll{border:0}th,tbody td:first-child{position:static;box-shadow:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}tbody tr[data-id]:is(.s-done,.s-prog){box-shadow:inset 4px 0 0 var(--rc);padding-inline:12px 8px}tbody tr[data-id]:is(.s-done,.s-prog) td:first-child{box-shadow:none}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
+@media(max-width:880px){.scroll{border:0}th,tbody td:first-child{position:static;box-shadow:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}td.t-longtext{min-width:0}tbody tr[data-id]:is(.s-done,.s-prog,.s-block){box-shadow:inset 4px 0 0 var(--rc);padding-inline:12px 8px}tbody tr[data-id]:is(.s-done,.s-prog,.s-block) td:first-child{box-shadow:none}.tools .pri{margin-left:0}.opts{margin-left:0}}`;
 const SHELL=`<style>${VIEWCSS}</style><div class="app">
 <aside class="side"><div class="brand"><span class="dots"><i style="background:var(--red)"></i><i style="background:var(--amb)"></i><i style="background:var(--grn)"></i></span>Prosumia<small>Backoffice</small></div>
 <nav><a href="#temas" data-v="temas">Temas</a><a href="#campos" data-v="campos">Campos y tipos</a></nav><div class="who" id="who"></div></aside>
@@ -178,7 +178,7 @@ const optC=(f,l)=>{const o=(f.options||[]).find(o=>o.label===l);return COLORS[o&
 const pill=(f,v)=>v?`<span class="pill" style="--c:${optC(f,v)}">${esc(v)}</span>`:'<span class="mute">—</span>';
 const href=u=>{u=String(u||'').trim();return /^https?:\/\//i.test(u)?u:'https://'+u};
 const isDone=r=>r.v.estado==='Hecho';
-const rowCls=r=>isDone(r)?'s-done':r.v.estado==='En curso'?'s-prog':'';
+const rowCls=r=>isDone(r)?'s-done':r.v.estado==='En curso'?'s-prog':r.v.estado==='Bloqueado'?'s-block':'';
 const dash='<span class="mute">—</span>';
 function cell(f,r,first){const v=r.v[f.id];
  switch(f.type){
