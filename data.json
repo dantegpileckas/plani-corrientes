@@ -1,5 +1,5 @@
 {
- "saved": 1798479453796,
+ "saved": 1798479872867,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -425,7 +425,7 @@
      "Bakanium"
     ],
     "fecha": "Marzo",
-    "agenda": true,
+    "agenda": false,
     "paso": "Propuesta validada",
     "fmxnjwsvid2cd": [
      "https://claude.ai/artifact/EPzfueUmPgrC6rpr998b8m?sk=0G8rozYZuNP7ogtd7S120w"
