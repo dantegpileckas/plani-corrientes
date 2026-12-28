@@ -1,5 +1,5 @@
 {
- "saved": 1798465195294,
+ "saved": 1798465208786,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -316,7 +316,9 @@
     "fecha": "Enero",
     "agenda": true,
     "paso": "1.- Modernización arma un documento con la propuesta\n2.- Se valida internamente\n3.- Mediante Kim se canaliza el pedido para la implementación desde Salesforce",
-    "fmxnjwsvid2cd": [],
+    "fmxnjwsvid2cd": [
+     "https://claude.ai/artifact/11y9JWqDNMvWVVYB2We8eW?sk=OSER1hiEsK_4VpaVdW92sA#identidad"
+    ],
     "fmxp2ddtcbxse": []
    }
   },
