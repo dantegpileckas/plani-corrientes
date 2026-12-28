@@ -1,5 +1,5 @@
 {
- "saved": 1798479417644,
+ "saved": 1798479453796,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -352,14 +352,21 @@
    "v": {
     "tema": "Fiesta Chamamé",
     "desc": "",
-    "eje": "",
-    "prio": "",
-    "estado": "Pendiente",
-    "resp": [],
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Diseño",
+     "Cuentas"
+    ],
     "fecha": "Enero",
     "agenda": true,
     "paso": "",
-    "fmxnjwsvid2cd": [],
+    "fmxnjwsvid2cd": [
+     "https://stg.webcorrientes.com/direct/testchamame",
+     "https://chamame-production.up.railway.app/panel"
+    ],
     "fmxp2ddtcbxse": []
    }
   },
