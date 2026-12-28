@@ -1,5 +1,5 @@
 {
- "saved": 1798479219994,
+ "saved": 1798479404391,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -236,6 +236,27 @@
    }
   },
   {
+   "id": "my07q0psr1u7",
+   "v": {
+    "tema": "Cambiar voz portal de Noticia",
+    "desc": "Cambiar credencial y voz en el portal de Noticia",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "En curso",
+    "resp": [
+     "Modernización",
+     "Bakanium"
+    ],
+    "fecha": "",
+    "agenda": true,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-107"
+    ]
+   }
+  },
+  {
    "id": "r1",
    "v": {
     "tema": "Trámites en etapa 2",
@@ -302,27 +323,6 @@
     ],
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/SFT-164"
-    ]
-   }
-  },
-  {
-   "id": "my07q0psr1u7",
-   "v": {
-    "tema": "Cambiar voz portal de Noticia",
-    "desc": "Cambiar credencial y voz en el portal de Noticia",
-    "eje": "Portal web",
-    "prio": "Media",
-    "estado": "En curso",
-    "resp": [
-     "Modernización",
-     "Bakanium"
-    ],
-    "fecha": "",
-    "agenda": true,
-    "paso": "",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": [
-     "https://prosumia.atlassian.net/browse/COR-107"
     ]
    }
   },
