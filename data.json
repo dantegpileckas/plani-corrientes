@@ -1,5 +1,5 @@
 {
- "saved": 1798465186194,
+ "saved": 1798465195294,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -302,6 +302,25 @@
    }
   },
   {
+   "id": "mxp55zdfmu7i",
+   "v": {
+    "tema": "Mensajes de Lito",
+    "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
+    "eje": "LITO",
+    "prio": "Media",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Salesforce"
+    ],
+    "fecha": "Enero",
+    "agenda": true,
+    "paso": "1.- Modernización arma un documento con la propuesta\n2.- Se valida internamente\n3.- Mediante Kim se canaliza el pedido para la implementación desde Salesforce",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
+   }
+  },
+  {
    "id": "my0e5q7myd4p",
    "v": {
     "tema": "Fiesta Chamamé",
@@ -337,25 +356,6 @@
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/COR-98"
     ]
-   }
-  },
-  {
-   "id": "mxp55zdfmu7i",
-   "v": {
-    "tema": "Mensajes de Lito",
-    "desc": "Mensaje de espera y mensajes de niveles de seguridad. Lito tiene que ser claro tanto cuando está procesando algo como cuando tiene que explicar un mensaje (por ejemplo, nivel de identidad no correspondiente).",
-    "eje": "LITO",
-    "prio": "Media",
-    "estado": "Pendiente",
-    "resp": [
-     "Modernización",
-     "Salesforce"
-    ],
-    "fecha": "Enero",
-    "agenda": true,
-    "paso": "1.- Modernización arma un documento con la propuesta\n2.- Se valida internamente\n3.- Mediante Kim se canaliza el pedido para la implementación desde Salesforce",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": []
    }
   },
   {
