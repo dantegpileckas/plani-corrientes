@@ -1,5 +1,5 @@
 {
- "saved": 1798479872867,
+ "saved": 1798550423432,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -367,7 +367,8 @@
      "https://stg.webcorrientes.com/direct/testchamame",
      "https://chamame-production.up.railway.app/panel"
     ],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [],
+    "_tag": "Pendiente validación"
    }
   },
   {
