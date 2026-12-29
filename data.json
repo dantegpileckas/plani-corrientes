@@ -1,5 +1,5 @@
 {
- "saved": 1798565680591,
+ "saved": 1798565693199,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -380,7 +380,7 @@
    "id": "r4",
    "v": {
     "tema": "Guía de Mi Corrientes",
-    "desc": "",
+    "desc": "Guía del funcionamiento + video sobre Mi corrientes",
     "prio": "Media",
     "estado": "En curso",
     "resp": [
