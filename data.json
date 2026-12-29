@@ -1,5 +1,5 @@
 {
- "saved": 1798565657926,
+ "saved": 1798565680591,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -379,17 +379,17 @@
   {
    "id": "r4",
    "v": {
-    "tema": "Tutorial para el ciudadano",
-    "desc": "Documentación para el uso de Lito, Web, Datos, etc.\n\n1.- Para ciudadanos\n2.- Para formadores",
+    "tema": "Guía de Mi Corrientes",
+    "desc": "",
     "prio": "Media",
-    "estado": "Pendiente",
+    "estado": "En curso",
     "resp": [
      "Modernización",
      "Cliente"
     ],
-    "fecha": "Diciembre + Enero",
+    "fecha": "Diciembre",
     "agenda": true,
-    "paso": "Definir formatos",
+    "paso": "",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Mi Corrientes",
