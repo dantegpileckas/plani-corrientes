@@ -1,5 +1,5 @@
 {
- "saved": 1798550568442,
+ "saved": 1798550604604,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -249,7 +249,7 @@
     ],
     "fecha": "Diciembre",
     "agenda": true,
-    "paso": "",
+    "paso": "1.- Se le carga ticket a Bakanium\n2-. Bakanium lo devuelve y Modernización ejecuta las pruebas",
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/COR-107"
