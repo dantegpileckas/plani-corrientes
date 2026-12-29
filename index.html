@@ -52,6 +52,11 @@ tbody tr[data-id]{cursor:pointer}tbody tr[data-id]:hover{background:var(--pan)}
 td.t-longtext{min-width:210px;max-width:320px;color:var(--mute)}td.t-text:first-child{min-width:160px;max-width:220px}td.t-checkbox{text-align:center}td.t-multi{min-width:130px}td.t-url{min-width:118px}td.t-select{min-width:96px}
 tbody tr[data-id] td:first-child::before{content:'⠿';color:var(--mute);margin-right:7px;cursor:grab;font-weight:400}
 tbody tr.drag{outline:2px dashed var(--amb);outline-offset:-2px;background:var(--pan);box-shadow:0 10px 26px rgb(0 0 0/.3)}
+/* etiqueta breve de status debajo del tema */
+.tag{display:block;width:fit-content;max-width:100%;min-height:0;margin-top:6px;padding:1px 7px;border:1px solid color-mix(in srgb,var(--ink) 32%,transparent);border-radius:6px;background:none;color:var(--ink);font-size:11px;font-weight:500;line-height:1.45;text-align:left;white-space:normal;overflow-wrap:anywhere;cursor:pointer}
+.tag:hover{border-color:var(--ink)}.tag.new{border-style:dashed;color:var(--mute);opacity:0}
+tr[data-id]:hover .tag.new,tr[data-id]:focus-within .tag.new,tr[data-id]:focus .tag.new{opacity:1}@media(hover:none){.tag.new{opacity:.75}}
+.tagi{display:block;width:100%;min-height:0;margin-top:6px;padding:2px 6px;font-size:12px;border-radius:6px}.dh .tag{cursor:default;font-size:13px;padding:2px 9px}
 /* fila coloreada segun el estado: Hecho = verde, En curso = amarillo, Bloqueado = rojo */
 tbody tr.s-done{--rc:var(--grn)}tbody tr.s-prog{--rc:var(--amb)}tbody tr.s-block{--rc:var(--red)}
 tbody tr[data-id]:is(.s-done,.s-prog,.s-block),tbody tr[data-id]:is(.s-done,.s-prog,.s-block) td:first-child{background:color-mix(in srgb,var(--rc) 16%,var(--bg))}
@@ -189,21 +194,33 @@ function cell(f,r,first){const v=r.v[f.id];
  case 'date':{const d=parseD(v);if(!d)return dash;const n=days(d);let c='',x='';if(!isDone(r)){if(n<0){c='late';x=' · vencido'}else if(n===0){c='soon';x=' · hoy'}else if(n<=7){c='soon';x=` · en ${n} d`}}return `<span class="date ${c}">${fmtD(v)}${x}</span>`}
  case 'number':return v===''||v==null?dash:esc(v);
  default:return v===''||v==null?(f.type==='longtext'?'':dash):first?`<b>${esc(v)}</b>`:f.type==='longtext'?`<div class="clamp" title="${esc(v)}">${esc(v)}</div>`:esc(v)}}
+const TAGMAX=30,tagT=v=>String(v??'').replace(/\s+/g,' ').trim().slice(0,TAGMAX);
+const tagH=r=>r.v._tag?`<button type="button" class="tag" data-tag="${esc(r.id)}" title="Editar etiqueta" ${readOnly?'disabled':''}>${esc(r.v._tag)}</button>`:readOnly?'':`<button type="button" class="tag new" data-tag="${esc(r.id)}">+ etiqueta</button>`;
+let tagEd=false;
+/* edita la etiqueta en la misma fila: Enter o clic afuera guarda, Escape cancela, vacía la quita */
+function editTag(b){const id=b.dataset.tag,r=S.rows.find(x=>x.id===id);if(!r||readOnly||tagEd)return;
+ const i=document.createElement('input');i.className='tagi';i.maxLength=TAGMAX;i.value=r.v._tag||'';i.placeholder='Ej.: Espera a cliente';i.setAttribute('aria-label','Etiqueta de status');
+ tagEd=true;b.replaceWith(i);i.focus();i.select();
+ const end=(save,back)=>{if(!tagEd)return;tagEd=false;const cur=S.rows.find(x=>x.id===id),t=tagT(i.value);
+  if(save&&cur&&t!==(cur.v._tag||''))commit(()=>{cur.v._tag=t},t?'Etiqueta guardada':'Etiqueta quitada');else renderTable();
+  if(back){const n=document.querySelector('#tbl [data-tag="'+CSS.escape(id)+'"]');if(n)n.focus({preventScroll:true})}};
+ i.onkeydown=e=>{if(e.isComposing)return;if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();e.stopPropagation();end(e.key==='Enter',true)}};
+ i.onblur=()=>end(true,false)}
 function sortRows(rs){const f=view.sort&&fld(view.sort.id);if(!f)return rs;
  const k=r=>{let v=r.v[f.id];if(f.type==='multi'){v=arr(v);const i=v.length?(f.options||[]).findIndex(o=>o.label===v[0]):-1;return i<0?999:i}
   if(f.type==='select'){const i=(f.options||[]).findIndex(o=>o.label===v);return i<0?999:i}if(f.type==='checkbox')return v?0:1;if(f.type==='number')return v===''||v==null?Infinity:+v;return v==null||v===''?'￿':String(v).toLowerCase()};
  return rs.slice().sort((a,b)=>{const x=k(a),y=k(b);return (x<y?-1:x>y?1:0)*view.sort.dir})}
 function rowsView(){let rs=S.rows.slice();const q=norm(view.q);
- if(q)rs=rs.filter(r=>S.fields.some(f=>norm(arr(r.v[f.id]).join(' ')).includes(q)));
+ if(q)rs=rs.filter(r=>norm(r.v._tag).includes(q)||S.fields.some(f=>norm(arr(r.v[f.id]).join(' ')).includes(q)));
  if(view.fe)rs=rs.filter(r=>r.v.estado===view.fe);
  if(view.fp)rs=rs.filter(r=>r.v.prio===view.fp);
  if(view.fx)rs=rs.filter(r=>r.v.eje===view.fx);
  if(view.fr)rs=rs.filter(r=>arr(r.v.resp).includes(view.fr));
  if(view.fa)rs=rs.filter(r=>r.v.agenda===true);
  return sortRows(rs)}
-function renderTable(){const cols=S.fields.filter(f=>f.visible!==false);const rs=rowsView();
+function renderTable(){if(tagEd)return;const cols=S.fields.filter(f=>f.visible!==false);const rs=rowsView();
  const th=cols.map(f=>`<th><button class="sort" data-s="${esc(f.id)}">${esc(f.name)}${view.sort&&view.sort.id===f.id?(view.sort.dir>0?' ↑':' ↓'):''}</button></th>`).join('');
- const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" class="${rowCls(r)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}</td>`).join('')}</tr>`).join('');
+ const tb=rs.map(r=>`<tr data-id="${esc(r.id)}" class="${rowCls(r)}" tabindex="0">${cols.map((f,i)=>`<td data-l="${esc(f.name)}" class="t-${f.type}">${cell(f,r,i===0)}${i===0?tagH(r):''}</td>`).join('')}</tr>`).join('');
  $('#tbl').innerHTML=`<thead><tr>${th}</tr></thead><tbody>${tb||`<tr><td colspan="${cols.length||1}" class="empty">No hay temas con estos filtros.</td></tr>`}</tbody>`;
  $('#count').textContent=`${rs.length} de ${S.rows.length} temas · tocá una fila para verla o editarla · arrastrá desde ⠿ para cambiar el orden`}
 function renderKpis(){const R=S.rows,open=R.filter(r=>!isDone(r));
@@ -288,7 +305,7 @@ async function push(){if(!tok)return;if(pushing){again=true;return}
  pushing=false;if(again){again=false;push()}}
 async function sync(first){
  if(pushing||pushTimer)return;
- if(!$('#drawer').hidden&&!first)return;
+ if((tagEd||!$('#drawer').hidden)&&!first)return;
  try{const {data,sha:s}=await pull();
   if(!data){sha=null;if(tok&&(S.saved||0)>0)push();else if(first)status(tok?'GitHub conectado · sin datos todavía':'Cambios solo en este navegador · conectá GitHub','var(--amb)');return}
   if(s===sha&&!dirty()){if(first||tok)status((tok?'Guardado en GitHub':'Viendo la versión publicada en GitHub'),'var(--grn)');return}
@@ -345,7 +362,7 @@ function openView(id){const r=S.rows.find(x=>x.id===id);if(!r)return;const d=$('
  const full=f=>f.type==='longtext'||f.type==='url';
  const val=f=>f.type==='checkbox'?`<span class="pill" style="--c:${v[f.id]?COLORS.verde:COLORS.gris}">${v[f.id]?'Sí':'No'}</span>`:cell(f,r,false)||dash;
  const facts=fs.filter(f=>!full(f)),long=fs.filter(f=>f.type==='longtext'),urls=fs.filter(f=>f.type==='url'&&links(v[f.id]).length);
- d.innerHTML=`<div class="dh"><h2>${esc(f0&&arr(v[f0.id]).join(', ')||'Sin título')}</h2><button type="button" class="ghost" data-close aria-label="Cerrar">✕</button></div>
+ d.innerHTML=`<div class="dh"><div><h2>${esc(f0&&arr(v[f0.id]).join(', ')||'Sin título')}</h2>${v._tag?`<span class="tag">${esc(v._tag)}</span>`:''}</div><button type="button" class="ghost" data-close aria-label="Cerrar">✕</button></div>
  ${facts.length?`<div class="vg">${facts.map(f=>`<div><p class="vk">${esc(f.name)}</p>${val(f)}</div>`).join('')}</div>`:''}
  ${long.map(f=>`<div class="vs"><p class="vk">${esc(f.name)}</p><div class="vt">${v[f.id]?esc(steps(v[f.id])):'<span class="mute">Sin completar</span>'}</div></div>`).join('')}
  ${urls.map(f=>`<div class="vs"><p class="vk">${esc(f.name)}</p>${val(f)}</div>`).join('')}
@@ -364,13 +381,13 @@ function openDrawer(id){const r=id?S.rows.find(x=>x.id===id):null;const v=r?r.v:
    return `<div class="lks" id="i-${esc(f.id)}" data-tpl="${esc(one(''))}">${(a.length?a:['']).map(one).join('')}</div><button type="button" class="ghost" data-addlink="${esc(f.id)}">+ Agregar otro link</button>`}
   default:return `<input ${n} value="${esc(x)}">`}};
  const d=$('#drawer');
- d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close aria-label="Cerrar">✕</button></div><div class="eg">${S.fields.map((f,i)=>`<div class="fl${!i||/^(longtext|multi|url)$/.test(f.type)?' full':''}"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]||''}</small></label>${inp(f)}</div>`).join('')}</div><div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" id="cancel">Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
+ d.innerHTML=`<form id="df"><div class="dh"><h2>${r?'Editar tema':'Nuevo tema'}</h2><button type="button" class="ghost" data-close aria-label="Cerrar">✕</button></div><div class="eg">${S.fields.map((f,i)=>`<div class="fl${!i||/^(longtext|multi|url)$/.test(f.type)?' full':''}"><label for="i-${esc(f.id)}">${esc(f.name)}<small>${TYPES[f.type]||''}</small></label>${inp(f)}</div>${i?'':`<div class="fl full"><label for="i-_tag">Etiqueta<small>Breve, hasta ${TAGMAX} caracteres</small></label><input name="_tag" id="i-_tag" maxlength="${TAGMAX}" placeholder="Ej.: Espera a cliente" value="${esc(v._tag)}"></div>`}`).join('')}</div><div class="df"><button class="pri" type="submit" ${readOnly?'disabled':''}>Guardar</button><button type="button" class="ghost" id="cancel">Cancelar</button>${r&&!readOnly?'<button type="button" class="danger" id="del">Eliminar</button>':''}</div></form>`;
  showModal(r);const first=d.querySelector('input,textarea,select');if(first)first.focus({preventScroll:true});
  $('#df').oninput=()=>{formDirty=true};$('#cancel').onclick=()=>r?openView(r.id):closeDrawer();
  d.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeDrawer);
  $('#df').addEventListener('click',e=>{const add=e.target.closest('[data-addlink]');if(add){const box=$('#i-'+CSS.escape(add.dataset.addlink));box.insertAdjacentHTML('beforeend',box.dataset.tpl);box.lastElementChild.querySelector('input').focus();return}
   const rm=e.target.closest('[data-rmlink]');if(rm){formDirty=true;const box=rm.closest('.lks');if(box.children.length>1)rm.parentElement.remove();else rm.parentElement.querySelector('input').value=''}});
- $('#df').onsubmit=e=>{e.preventDefault();const fm=e.target,nv={};
+ $('#df').onsubmit=e=>{e.preventDefault();const fm=e.target,nv={_tag:tagT(fm.elements._tag.value)};
   S.fields.forEach(f=>{if(f.type==='url'){nv[f.id]=[...fm.querySelectorAll('input[type=url]')].filter(i=>i.name===f.id).map(i=>i.value.trim()).filter(Boolean);return}
    if(f.type==='multi'){nv[f.id]=[...fm.querySelectorAll('input[type=checkbox]')].filter(i=>i.name===f.id&&i.checked).map(i=>i.value);return}
    const el=fm.elements[f.id];if(!el)return;nv[f.id]=f.type==='checkbox'?el.checked:f.type==='number'?(el.value===''?'':+el.value):el.value.trim()});
@@ -390,7 +407,7 @@ function convert(f,t){const old=f.type;
   r.v[f.id]=v});
  if(t==='select'){f.options=(f.options&&f.options.length)?f.options:[];S.rows.forEach(r=>{const v=r.v[f.id];if(v&&!f.options.some(o=>o.label===v)&&f.options.length<40)f.options.push({label:v,color:'gris'})});if(!f.options.length)f.options=[{label:'Opción 1',color:'gris'}]}}
 function csv(){const q=s=>{s=s==null?'':String(s);return /[",;\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
- return [S.fields.map(f=>q(f.name)).join(','),...S.rows.map(r=>S.fields.map(f=>{const v=r.v[f.id];return q(f.type==='checkbox'?(v?'Sí':'No'):f.type==='date'?fmtD(v):f.type==='multi'?arr(v).join(' + '):f.type==='url'?links(v).join(' '):v)}).join(','))].join('\n')}
+ return [[...S.fields.map(f=>q(f.name)),'Etiqueta'].join(','),...S.rows.map(r=>S.fields.map(f=>{const v=r.v[f.id];return q(f.type==='checkbox'?(v?'Sí':'No'):f.type==='date'?fmtD(v):f.type==='multi'?arr(v).join(' + '):f.type==='url'?links(v).join(' '):v)}).concat(q(r.v._tag)).join(','))].join('\n')}
 
 /* ---------- PDF con identidad Prosumia: solo temas en agenda ---------- */
 const loadJS=src=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>ko(new Error('sin conexión para cargar el generador de PDF'));document.head.appendChild(s)});
@@ -488,7 +505,7 @@ $('#scrim').onclick=dismiss;
 document.addEventListener('keydown',e=>{if($('#drawer').hidden)return;if(e.key==='Escape')return dismiss();
  if(e.key==='Tab'){const a=[...$('#drawer').querySelectorAll('a[href],button,input,select,textarea')].filter(x=>!x.disabled&&x.offsetParent),z=a.length-1,c=document.activeElement;
   if(z>=0&&(!$('#drawer').contains(c)||c===a[e.shiftKey?0:z])){e.preventDefault();a[e.shiftKey?z:0].focus()}}});
-$('#tbl').addEventListener('click',e=>{if(e.target.closest('.tg')||e.target.closest('a'))return;const s=e.target.closest('[data-s]');
+$('#tbl').addEventListener('click',e=>{if(e.target.closest('.tg,a,.tagi'))return;const tg=e.target.closest('[data-tag]');if(tg){editTag(tg);return}const s=e.target.closest('[data-s]');
  if(s){const id=s.dataset.s;view.sort=view.sort&&view.sort.id===id?(view.sort.dir>0?{id,dir:-1}:null):{id,dir:1};renderTable();return}
  const tr=e.target.closest('tr[data-id]');if(tr)openView(tr.dataset.id)});
 $('#tbl').addEventListener('keydown',e=>{const tr=e.target.closest('tr[data-id]');if(tr&&e.key==='Enter'&&e.target===tr){e.preventDefault();openView(tr.dataset.id)}});
