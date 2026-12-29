@@ -1,5 +1,5 @@
 {
- "saved": 1798550604604,
+ "saved": 1798550644524,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -225,14 +225,15 @@
     ],
     "fecha": "Enero",
     "agenda": true,
-    "paso": "",
+    "paso": "1.- Modernización arma el prototipado\n2.- Modernización carga el ticket y se lo prioriza\n3.- Bakanium lo toma y lo devuelve implementado",
     "fmxnjwsvid2cd": [
      "https://drive.google.com/file/d/16Ea879Qwt2naJ8VUNTeG1fTL8VQaMZOc/view?usp=sharing",
      "https://claude.ai/artifact/HP7MwHcTuFgrXGkWQsgnAZ?sk=BThwctRrmhbVWoQgYaMK8A#page-dcb81aee8d83"
     ],
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/COR-111"
-    ]
+    ],
+    "_tag": ""
    }
   },
   {
