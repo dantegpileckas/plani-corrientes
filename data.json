@@ -1,5 +1,5 @@
 {
- "saved": 1798550644524,
+ "saved": 1798553679533,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -189,7 +189,8 @@
      "https://stg.webcorrientes.com/tramites-y-servicios/registro-de-propiedad-inmueble"
     ],
     "fmxp2ddtcbxse": [],
-    "eje": "Trámites"
+    "eje": "Trámites",
+    "_tag": "DONE"
    }
   },
   {
