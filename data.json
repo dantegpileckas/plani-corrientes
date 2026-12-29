@@ -1,5 +1,5 @@
 {
- "saved": 1798550423432,
+ "saved": 1798550429980,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -299,7 +299,8 @@
      "https://stg.webcorrientes.com/direct/verano-seguro"
     ],
     "fmxp2ddtcbxse": [],
-    "eje": "Portal web"
+    "eje": "Portal web",
+    "_tag": "Pendiente Cuentas"
    }
   },
   {
