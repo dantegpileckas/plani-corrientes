@@ -1,5 +1,5 @@
 {
- "saved": 1798663911080,
+ "saved": 1798663913030,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -212,6 +212,28 @@
    }
   },
   {
+   "id": "my07q0psr1u7",
+   "v": {
+    "tema": "Cambiar voz portal de Noticia",
+    "desc": "Cambiar credencial y voz en el portal de Noticia",
+    "eje": "Portal web",
+    "prio": "Media",
+    "estado": "Hecho",
+    "resp": [
+     "Modernización",
+     "Bakanium"
+    ],
+    "fecha": "Diciembre",
+    "agenda": true,
+    "paso": "1.- Se le carga ticket a Bakanium\n2-. Bakanium lo devuelve y Modernización ejecuta las pruebas",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/COR-107"
+    ],
+    "_tag": "Falta Pasaje PRD"
+   }
+  },
+  {
    "id": "my7bu54zgt4o",
    "v": {
     "tema": "Mejora funcional y visual en Trámites online",
@@ -235,28 +257,6 @@
      "https://prosumia.atlassian.net/browse/COR-111"
     ],
     "_tag": ""
-   }
-  },
-  {
-   "id": "my07q0psr1u7",
-   "v": {
-    "tema": "Cambiar voz portal de Noticia",
-    "desc": "Cambiar credencial y voz en el portal de Noticia",
-    "eje": "Portal web",
-    "prio": "Media",
-    "estado": "Hecho",
-    "resp": [
-     "Modernización",
-     "Bakanium"
-    ],
-    "fecha": "Diciembre",
-    "agenda": true,
-    "paso": "1.- Se le carga ticket a Bakanium\n2-. Bakanium lo devuelve y Modernización ejecuta las pruebas",
-    "fmxnjwsvid2cd": [],
-    "fmxp2ddtcbxse": [
-     "https://prosumia.atlassian.net/browse/COR-107"
-    ],
-    "_tag": "Falta Pasaje PRD"
    }
   },
   {
