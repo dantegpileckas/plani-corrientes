@@ -1,5 +1,5 @@
 {
- "saved": 1798664009843,
+ "saved": 1798664320747,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -372,7 +372,10 @@
     "fmxnjwsvid2cd": [
      "https://claude.ai/artifact/11y9JWqDNMvWVVYB2We8eW?sk=OSER1hiEsK_4VpaVdW92sA#identidad"
     ],
-    "fmxp2ddtcbxse": []
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/SFT-172"
+    ],
+    "_tag": ""
    }
   },
   {
