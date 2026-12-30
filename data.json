@@ -1,5 +1,5 @@
 {
- "saved": 1798664418679,
+ "saved": 1798664447528,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -412,7 +412,7 @@
     "tema": "Guía de Mi Corrientes",
     "desc": "Guía del funcionamiento + video sobre Mi corrientes",
     "prio": "Media",
-    "estado": "En curso",
+    "estado": "Bloqueado",
     "resp": [
      "Modernización",
      "Cliente"
@@ -423,7 +423,7 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Mi Corrientes",
-    "_tag": "Espera Mery"
+    "_tag": "Pendiente Operaciones (Mery)"
    }
   },
   {
