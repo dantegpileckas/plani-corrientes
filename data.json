@@ -1,5 +1,5 @@
 {
- "saved": 1798656756161,
+ "saved": 1798663906371,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -244,7 +244,7 @@
     "desc": "Cambiar credencial y voz en el portal de Noticia",
     "eje": "Portal web",
     "prio": "Media",
-    "estado": "En curso",
+    "estado": "Hecho",
     "resp": [
      "Modernización",
      "Bakanium"
