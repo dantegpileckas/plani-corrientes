@@ -1,5 +1,5 @@
 {
- "saved": 1798663922823,
+ "saved": 1798664009843,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -240,7 +240,7 @@
     "desc": "Se solicita la eliminación del \"direct\"  y que solamente este el slug",
     "eje": "Portal web",
     "prio": "Media",
-    "estado": "Pendiente",
+    "estado": "Hecho",
     "resp": [
      "Modernización",
      "Cuentas",
@@ -252,7 +252,8 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [
      "https://prosumia.atlassian.net/browse/COR-98"
-    ]
+    ],
+    "_tag": "Falta Pasaje PRD"
    }
   },
   {
