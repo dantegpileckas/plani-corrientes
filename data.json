@@ -1,5 +1,5 @@
 {
- "saved": 1798664335953,
+ "saved": 1798664354064,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -396,7 +396,8 @@
     "paso": "",
     "fmxnjwsvid2cd": [
      "https://stg.webcorrientes.com/direct/testchamame",
-     "https://chamame-production.up.railway.app/panel"
+     "https://chamame-production.up.railway.app/panel",
+     "https://docs.google.com/document/d/1zFW-LE-vDIqGTonYcElfUYGZKwAygr79NAdZfjfhYso/edit?usp=sharing"
     ],
     "fmxp2ddtcbxse": [],
     "_tag": "Ver feedback de cuentas"
