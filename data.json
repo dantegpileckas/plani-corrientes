@@ -1,5 +1,5 @@
 {
- "saved": 1798664354064,
+ "saved": 1798664418679,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -300,8 +300,11 @@
     "fmxnjwsvid2cd": [
      "https://dantegpileckas.github.io/Tablero-tr-mites/"
     ],
-    "fmxp2ddtcbxse": [],
-    "eje": "Trámites"
+    "fmxp2ddtcbxse": [
+     "https://prosumia.atlassian.net/browse/SFT-165"
+    ],
+    "eje": "Trámites",
+    "_tag": ""
    }
   },
   {
