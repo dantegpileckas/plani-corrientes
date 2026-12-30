@@ -1,5 +1,5 @@
 {
- "saved": 1798656560193,
+ "saved": 1798656725401,
  "schema": 3,
  "meta": {
   "title": "Welcome Corrientes",
@@ -809,6 +809,26 @@
     "fmxnjwsvid2cd": [],
     "fmxp2ddtcbxse": [],
     "eje": "Integraciones"
+   }
+  },
+  {
+   "id": "myahrvkpe9tf",
+   "v": {
+    "_tag": "",
+    "tema": "Backoffice Noticia",
+    "desc": "El portal de noticia ya dejará de nutrirse vía API\nSe solicita revisar el backoffice, ver viabilidad con bakanium y generar los documentos que sean necesarios",
+    "eje": "Portal web",
+    "prio": "Alta",
+    "estado": "Pendiente",
+    "resp": [
+     "Modernización",
+     "Bakanium"
+    ],
+    "fecha": "Enero",
+    "agenda": false,
+    "paso": "",
+    "fmxnjwsvid2cd": [],
+    "fmxp2ddtcbxse": []
    }
   }
  ]
